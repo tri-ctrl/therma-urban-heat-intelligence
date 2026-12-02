@@ -1,0 +1,3 @@
+include:
+  - ../compose.yaml
+# Run with an explicit service name: docker compose -f compose/redis.yaml up -d --build redis

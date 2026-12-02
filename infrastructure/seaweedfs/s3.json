@@ -1,0 +1,20 @@
+{
+  "identities": [
+    {
+      "name": "local-dev",
+      "credentials": [
+        {
+          "accessKey": "therma-local",
+          "secretKey": "local-dev-secret"
+        }
+      ],
+      "actions": [
+        "Admin",
+        "Read",
+        "Write",
+        "List",
+        "Tagging"
+      ]
+    }
+  ]
+}

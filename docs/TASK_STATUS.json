@@ -1,0 +1,449 @@
+{
+  "schema_version": 2,
+  "project": "THERMA 2.0",
+  "tasks": [
+    {
+      "id": "TH-001",
+      "title": "Initialize repository and persistent agent state",
+      "week": 1,
+      "depends_on": [],
+      "acceptance": [
+        "Repository structure, pinned toolchain plan, state validator and CI skeleton pass",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "in_progress",
+      "evidence": [
+        "2026-12-03: Initial checks: make config passed; python3 scripts/check_status.py passed (28 pending; TH-001 ready). Docker client 29.10.1/Compose 5.8.1 present; initial daemon socket missing. No interrupted tasks. Four referenced local skills absent from checkout and ancestor skill directories."
+      ],
+      "blockers": []
+    },
+    {
+      "id": "TH-002",
+      "title": "ARM64 Docker Compose infrastructure",
+      "week": 1,
+      "depends_on": [
+        "TH-001"
+      ],
+      "acceptance": [
+        "Health checks for database, storage, API, worker and web; ARM64 smoke test",
+        "Relevant automated tests pass; record exact commands and results; update state",
+        "Meet all TH-002 gates in docs/DOCKER_DEVELOPMENT.md; native ARM64 builds, individual and full-stack startup, S3 authenticated round-trip, readiness and isolated integration tests"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-003",
+      "title": "Design system and application shell",
+      "week": 1,
+      "depends_on": [
+        "TH-001"
+      ],
+      "acceptance": [
+        "Six question navigation, responsive shell, keyboard and synthetic label tests",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-004",
+      "title": "MapLibre workspace and AOI management",
+      "week": 1,
+      "depends_on": [
+        "TH-002",
+        "TH-003"
+      ],
+      "acceptance": [
+        "AOI CRUD, geometry validation, project isolation and map selection tests",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-005",
+      "title": "Data catalogue and custom uploads",
+      "week": 2,
+      "depends_on": [
+        "TH-004"
+      ],
+      "acceptance": [
+        "Raster/vector/CSV fixtures, metadata and malicious archive rejection tests",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-006",
+      "title": "Landsat discovery and ingestion",
+      "week": 2,
+      "depends_on": [
+        "TH-005"
+      ],
+      "acceptance": [
+        "Authorized real UAE L2SP scene and verified manifest",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-007",
+      "title": "Sentinel-2 and OSM adapters",
+      "week": 2,
+      "depends_on": [
+        "TH-005"
+      ],
+      "acceptance": [
+        "Real optical and vector assets with licence and QA metadata",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-008",
+      "title": "Job orchestration and provenance",
+      "week": 2,
+      "depends_on": [
+        "TH-002",
+        "TH-005"
+      ],
+      "acceptance": [
+        "Lease, retry, cancellation, stale worker and atomic publication tests",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-009",
+      "title": "LST processing and QA masks",
+      "week": 3,
+      "depends_on": [
+        "TH-006",
+        "TH-008"
+      ],
+      "acceptance": [
+        "DN scaling, QA/nodata fixtures and real-scene output",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-010",
+      "title": "COG and vector tile services",
+      "week": 3,
+      "depends_on": [
+        "TH-008",
+        "TH-009"
+      ],
+      "acceptance": [
+        "Valid COG overviews, MVT and scoped tile access tests",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-011",
+      "title": "Vegetation and land-cover analytics",
+      "week": 3,
+      "depends_on": [
+        "TH-007",
+        "TH-008"
+      ],
+      "acceptance": [
+        "NDVI fixture and real land-cover coverage; no canopy inference",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-012",
+      "title": "Hotspot and persistence detection",
+      "week": 3,
+      "depends_on": [
+        "TH-009",
+        "TH-010"
+      ],
+      "acceptance": [
+        "Matched reference and persistence tests including missing/negative values; >=5 real comparable scenes or blocked",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-013",
+      "title": "Urban object catalogue",
+      "week": 4,
+      "depends_on": [
+        "TH-007",
+        "TH-005"
+      ],
+      "acceptance": [
+        "Stable IDs, categories, geometry and provenance",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-014",
+      "title": "Spatial Context Engine",
+      "week": 4,
+      "depends_on": [
+        "TH-012",
+        "TH-013"
+      ],
+      "acceptance": [
+        "Metric buffers, intersection, deduplication and coverage tests",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-015",
+      "title": "Urban Heat Profile API and UI",
+      "week": 4,
+      "depends_on": [
+        "TH-010",
+        "TH-011",
+        "TH-014"
+      ],
+      "acceptance": [
+        "Real selected hotspot profile with source and date",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-016",
+      "title": "Heat Diagnosis Engine",
+      "week": 5,
+      "depends_on": [
+        "TH-015"
+      ],
+      "acceptance": [
+        "Evidence-based association summaries and missing-data tests",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-017",
+      "title": "Exposure Engine",
+      "week": 5,
+      "depends_on": [
+        "TH-014",
+        "TH-015"
+      ],
+      "acceptance": [
+        "Facility counts, population conservation and proxy labels",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-018",
+      "title": "Evidence and confidence UI",
+      "week": 5,
+      "depends_on": [
+        "TH-015",
+        "TH-016",
+        "TH-017"
+      ],
+      "acceptance": [
+        "Every finding links to lineage and limitations",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-019",
+      "title": "Configurable Recommendation Engine",
+      "week": 6,
+      "depends_on": [
+        "TH-016",
+        "TH-017",
+        "TH-018"
+      ],
+      "acceptance": [
+        "Versioned rules and constraint/missing-input tests",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-020",
+      "title": "Intervention Canvas",
+      "week": 6,
+      "depends_on": [
+        "TH-019",
+        "TH-003"
+      ],
+      "acceptance": [
+        "Editable geometry, explicit run, accessible controls",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-021",
+      "title": "Solar position and shadow modelling",
+      "week": 7,
+      "depends_on": [
+        "TH-020",
+        "TH-008"
+      ],
+      "acceptance": [
+        "Known solar/shadow fixtures, missing height and low sun tests",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-022",
+      "title": "Scenario and cost comparison",
+      "week": 7,
+      "depends_on": [
+        "TH-021"
+      ],
+      "acceptance": [
+        "Baseline/proposal geometry, overlap union and cost assumptions",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-023",
+      "title": "Investment Priority Engine",
+      "week": 7,
+      "depends_on": [
+        "TH-019",
+        "TH-022"
+      ],
+      "acceptance": [
+        "Weight sensitivity, missing inputs and deterministic ranking tests",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-024",
+      "title": "Impact Assessment workflow",
+      "week": 8,
+      "depends_on": [
+        "TH-018",
+        "TH-008"
+      ],
+      "acceptance": [
+        "DiD fixture \u22124.5 K; insufficient control status; no invented impact",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-025",
+      "title": "Scientific validation and regression tests",
+      "week": 8,
+      "depends_on": [
+        "TH-023",
+        "TH-024"
+      ],
+      "acceptance": [
+        "Reproducibility, independent comparison where available, documented unmet validation gates",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-026",
+      "title": "Performance, security and accessibility",
+      "week": 8,
+      "depends_on": [
+        "TH-023",
+        "TH-024"
+      ],
+      "acceptance": [
+        "Measured local benchmarks, upload/RBAC and responsive keyboard tests",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-027",
+      "title": "Government report and demo mode",
+      "week": 8,
+      "depends_on": [
+        "TH-025",
+        "TH-026"
+      ],
+      "acceptance": [
+        "Evidence export, ten-minute demo and clear real/synthetic distinction",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    },
+    {
+      "id": "TH-028",
+      "title": "Release packaging and documentation",
+      "week": 8,
+      "depends_on": [
+        "TH-027"
+      ],
+      "acceptance": [
+        "Clean install smoke test, reproducible release and unresolved limitations",
+        "Relevant automated tests pass; record exact commands and results; update state"
+      ],
+      "status": "pending",
+      "evidence": [],
+      "blockers": []
+    }
+  ]
+}

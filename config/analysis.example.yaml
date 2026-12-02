@@ -1,0 +1,30 @@
+schema_version: 1
+project: abu-dhabi-pilot
+analysis:
+  crs: EPSG:32640
+  grid_m: 100
+  timezone: Asia/Dubai
+  season_months: [6, 7, 8, 9]
+  min_valid_fraction: 0.7
+  min_scenes: 5
+  reference:
+    mode: matched_nonurban
+    min_cells: 30
+  hotspot:
+    anomaly_threshold_k: 3.0
+    persistence_threshold: 0.6
+    min_connected_cells: 3
+    connectivity: 8
+  qa:
+    max_st_uncertainty_k: 3.0
+    min_cloud_distance_km: 1.0
+  priority_weights: {heat_severity: 0.40, community_exposure: 0.35, intervention_feasibility: 0.25}
+  scenario:
+    mode: screening
+    enable_temperature_delta: false
+    shade_step_minutes: 15
+  compute:
+    window_px: 512
+    max_workers: 2
+    memory_budget_gib: 12
+    seed: 42

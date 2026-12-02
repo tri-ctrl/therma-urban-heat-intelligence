@@ -1,0 +1,195 @@
+name: therma
+services:
+  postgres:
+    image: postgis/postgis:16-3.5
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-therma}
+      POSTGRES_USER: ${POSTGRES_USER:-therma}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-dev-only}
+    ports:
+    - 127.0.0.1:55432:5432
+    volumes:
+    - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    mem_limit: 3g
+  redis:
+    image: redis:7.4-alpine
+    ports:
+    - 127.0.0.1:56379:6379
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - ping
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    mem_limit: 512m
+  seaweedfs:
+    image: chrislusf/seaweedfs:3.85
+    command:
+    - server
+    - -dir=/data
+    - -s3
+    - -s3.config=/etc/seaweedfs/s3.json
+    - -ip=seaweedfs
+    ports:
+    - 127.0.0.1:8333:8333
+    volumes:
+    - seaweed-data:/data
+    - ./infrastructure/seaweedfs/s3.json:/etc/seaweedfs/s3.json:ro
+    mem_limit: 2g
+  api:
+    build:
+      context: ./apps/api
+      target: runtime
+    mem_limit: 2g
+    ports:
+    - 127.0.0.1:8080:8080
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - bash -c "echo > /dev/tcp/127.0.0.1/8080"
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 30s
+  api-test:
+    build:
+      context: ./apps/api
+      target: test
+    profiles:
+    - test
+    entrypoint:
+    - 'true'
+  science-api:
+    build:
+      context: ./services/science-api
+      target: runtime
+    mem_limit: 1g
+    ports:
+    - 127.0.0.1:8000:8000
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      seaweedfs:
+        condition: service_started
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen("http://127.0.0.1:8000/health",timeout=3)
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 30s
+  science-api-test:
+    build:
+      context: ./services/science-api
+      target: test
+    profiles:
+    - test
+    entrypoint:
+    - 'true'
+  science-worker:
+    build:
+      context: ./services/science-worker
+      target: runtime
+    mem_limit: 8g
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      seaweedfs:
+        condition: service_started
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen("http://127.0.0.1:8002/health",timeout=3)
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 30s
+  science-worker-test:
+    build:
+      context: ./services/science-worker
+      target: test
+    profiles:
+    - test
+    entrypoint:
+    - 'true'
+  tile-server:
+    build:
+      context: ./services/tile-server
+      target: runtime
+    mem_limit: 2g
+    ports:
+    - 127.0.0.1:8001:8001
+    depends_on:
+      seaweedfs:
+        condition: service_started
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen("http://127.0.0.1:8001/health",timeout=3)
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 30s
+  tile-server-test:
+    build:
+      context: ./services/tile-server
+      target: test
+    profiles:
+    - test
+    entrypoint:
+    - 'true'
+  web:
+    build:
+      context: ./apps/web
+      target: final
+    mem_limit: 512m
+    ports:
+    - 127.0.0.1:3000:80
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - -O
+      - /dev/null
+      - http://127.0.0.1/
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 30s
+  web-test:
+    build:
+      context: ./apps/web
+      target: test
+    profiles:
+    - test
+    entrypoint:
+    - 'true'
+volumes:
+  postgres-data: {}
+  seaweed-data: {}

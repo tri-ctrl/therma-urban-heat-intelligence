@@ -1,0 +1,8 @@
+# Scientific addendum — 2.0
+Retain A01–A07 in 03-science.md as scientific baseline. POC algorithm registry: ALG-001 LST, 002 QA, 003 NDVI, 004 impervious, 005 zonal stats, 006 matched anomaly, 007 persistence, 008 object context, 009 recommendation, 010 exposure proxy, 011 solar/shadow, 012 MCDA, 013 cost, 014 spatial regression (later), 015 UTCI (later), 016 BACI/DiD, 017 portfolio optimization (later), 018 microclimate adapter (later).
+
+Context: intersect hotspot with urban objects; use metric buffers 100/300/500 m, deduplicate by stable source ID, clip area and path lengths, report source coverage. Do not treat missing OSM objects as confirmed absence. Use actual canopy inventory or suitable validated imagery; NDVI is not canopy fraction. Recommendation rules match object class, observed context and constraints; output candidate, rationale, evidence, required checks, water and maintenance assumptions. Never claim feasibility from geometry alone.
+
+MCDA default weights heat 0.40, exposure 0.35, feasibility 0.25, superseding legacy example. Normalize against fixed documented bounds; missing mandatory inputs produce unranked candidate, no silent renormalization. Test sensitivity. Cost = sum(quantity × unit cost), currency AED, cost date and source required; prototype costs synthetic.
+
+Impact: DiD = (target_after − target_before) − (control_after − control_before). Match season, acquisition time, weather, surface type and sensor; inspect pre-trends, confounding and spillover. Report uncertainty with date-block resampling when enough observations; insufficient controls or samples => not evaluated. Synthetic test: target 52→48, control 51.5→52, DiD −4.5 K. No actual outcome claimed. Validation targets in legacy science document are proposed only.
