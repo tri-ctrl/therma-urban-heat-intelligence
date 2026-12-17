@@ -1,0 +1,52 @@
+import { test, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+
+test('real urban catalogue exposes stable identity, categories, original geometry and lineage across questions', async ({ page }) => {
+  test.skip(!process.env.THERMA_REAL_URBAN_OBJECTS_UI, 'Requires the retained approved local OSM catalogue.');
+  test.setTimeout(120_000);
+  await page.goto('/?workspace=projects');
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click();
+  await page.locator('#username').fill('planner'); await page.locator('#password').fill('local-planner-only'); await page.locator('#kc-login').click();
+  await expect(page.getByRole('button', { name: 'Sign out', exact: true })).toBeVisible({ timeout: 20_000 });
+  const project = page.getByRole('combobox', { name: 'Project', exact: true });
+  await expect(project).toBeEnabled({ timeout: 20_000 });
+  const projectId = '1bdc93b0-c696-5843-8a44-a30d7af9987b';
+  while (await project.locator(`option[value="${projectId}"]`).count() === 0) await page.getByRole('button', { name: 'Load more projects' }).click();
+  await project.selectOption(projectId);
+  await page.getByLabel('Selected AOI', { exact: true }).selectOption('e7f78f70-39ff-5d76-bdaa-a7a4ca14ceaf');
+  const region = page.getByRole('region', { name: 'Urban object catalogue', exact: true });
+  await expect(region).toContainText('mapped objects intersect the approved AOI', { timeout: 30_000 });
+  await expect(region).toContainText('2026-12-03T23:00:51Z');
+  await expect(region).toContainText('Completeness UNKNOWN');
+  await expect(region).toContainText('Independent validation NOT_PERFORMED');
+  await expect(region.getByRole('link', { name: 'ODbL-1.0 licence' })).toHaveAttribute('href', 'https://www.openstreetmap.org/copyright');
+  await region.getByLabel('Object category').selectOption('SCHOOL');
+  await region.getByText('Accessible urban object table', { exact: true }).click();
+  await expect(region.getByRole('table')).toContainText('SCHOOL');
+  await expect(region.getByRole('table')).toContainText('osm:');
+  await region.getByText(/Source details$/).first().click();
+  await expect(region.getByLabel(/^Source record/).first()).toContainText('ef76f743c81fe3b6397efab2c2623569feb960e112ee64ddaf3b4bb752a62d18');
+  await expect(region.getByLabel(/^Source record/).first()).toContainText('coordinates');
+  await region.getByRole('button', { name: 'Urban object source evidence' }).click();
+  await expect(region.getByLabel('Urban object manifest')).toContainText('URBAN_OBJECTS');
+  await expect(region.getByLabel('Urban object manifest')).toContainText('349a30dc-53ff-4f03-a7e6-01aec06de442');
+  await expect(region.getByLabel('Urban object manifest')).not.toContainText('s3://');
+  for (const title of ['Who is affected?', 'What can we change?', 'What if we intervene?', 'Where should we invest first?', 'Did the intervention work?']) {
+    await page.getByRole('button', { name: new RegExp(title.replace('?', '\\?')) }).click();
+    await expect(page.getByLabel('Selected AOI', { exact: true })).toHaveValue('e7f78f70-39ff-5d76-bdaa-a7a4ca14ceaf');
+    await expect(region.getByLabel('Object category')).toHaveValue('SCHOOL');
+  }
+  expect((await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()).violations).toEqual([]);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  await region.screenshot({ path: `test-results/urban-objects-${test.info().project.name}.png` });
+  await region.getByLabel('Object category').selectOption('');
+  await expect(region.getByRole('button', { name: 'Next urban object page' })).toBeEnabled();
+  await region.getByText('Accessible urban object table', { exact: true }).click();
+  const first = await region.getByRole('rowheader').first().textContent();
+  await region.getByRole('button', { name: 'Next urban object page' }).click();
+  await expect(region.getByRole('rowheader').first()).not.toHaveText(first!);
+  await page.route('**/api/v1/urban-objects/catalogues**', route => route.fulfill({ status: 503, contentType: 'application/problem+json', body: '{"detail":"Catalogue unavailable for test"}' }));
+  await region.getByRole('button', { name: 'Refresh urban objects' }).click();
+  await expect(region.getByRole('alert')).toContainText('Catalogue unavailable for test');
+  await expect(region.getByRole('button', { name: 'Refresh urban objects' })).toBeEnabled();
+});

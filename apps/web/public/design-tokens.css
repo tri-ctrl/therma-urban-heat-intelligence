@@ -1,0 +1,33 @@
+/* Concept B light tokens from docs/design/DESIGN_TOKENS.json. Shared by React and Keycloak. */
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter-latin-400.woff2') format('woff2'); }
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter-latin-600.woff2') format('woff2'); }
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/inter-latin-700.woff2') format('woff2'); }
+:root {
+  --background: #f5f7f8;
+  --surface: #ffffff;
+  --surface-secondary: #f3f6f6;
+  --surface-raised: #eaf1f0;
+  --text: #1b3038;
+  --muted: #586d76;
+  --border: #dce4e7;
+  --primary: #146f68;
+  --accent-soft: #e6f3ef;
+  --secondary: #396e78;
+  --warning-text: #80502f;
+  --warning-surface: #fcf5eb;
+  --selection: #185e5e;
+  --shadow: 0 10px 35px #1d3e4810;
+  --forest: var(--primary);
+  --sage: #739d82;
+  --focus: #238990;
+  --error: #a3492e;
+  --radius-control: 7px;
+  --radius-card: 9px;
+  --radius-dialog: 11px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  color-scheme: light;
+}

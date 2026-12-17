@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "approvalId": "d842ba7e-46d2-56d1-a7ae-9928dbba841a",
+  "projectId": "1bdc93b0-c696-5843-8a44-a30d7af9987b",
+  "aoiId": "e7f78f70-39ff-5d76-bdaa-a7a4ca14ceaf",
+  "aoiVersionId": "6862c7ae-8381-586d-9c82-f9b828eeca1c",
+  "geometrySha256": "49c119b231b7fef64d8eec53084688cb4d7d7d44ca9f8dd8120ce0670d038124",
+  "source": {
+    "provider": "OpenStreetMap contributors",
+    "osm_type": "relation",
+    "osm_id": 4249069,
+    "relation_version": 15,
+    "relation_timestamp": "2024-03-27T11:26:02Z",
+    "members": [
+      {
+        "way_id": "167730292",
+        "version": 24,
+        "timestamp": "2026-04-10T10:02:59Z",
+        "coordinates": 880
+      },
+      {
+        "way_id": "636125377",
+        "version": 5,
+        "timestamp": "2022-11-13T15:34:50Z",
+        "coordinates": 177
+      },
+      {
+        "way_id": "331985534",
+        "version": 6,
+        "timestamp": "2021-09-20T12:22:29Z",
+        "coordinates": 273
+      }
+    ],
+    "tags": {
+      "name": "\u062c\u0632\u064a\u0631\u0629 \u0627\u0644\u0631\u064a\u0645",
+      "name:ar": "\u062c\u0632\u064a\u0631\u0629 \u0627\u0644\u0631\u064a\u0645",
+      "name:de": "Ar-Rim-Insel",
+      "name:en": "Al Reem Island",
+      "name:ml": "\u0d05\u0d7d \u0d31\u0d40\u0d02 \u0d26\u0d4d\u0d35\u0d40\u0d2a\u0d4d",
+      "place": "island",
+      "tourism": "yes",
+      "type": "multipolygon",
+      "wikidata": "Q289210",
+      "wikipedia": "ar:\u062c\u0632\u064a\u0631\u0629 \u0627\u0644\u0631\u064a\u0645",
+      "wikipedia:ar": "\u062c\u0632\u064a\u0631\u0629 \u0627\u0644\u0631\u064a\u0645"
+    },
+    "source_url": "https://www.openstreetmap.org/relation/4249069",
+    "download_url": "https://api.openstreetmap.org/api/0.6/relation/4249069/full",
+    "retrieved_at": "2026-12-04T10:11:36+00:00",
+    "source_sha256": "0ad61981422914f9eee246a0b3dd33fe2a2828e5c291799bda872c0853b7e593",
+    "license": "ODbL-1.0",
+    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "attribution": "\u00a9 OpenStreetMap contributors",
+    "attribution_url": "https://www.openstreetmap.org/copyright",
+    "source_role": "Crowdsourced island coastline; not an official administrative or cadastral boundary"
+  },
+  "study": {
+    "startDate": "2023-01-01",
+    "endDate": "2026-12-31",
+    "seasonMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "inputCrs": "EPSG:4326",
+    "analysisCrs": "EPSG:32640",
+    "gridMeters": 100
+  },
+  "decision": {
+    "actor": "user",
+    "basis": "Explicit scientific approval in conversation on 2026-12-04",
+    "scope": "Exact Al Reem Island proposal v1; June-September 2023-2026; 100 m grid",
+    "geometryAltered": false,
+    "resultValidationStatus": "PENDING"
+  },
+  "exactDatabaseCoordinateMatch": true
+}

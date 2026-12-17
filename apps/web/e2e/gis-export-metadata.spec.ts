@@ -1,0 +1,38 @@
+import { test, expect } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { openStudy, showStudyInspector } from './helpers/study';
+
+test.use({ actionTimeout: 10000 });
+test('downloaded geometry retains authoritative dates units lineage and research legends', async ({ page }) => {
+  test.skip(!process.env.THERMA_REAL_GIS_UI, 'Retained authorized real study required.');
+  test.setTimeout(60000);
+  await openStudy(page); await showStudyInspector(page);
+  await page.getByText('Saved proposal geometries', { exact: true }).click();
+  await page.getByRole('button', { name: /^Proposal / }).first().click();
+  await expect(page.getByRole('region', { name: 'Intervention Canvas', exact: true })).toBeVisible();
+  await page.getByRole('navigation', { name: 'Research modes' }).getByRole('button', { name: 'Explore', exact: true }).click();
+  await page.getByText('Research map & evidence exports', { exact: true }).click();
+  const evidenceEvent = page.waitForEvent('download');
+  await page.getByRole('button', { name: 'Download research evidence JSON', exact: true }).click();
+  const evidencePath = test.info().outputPath('evidence.json'); await (await evidenceEvent).saveAs(evidencePath);
+  const envelope = JSON.parse(readFileSync(evidencePath, 'utf8'));
+  expect(createHash('sha256').update(envelope.evidence.contentJson).digest('hex')).toBe(envelope.evidence.contentSha256);
+  const authoritative = JSON.parse(envelope.evidence.contentJson);
+  await page.getByRole('combobox', { name: 'Geometry export target', exact: true }).selectOption('proposal');
+  const geometryEvent = page.waitForEvent('download');
+  await page.getByRole('button', { name: 'Download permitted selected geometry', exact: true }).click();
+  const geometryPath = test.info().outputPath('proposal.geojson'); await (await geometryEvent).saveAs(geometryPath);
+  const downloaded = JSON.parse(readFileSync(geometryPath, 'utf8'));
+  expect(downloaded.geometry).toEqual(authoritative.geometry ?? authoritative.proposal.definition.proposalGeometry);
+  expect(downloaded.properties.exportClass).toBe('RESEARCH_ONLY');
+  expect(downloaded.properties.product).toEqual(authoritative.product);
+  expect(downloaded.properties.sourceLineage).toEqual(authoritative.sourceLineage);
+  expect(downloaded.properties.independentValidation).toBe('NOT_PERFORMED');
+  expect(downloaded.properties.comparabilityStatus).toBe('DRAFT');
+  const thermal = downloaded.properties.product.provenance.find((p: { algorithm: { id: string } }) => p.algorithm.id === 'COG_PREPARE');
+  expect(thermal.sourceSummary.sourceAcquiredAt).toMatch(/^2023-/);
+  expect(thermal.sourceSummary.unit).toBe('degree_Celsius');
+  expect(downloaded.properties.legends).toContainEqual({ layerId: 'lst-raster', legend: '20–65 °C · OBSERVED · native thermal 100 m' });
+  expect(envelope.display.layers.find((l: { id: string }) => l.id === 'lst-raster').legend).toContain('°C');
+});

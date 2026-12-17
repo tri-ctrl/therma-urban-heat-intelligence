@@ -1,4 +1,4 @@
-# UI/UX specification — authoritative 2.0
+# UI/UX specification — retained 2.0 behavior
 Design principle: Every hotspot tells a story. Every story leads to an action. Every action must have measurable impact.
 
 ## Visual system
@@ -21,3 +21,22 @@ Six question buttons always available in study workspace. Selection persists acr
 
 ## Acceptance
 Playwright at 1440, 1024 and 390 px; no horizontal overflow; keyboard workflows, contrast, reduced motion; verify selected AOI persists across six questions; evidence accessible from each finding. Prototype is a standalone schematic design reference, not a real GIS map or a production component library.
+
+## Approved production visual authority — 2026-12-07
+
+Concept B — Urban Planning Studio at `docs/design/prototypes/concept-b/index.html`
+supersedes the 2.0 visual palette/layout above. Use its shared CSS/JS and light tokens
+in `docs/design/DESIGN_TOKENS.json`: white/neutral surfaces, restrained teal, compact
+navigation, dominant full-height map, resizable/collapsible panels and bottom timeline.
+Concept A and C are not selected; preserve them only as archived references. One
+shared production React/MapLibre UI uses authorized APIs; no prototype fixture data.
+All question/navigation, accessibility and scientific contracts above still apply.
+
+## Global Concept B implementation — 2026-12-11
+
+The Concept B authority applies to authentication, project management, REAL studies,
+the explicit synthetic demo and all existing analytical/data/system states. Reuse
+the shared production components and light tokens. The existing
+[global page inventory and component contract](design/UI_UX_SPECIFICATION.md#global-production-page-inventory)
+records layout variants, Keycloak theme and acceptance evidence. Historical palette
+above is superseded; do not implement a second styling system or copy prototype data.

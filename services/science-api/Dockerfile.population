@@ -1,0 +1,5 @@
+FROM therma-human-exposure-base-science-api:20261212 AS runtime
+COPY packages/science/population*.py /app/
+COPY apps/api/src/main/resources/population-source-v1.json /app/
+COPY services/science-api/population_*.py /app/
+CMD ["python","-m","uvicorn","population_main:app","--host","0.0.0.0","--port","8000"]

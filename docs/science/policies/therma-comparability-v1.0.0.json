@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "id": "THERMA_COMPARABILITY",
+  "version": "1.0.0",
+  "status": "DRAFT",
+  "scope": {
+    "projectId": "1bdc93b0-c696-5843-8a44-a30d7af9987b",
+    "aoiVersionId": "6862c7ae-8381-586d-9c82-f9b828eeca1c",
+    "geometrySha256": "49c119b231b7fef64d8eec53084688cb4d7d7d44ca9f8dd8120ce0670d038124",
+    "studyWindow": "June-September 2023-2026",
+    "referenceKind": "URBAN_RELATIVE"
+  },
+  "minimumAcquisitions": 5,
+  "domainDecisions": {
+    "sourceQA": null,
+    "representativeness": null,
+    "temporalAlignment": null,
+    "weather": null,
+    "antecedentConditions": null,
+    "referenceStability": null,
+    "sampling": null,
+    "uncertainty": null
+  },
+  "rules": [
+    {
+      "id": "sensor",
+      "domain": "sourceQA",
+      "metric": "sameSensor",
+      "operator": "EQUAL",
+      "value": true,
+      "unit": "boolean",
+      "severity": "REQUIRED",
+      "rationale": "Avoid unreviewed cross-sensor differences.",
+      "references": [
+        "R1",
+        "R2"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "grid",
+      "domain": "sourceQA",
+      "metric": "sameGrid",
+      "operator": "EQUAL",
+      "value": true,
+      "unit": "boolean",
+      "severity": "REQUIRED",
+      "rationale": "Require identical approved grid and clipped support.",
+      "references": [
+        "R2",
+        "A02"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "product",
+      "domain": "sourceQA",
+      "metric": "sameProduct",
+      "operator": "EQUAL",
+      "value": true,
+      "unit": "boolean",
+      "severity": "REQUIRED",
+      "rationale": "Require Collection 2 L2SP and original quality-mask lineage.",
+      "references": [
+        "U1",
+        "U2"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "coverage",
+      "domain": "sourceQA",
+      "metric": "minimumSceneCoverage",
+      "operator": "MIN",
+      "value": 0.7,
+      "unit": "fraction",
+      "severity": "REQUIRED",
+      "rationale": "Preserve original A01/A02 coverage convention; no universal literature sufficiency claim.",
+      "references": [
+        "A01",
+        "A02",
+        "R2"
+      ],
+      "thresholdStatus": "INHERITED_RESEARCH_CONVENTION"
+    },
+    {
+      "id": "clock",
+      "domain": "temporalAlignment",
+      "metric": "clockDifferenceSeconds",
+      "operator": "MAX",
+      "value": 3600,
+      "unit": "s",
+      "severity": "REQUIRED",
+      "rationale": "Preserve existing A02 one-hour technical grouping; solar geometry and weather remain independent requirements.",
+      "references": [
+        "A02",
+        "R1"
+      ],
+      "thresholdStatus": "INHERITED_RESEARCH_CONVENTION"
+    },
+    {
+      "id": "solar",
+      "domain": "temporalAlignment",
+      "metric": "solarElevationDifference",
+      "operator": "MAX",
+      "value": null,
+      "unit": "degree",
+      "severity": "REQUIRED",
+      "rationale": "Al Reem summer solar forcing changes despite similar clock time; reviewer must justify tolerance.",
+      "references": [
+        "R1",
+        "R3"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "stationTime",
+      "domain": "temporalAlignment",
+      "metric": "maximumStationOffsetSeconds",
+      "operator": "MAX",
+      "value": null,
+      "unit": "s",
+      "severity": "REQUIRED",
+      "rationale": "Bracketing reports retain real offsets and duplicate observations; no interpolation or universal tolerance.",
+      "references": [
+        "N1",
+        "R4"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "sourceDecision",
+      "domain": "representativeness",
+      "metric": "sourceDecisionApproved",
+      "operator": "EQUAL",
+      "value": true,
+      "unit": "boolean",
+      "severity": "REQUIRED",
+      "rationale": "Station siting/height and coarse coastal background admissibility need qualified decisions.",
+      "references": [
+        "R4",
+        "P1",
+        "R8"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "airTemperature",
+      "domain": "weather",
+      "metric": "airTemperatureDifference",
+      "operator": "MAX",
+      "value": null,
+      "unit": "degree_Celsius",
+      "severity": "REQUIRED",
+      "rationale": "Propose review of observed bracket-envelope difference; no transferable numerical tolerance established.",
+      "references": [
+        "R1",
+        "R3",
+        "R4",
+        "P1"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "dewPoint",
+      "domain": "weather",
+      "metric": "dewPointDifference",
+      "operator": "MAX",
+      "value": null,
+      "unit": "degree_Celsius",
+      "severity": "REQUIRED",
+      "rationale": "Propose review of observed bracket-envelope difference; no transferable numerical tolerance established.",
+      "references": [
+        "R1",
+        "R3",
+        "R4",
+        "P1"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "windSpeed",
+      "domain": "weather",
+      "metric": "windSpeedDifference",
+      "operator": "MAX",
+      "value": null,
+      "unit": "m/s",
+      "severity": "REQUIRED",
+      "rationale": "Propose review of observed bracket-envelope difference; no transferable numerical tolerance established.",
+      "references": [
+        "R1",
+        "R3",
+        "R4",
+        "P1"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "windDirection",
+      "domain": "weather",
+      "metric": "windDirectionDifference",
+      "operator": "MAX",
+      "value": null,
+      "unit": "degree",
+      "severity": "REQUIRED",
+      "rationale": "Propose review of observed bracket-envelope difference; no transferable numerical tolerance established.",
+      "references": [
+        "R1",
+        "R3",
+        "R4",
+        "P1"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "shortwave",
+      "domain": "weather",
+      "metric": "shortwaveDifference",
+      "operator": "MAX",
+      "value": null,
+      "unit": "Wh/m^2",
+      "severity": "REQUIRED",
+      "rationale": "Propose review of observed bracket-envelope difference; no transferable numerical tolerance established.",
+      "references": [
+        "R1",
+        "R3",
+        "R4",
+        "P1"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "antecedent",
+      "domain": "antecedentConditions",
+      "metric": "antecedentConditionsEstablished",
+      "operator": "EQUAL",
+      "value": true,
+      "unit": "boolean",
+      "severity": "REQUIRED",
+      "rationale": "Rainfall, irrigation and soil/surface wetness history need an approved window and evidence, or a justified limited-claim waiver.",
+      "references": [
+        "R2",
+        "R3"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "referenceCells",
+      "domain": "referenceStability",
+      "metric": "minimumReferenceCells",
+      "operator": "MIN",
+      "value": 30,
+      "unit": "cells",
+      "severity": "REQUIRED",
+      "rationale": "Preserve A02 support convention; spatial cells are not independent temporal replicates.",
+      "references": [
+        "A02",
+        "R5"
+      ],
+      "thresholdStatus": "INHERITED_RESEARCH_CONVENTION"
+    },
+    {
+      "id": "referenceCoverage",
+      "domain": "referenceStability",
+      "metric": "minimumReferenceCoverage",
+      "operator": "MIN",
+      "value": 0.7,
+      "unit": "fraction",
+      "severity": "REQUIRED",
+      "rationale": "Preserve A02 reference validity convention; does not establish surface matching.",
+      "references": [
+        "A02",
+        "R5"
+      ],
+      "thresholdStatus": "INHERITED_RESEARCH_CONVENTION"
+    },
+    {
+      "id": "referenceStability",
+      "domain": "referenceStability",
+      "metric": "referenceStabilityEstablished",
+      "operator": "EQUAL",
+      "value": true,
+      "unit": "boolean",
+      "severity": "REQUIRED",
+      "rationale": "Fixed membership is insufficient to establish physical surface stability over the study.",
+      "references": [
+        "R2",
+        "R3",
+        "R5",
+        "U3"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    },
+    {
+      "id": "sampling",
+      "domain": "sampling",
+      "metric": "uniqueDatasetDates",
+      "operator": "MIN",
+      "value": 5,
+      "unit": "dates",
+      "severity": "REQUIRED",
+      "rationale": "Original acceptance >=5; fewer dates cannot satisfy TH-012 even when a subset is useful.",
+      "references": [
+        "A02",
+        "R9"
+      ],
+      "thresholdStatus": "INHERITED_RESEARCH_CONVENTION"
+    },
+    {
+      "id": "uncertainty",
+      "domain": "uncertainty",
+      "metric": "uncertaintyReviewed",
+      "operator": "EQUAL",
+      "value": true,
+      "unit": "boolean",
+      "severity": "REQUIRED",
+      "rationale": "Product QA, correlated retrieval/reference errors and sampling limits must be reviewed.",
+      "references": [
+        "R2",
+        "R6",
+        "R7",
+        "R9"
+      ],
+      "thresholdStatus": "PROPOSED_REQUIRES_APPROVAL"
+    }
+  ],
+  "approval": null,
+  "limitations": [
+    "Proposed protocol; no qualified approval is recorded.",
+    "Null limits are unresolved scientific decisions, never permissive defaults.",
+    "Original A02 numerical settings are retained research conventions, not literature-validated acceptance thresholds."
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "version": "1.0.0",
+  "references": [
+    {
+      "id": "R1",
+      "title": "Thermal remote sensing of urban climates",
+      "authors": [
+        "J.A Voogt",
+        "T.R Oke"
+      ],
+      "journal": "Remote Sensing of Environment",
+      "volume": "86",
+      "issue": "3",
+      "pages": "370-384",
+      "published": {
+        "date-parts": [
+          [
+            2003,
+            8
+          ]
+        ]
+      },
+      "doi": "10.1016/s0034-4257(03)00079-8",
+      "url": "https://doi.org/10.1016/s0034-4257(03)00079-8",
+      "metadataVerificationUrl": "https://api.crossref.org/works/10.1016/s0034-4257(03)00079-8",
+      "metadataSha256": "70491788880317bf4ef726152ad1b3f7882ac2043aa33f07d58fba7e647ec826",
+      "verifiedOn": "2026-12-05"
+    },
+    {
+      "id": "R2",
+      "title": "Satellite-derived land surface temperature: Current status and perspectives",
+      "authors": [
+        "Zhao-Liang Li",
+        "Bo-Hui Tang",
+        "Hua Wu",
+        "Huazhong Ren",
+        "Guangjian Yan",
+        "Zhengming Wan",
+        "Isabel F. Trigo",
+        "José A. Sobrino"
+      ],
+      "journal": "Remote Sensing of Environment",
+      "volume": "131",
+      "issue": null,
+      "pages": "14-37",
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            4
+          ]
+        ]
+      },
+      "doi": "10.1016/j.rse.2012.12.008",
+      "url": "https://doi.org/10.1016/j.rse.2012.12.008",
+      "metadataVerificationUrl": "https://api.crossref.org/works/10.1016/j.rse.2012.12.008",
+      "metadataSha256": "99b456786f2cb76359a310fd27de817708d7917a8fd6ab2bef568394fa82e272",
+      "verifiedOn": "2026-12-05"
+    },
+    {
+      "id": "R3",
+      "title": "Urban climate modifications in hot desert cities: The role of land cover, local climate, and seasonality",
+      "authors": [
+        "Michele Lazzarini",
+        "Annalisa Molini",
+        "Prashanth R. Marpu",
+        "Taha B. M. J. Ouarda",
+        "Hosni Ghedira"
+      ],
+      "journal": "Geophysical Research Letters",
+      "volume": "42",
+      "issue": "22",
+      "pages": "9980-9989",
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            11,
+            25
+          ]
+        ]
+      },
+      "doi": "10.1002/2015gl066534",
+      "url": "https://doi.org/10.1002/2015gl066534",
+      "metadataVerificationUrl": "https://api.crossref.org/works/10.1002/2015gl066534",
+      "metadataSha256": "e95b02f1e1a51b7bb1135c6ffccc9b0b08261219edd69e78be0507eef4f6d929",
+      "verifiedOn": "2026-12-05"
+    },
+    {
+      "id": "R4",
+      "title": "A climatological study of the sea and land breezes in the Arabian Gulf region",
+      "authors": [
+        "Rebecca E. Eager",
+        "Sethu Raman",
+        "Adrienne Wootten",
+        "Douglas L. Westphal",
+        "Jeffrey S. Reid",
+        "Abdulla Al Mandoos"
+      ],
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "volume": "113",
+      "issue": "D15",
+      "pages": null,
+      "published": {
+        "date-parts": [
+          [
+            2008,
+            8,
+            2
+          ]
+        ]
+      },
+      "doi": "10.1029/2007jd009710",
+      "url": "https://doi.org/10.1029/2007jd009710",
+      "metadataVerificationUrl": "https://api.crossref.org/works/10.1029/2007jd009710",
+      "metadataSha256": "218de0a2c43c525f164e98fe2c7a7f9670b07b37d2d7d44b15a7ad74b78fbcde",
+      "verifiedOn": "2026-12-05"
+    },
+    {
+      "id": "R5",
+      "title": "Local Climate Zones for Urban Temperature Studies",
+      "authors": [
+        "I. D. Stewart",
+        "T. R. Oke"
+      ],
+      "journal": "Bulletin of the American Meteorological Society",
+      "volume": "93",
+      "issue": "12",
+      "pages": "1879-1900",
+      "published": {
+        "date-parts": [
+          [
+            2012,
+            12,
+            1
+          ]
+        ]
+      },
+      "doi": "10.1175/bams-d-11-00019.1",
+      "url": "https://doi.org/10.1175/bams-d-11-00019.1",
+      "metadataVerificationUrl": "https://api.crossref.org/works/10.1175/bams-d-11-00019.1",
+      "metadataSha256": "241f3a6e12e0910f94e34ecba4b04db308302a055b1ddcc4a594a4e4798c3de4",
+      "verifiedOn": "2026-12-05"
+    },
+    {
+      "id": "R6",
+      "title": "An Operational Land Surface Temperature Product for Landsat Thermal Data: Methodology and Validation",
+      "authors": [
+        "Nabin K. Malakar",
+        "Glynn C. Hulley",
+        "Simon J. Hook",
+        "Kelly Laraby",
+        "Monica Cook",
+        "John R. Schott"
+      ],
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "volume": "56",
+      "issue": "10",
+      "pages": "5717-5735",
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            10
+          ]
+        ]
+      },
+      "doi": "10.1109/tgrs.2018.2824828",
+      "url": "https://doi.org/10.1109/tgrs.2018.2824828",
+      "metadataVerificationUrl": "https://api.crossref.org/works/10.1109/tgrs.2018.2824828",
+      "metadataSha256": "3cc3c06ea168f154d9c3dd8e182eafa29770fc3f64b06cea1b0f0a348366f187",
+      "verifiedOn": "2026-12-05"
+    },
+    {
+      "id": "R7",
+      "title": "Uncertainty estimation method and Landsat 7 global validation for the Landsat surface temperature product",
+      "authors": [
+        "Kelly G. Laraby",
+        "John R. Schott"
+      ],
+      "journal": "Remote Sensing of Environment",
+      "volume": "216",
+      "issue": null,
+      "pages": "472-481",
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            10
+          ]
+        ]
+      },
+      "doi": "10.1016/j.rse.2018.06.026",
+      "url": "https://doi.org/10.1016/j.rse.2018.06.026",
+      "metadataVerificationUrl": "https://api.crossref.org/works/10.1016/j.rse.2018.06.026",
+      "metadataSha256": "b126ac7b85d82d14e728cac740018da4a6ab828ce1fd15cdc0a52a489a3b3481",
+      "verifiedOn": "2026-12-05"
+    },
+    {
+      "id": "R8",
+      "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+      "authors": [
+        "Joaquín Muñoz-Sabater",
+        "Emanuel Dutra",
+        "Anna Agustí-Panareda",
+        "Clément Albergel",
+        "Gabriele Arduini",
+        "Gianpaolo Balsamo",
+        "Souhail Boussetta",
+        "Margarita Choulga",
+        "Shaun Harrigan",
+        "Hans Hersbach",
+        "Brecht Martens",
+        "Diego G. Miralles",
+        "María Piles",
+        "Nemesio J. Rodríguez-Fernández",
+        "Ervin Zsoter",
+        "Carlo Buontempo",
+        "Jean-Noël Thépaut"
+      ],
+      "journal": "Earth System Science Data",
+      "volume": "13",
+      "issue": "9",
+      "pages": "4349-4383",
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            7
+          ]
+        ]
+      },
+      "doi": "10.5194/essd-13-4349-2021",
+      "url": "https://doi.org/10.5194/essd-13-4349-2021",
+      "metadataVerificationUrl": "https://api.crossref.org/works/10.5194/essd-13-4349-2021",
+      "metadataSha256": "328994542228037a547af82489d9166ed46d3e9e1fc5c35f13464c4ae66e41ed",
+      "verifiedOn": "2026-12-05"
+    },
+    {
+      "id": "R9",
+      "title": "Satellite Clear‐Sky Observations Overestimate Surface Urban Heat Islands in Humid Cities",
+      "authors": [
+        "Qiquan Yang",
+        "Yi Xu",
+        "Dawei Wen",
+        "Ting Hu",
+        "TC Chakraborty",
+        "Yue Liu",
+        "Rui Yao",
+        "Shurui Chen",
+        "Changjiang Xiao",
+        "Jie Yang"
+      ],
+      "journal": "Geophysical Research Letters",
+      "volume": "51",
+      "issue": "2",
+      "pages": null,
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            12
+          ]
+        ]
+      },
+      "doi": "10.1029/2023gl106995",
+      "url": "https://doi.org/10.1029/2023gl106995",
+      "metadataVerificationUrl": "https://api.crossref.org/works/10.1029/2023gl106995",
+      "metadataSha256": "3b618cb4c46a1b8112305081b6c53a3f02b5c94549141ac2b540b0f5f7d7159d",
+      "verifiedOn": "2026-12-05"
+    },
+    {
+      "id": "U1",
+      "title": "Landsat Collection 2 Surface Temperature",
+      "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature",
+      "verifiedOn": "2026-12-05",
+      "verification": "Official product URL; U1 direct opening unavailable in web tool, supported by U2/U3 and original MTL"
+    },
+    {
+      "id": "U2",
+      "title": "Landsat Collection 2 Quality Assessment Bands",
+      "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands",
+      "verifiedOn": "2026-12-05",
+      "verification": "Official product documentation read via web search/open"
+    },
+    {
+      "id": "U3",
+      "title": "Landsat Collection 2 Known Issues",
+      "url": "https://www.usgs.gov/landsat-missions/landsat-collection-2-known-issues",
+      "verifiedOn": "2026-12-05",
+      "verification": "Official product documentation read via web search/open"
+    },
+    {
+      "id": "N1",
+      "title": "Global Hourly Integrated Surface Database",
+      "url": "https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+      "verifiedOn": "2026-12-05",
+      "verification": "Official product documentation read via web search/open"
+    },
+    {
+      "id": "P1",
+      "title": "NASA POWER source resolution guidance",
+      "url": "https://power.larc.nasa.gov/docs/tutorials/",
+      "verifiedOn": "2026-12-05",
+      "verification": "Official product documentation read via web search/open"
+    }
+  ],
+  "rejectedCandidate": {
+    "doi": "10.1016/j.rse.2017.12.026",
+    "reason": "DOI resolves to CoastalDEM, not the Laraby uncertainty paper; excluded after metadata verification."
+  },
+  "limitations": [
+    "Crossref confirms publication identity, not applicability to Al Reem.",
+    "Literature supports scientific dimensions; no universal Al Reem meteorological tolerances were found.",
+    "No credentials, provider request, paid access or scientific endorsement obtained."
+  ]
+}

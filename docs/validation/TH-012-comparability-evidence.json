@@ -1,0 +1,2904 @@
+{
+  "schemaVersion": 1,
+  "scope": {
+    "projectId": "1bdc93b0-c696-5843-8a44-a30d7af9987b",
+    "aoiVersionId": "6862c7ae-8381-586d-9c82-f9b828eeca1c",
+    "hotspotRunId": "25484fa7-e582-47c3-bcff-4f534fb9ff50",
+    "geometrySha256": "49c119b231b7fef64d8eec53084688cb4d7d7d44ca9f8dd8120ce0670d038124",
+    "requestPoint": {
+      "type": "Point",
+      "coordinates": [
+        54.408571066,
+        24.492787052
+      ]
+    }
+  },
+  "sourceSnapshotSha256": "e2ab9679305c601e9cc6b5379c5ee0a424e645ac60a3f15c82729881003ab8d8",
+  "normalizedEvidenceSha256": "b79298c3b4a867fd5a0cb453b34bfd99c3a9ebc3d3dbf5b07968859bad756afc",
+  "retrievals": [
+    {
+      "url": "https://cds.climate.copernicus.eu/api/retrieve/v1/processes/reanalysis-era5-land/execution",
+      "method": "POST",
+      "retrievedAt": "2026-12-05T12:16:16.820355+00:00",
+      "authentication": "NONE",
+      "requestBody": {
+        "inputs": {
+          "variable": [
+            "2m_temperature"
+          ],
+          "year": [
+            "2023"
+          ],
+          "month": [
+            "06"
+          ],
+          "day": [
+            "04"
+          ],
+          "time": [
+            "06:00"
+          ],
+          "area": [
+            24.6,
+            54.3,
+            24.4,
+            54.6
+          ],
+          "data_format": "netcdf",
+          "download_format": "unarchived"
+        }
+      },
+      "httpStatus": 401,
+      "byteSize": 258,
+      "sha256": "eddddbf0e9356208653b0f442282697a5c57f25076503ca338588d0eaacd55d6",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://cds.climate.copernicus.eu/api/retrieve/v1/processes/reanalysis-era5-single-levels/execution",
+      "method": "POST",
+      "retrievedAt": "2026-12-05T12:16:19.151264+00:00",
+      "authentication": "NONE",
+      "requestBody": {
+        "inputs": {
+          "variable": [
+            "2m_temperature"
+          ],
+          "year": [
+            "2023"
+          ],
+          "month": [
+            "06"
+          ],
+          "day": [
+            "04"
+          ],
+          "time": [
+            "06:00"
+          ],
+          "area": [
+            24.6,
+            54.3,
+            24.4,
+            54.6
+          ],
+          "data_format": "netcdf",
+          "download_format": "unarchived",
+          "product_type": [
+            "reanalysis"
+          ]
+        }
+      },
+      "httpStatus": 401,
+      "byteSize": 267,
+      "sha256": "fcba139f2c8e67b7010de3a5e3d898ce3985cad63713c8b4e0999a476599a435",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=download",
+      "retrievedAt": "2026-12-05T11:45:21.712488+00:00",
+      "httpStatus": 200,
+      "byteSize": 424554,
+      "sha256": "bca6dbfb8c15d2a4336418710d9713d9010fdb60d5343f9e02d65e98f36d691d",
+      "contentType": "text/html; charset=utf-8",
+      "lastModified": null,
+      "finalUrl": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=download"
+    },
+    {
+      "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land?tab=download",
+      "retrievedAt": "2026-12-05T11:45:18.787108+00:00",
+      "httpStatus": 200,
+      "byteSize": 134972,
+      "sha256": "87234bafc89d74003803aab3b7da415ea45bcd007f4e18ca37abcc215997ab53",
+      "contentType": "text/html; charset=utf-8",
+      "lastModified": null,
+      "finalUrl": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land?tab=download"
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=41216099999&startDate=2023-06-04&endDate=2023-06-04&format=json&includeAttributes=true",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:50:55.969152+00:00",
+      "httpStatus": 200,
+      "byteSize": 15013,
+      "sha256": "d2d1e17c5777b530c036ffe1f4e96ba6a8e38ea2ff1d6a30197178d451ca430f",
+      "contentType": "application/json;charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=41216099999&startDate=2023-06-20&endDate=2023-06-20&format=json&includeAttributes=true",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:51:00.770131+00:00",
+      "httpStatus": 200,
+      "byteSize": 14406,
+      "sha256": "3663743939d4a6618d51a51a4b025456c6c41c556c6143313470265dd2064a0e",
+      "contentType": "application/json;charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=41216099999&startDate=2023-08-23&endDate=2023-08-23&format=json&includeAttributes=true",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:51:04.449241+00:00",
+      "httpStatus": 200,
+      "byteSize": 15198,
+      "sha256": "7898cdbd770323b3da1b03bbe0e24b5be39d4036697cc0c153539835d6c80433",
+      "contentType": "application/json;charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=41216099999&startDate=2023-09-08&endDate=2023-09-08&format=json&includeAttributes=true",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:51:08.454495+00:00",
+      "httpStatus": 200,
+      "byteSize": 14522,
+      "sha256": "4089168377bc6d33b544d11656c28514a9c5d90e7abbcf9c2920226d42f23967",
+      "contentType": "application/json;charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=41216099999&startDate=2023-09-24&endDate=2023-09-24&format=json&includeAttributes=true",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:51:12.133496+00:00",
+      "httpStatus": 200,
+      "byteSize": 14172,
+      "sha256": "38661ec0c629f8560bccbeb04b5eaaacb7742e3faa81367c6655d867bb24f9f4",
+      "contentType": "application/json;charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=41217099999&startDate=2023-06-04&endDate=2023-06-04&format=json&includeAttributes=true",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:50:57.679720+00:00",
+      "httpStatus": 200,
+      "byteSize": 16200,
+      "sha256": "985f00715fc9d64ed1c5cfeaf54bb22645f971bab8045642466807a82576a0aa",
+      "contentType": "application/json;charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=41217099999&startDate=2023-06-20&endDate=2023-06-20&format=json&includeAttributes=true",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:51:01.779506+00:00",
+      "httpStatus": 200,
+      "byteSize": 14513,
+      "sha256": "884c74a0708d31cc15855d2ceb4092fa0c070d6b05be8ef8e4f1eb1a1d1381be",
+      "contentType": "application/json;charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=41217099999&startDate=2023-08-23&endDate=2023-08-23&format=json&includeAttributes=true",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:51:05.675002+00:00",
+      "httpStatus": 200,
+      "byteSize": 16120,
+      "sha256": "ab02f3187839a0e6b908112f02a91f0f72fcc18b4dcaacfbbbb8e3974e94ac5e",
+      "contentType": "application/json;charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=41217099999&startDate=2023-09-08&endDate=2023-09-08&format=json&includeAttributes=true",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:51:09.366486+00:00",
+      "httpStatus": 200,
+      "byteSize": 15184,
+      "sha256": "db012e51b306ac3dc61f20462ade10177bca03f8a9e881c88339766210a9c7d7",
+      "contentType": "application/json;charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=41217099999&startDate=2023-09-24&endDate=2023-09-24&format=json&includeAttributes=true",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:51:13.349435+00:00",
+      "httpStatus": 200,
+      "byteSize": 15109,
+      "sha256": "d01ca3b631fafda79222d7fbb466a7394afa4c661c1beaafd6fa53db3aa969df",
+      "contentType": "application/json;charset=utf-8",
+      "lastModified": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/pub/data/noaa/isd-history.csv",
+      "retrievedAt": "2026-12-05T11:43:50.611117+00:00",
+      "httpStatus": 200,
+      "byteSize": 2914601,
+      "sha256": "1994747ab4af1b97e63adb434b4d0d022f2daee76f0c144ea9ab46be2d906604",
+      "contentType": "text/csv",
+      "lastModified": "Sat, 30 Aug 2025 00:02:02 GMT"
+    },
+    {
+      "url": "https://www.ncm.gov.ae/",
+      "retrievedAt": "2026-12-05T11:45:24.712745+00:00",
+      "httpStatus": 200,
+      "byteSize": 43279,
+      "sha256": "3c82f95c14d9ba19a4b14832060cb19ea602c28f9be5928e220881ed29df6227",
+      "contentType": "text/html; charset=UTF-8",
+      "lastModified": null,
+      "finalUrl": "https://www.ncm.gov.ae/"
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/data/global-hourly/access/2023/41216099999.csv",
+      "retrievedAt": "2026-12-05T11:43:56.084540+00:00",
+      "httpStatus": 200,
+      "byteSize": 36822,
+      "sha256": "48661c476a2bde160781f149d112592fa9ef719376f181049b351a585491d9a2",
+      "contentType": "text/html",
+      "lastModified": "Mon, 24 Nov 2025 20:33:43 GMT"
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/data/global-hourly/access/2023/41217099999.csv",
+      "retrievedAt": "2026-12-05T11:43:58.607451+00:00",
+      "httpStatus": 200,
+      "byteSize": 36822,
+      "sha256": "48661c476a2bde160781f149d112592fa9ef719376f181049b351a585491d9a2",
+      "contentType": "text/html",
+      "lastModified": "Mon, 24 Nov 2025 20:33:43 GMT"
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/pub/data/noaa/2023/412160-99999-2023.gz",
+      "retrievedAt": "2026-12-05T11:45:13.137163+00:00",
+      "httpStatus": 200,
+      "byteSize": 318607,
+      "sha256": "8888257ff757cf515f8307387b630ed1ffd396c4e03dcf91c4792e111856a0bf",
+      "contentType": "application/gzip",
+      "lastModified": "Fri, 05 Jan 2024 19:55:48 GMT",
+      "finalUrl": "https://www.ncei.noaa.gov/pub/data/noaa/2023/412160-99999-2023.gz"
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/pub/data/noaa/2023/412170-99999-2023.gz",
+      "retrievedAt": "2026-12-05T11:45:15.279142+00:00",
+      "httpStatus": 200,
+      "byteSize": 333360,
+      "sha256": "76395af11fd002d18f372fa25edd27142ce613edb83039beb9da3968b93386e7",
+      "contentType": "application/gzip",
+      "lastModified": "Fri, 05 Jan 2024 19:55:49 GMT",
+      "finalUrl": "https://www.ncei.noaa.gov/pub/data/noaa/2023/412170-99999-2023.gz"
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=41216099999&startDate=2023-06-04&endDate=2023-06-04&format=json&includeAttributes=true",
+      "retrievedAt": "2026-12-05T11:45:17.385667+00:00",
+      "httpStatus": 200,
+      "byteSize": 15013,
+      "sha256": "d2d1e17c5777b530c036ffe1f4e96ba6a8e38ea2ff1d6a30197178d451ca430f",
+      "contentType": "application/json;charset=utf-8",
+      "lastModified": null,
+      "finalUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=41216099999&startDate=2023-06-04&endDate=2023-06-04&format=json&includeAttributes=true"
+    },
+    {
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M,T2MDEW,RH2M,WS10M,WD10M,ALLSKY_SFC_SW_DWN,PRECTOTCORR&community=RE&longitude=54.408571066&latitude=24.492787052&start=20230604&end=20230604&format=JSON&time-standard=UTC",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:50:53.515860+00:00",
+      "httpStatus": 200,
+      "byteSize": 4079,
+      "sha256": "809013a9c5c47a9e46f093d1f856c6214a3480f5b6dc7984dfa6c3b827212deb",
+      "contentType": "application/json",
+      "lastModified": null
+    },
+    {
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M,T2MDEW,RH2M,WS10M,WD10M,ALLSKY_SFC_SW_DWN,PRECTOTCORR&community=RE&longitude=54.408571066&latitude=24.492787052&start=20230620&end=20230620&format=JSON&time-standard=UTC",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:50:59.065329+00:00",
+      "httpStatus": 200,
+      "byteSize": 4085,
+      "sha256": "1d6835bd171690a722a8d5adf178fa94f15ac6a50b858836f0292d40bc67eb8f",
+      "contentType": "application/json",
+      "lastModified": null
+    },
+    {
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M,T2MDEW,RH2M,WS10M,WD10M,ALLSKY_SFC_SW_DWN,PRECTOTCORR&community=RE&longitude=54.408571066&latitude=24.492787052&start=20230823&end=20230823&format=JSON&time-standard=UTC",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:51:02.837485+00:00",
+      "httpStatus": 200,
+      "byteSize": 4103,
+      "sha256": "3adb916d5dd82e504295a5fd577b85c713e68861f5d1484dc9cd1f38365f9ef7",
+      "contentType": "application/json",
+      "lastModified": null
+    },
+    {
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M,T2MDEW,RH2M,WS10M,WD10M,ALLSKY_SFC_SW_DWN,PRECTOTCORR&community=RE&longitude=54.408571066&latitude=24.492787052&start=20230908&end=20230908&format=JSON&time-standard=UTC",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:51:06.901767+00:00",
+      "httpStatus": 200,
+      "byteSize": 4083,
+      "sha256": "e4b13f4daf5ce297c3d27d6c90733aa2d251b3fa0ba454337c9f8e16db8d4632",
+      "contentType": "application/json",
+      "lastModified": null
+    },
+    {
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M,T2MDEW,RH2M,WS10M,WD10M,ALLSKY_SFC_SW_DWN,PRECTOTCORR&community=RE&longitude=54.408571066&latitude=24.492787052&start=20230924&end=20230924&format=JSON&time-standard=UTC",
+      "method": "GET",
+      "retrievedAt": "2026-12-05T11:51:10.603666+00:00",
+      "httpStatus": 200,
+      "byteSize": 4072,
+      "sha256": "216d6af0d5525e6b220c6c34123784160f62856c88e7d05264115809aa1d34b0",
+      "contentType": "application/json",
+      "lastModified": null
+    },
+    {
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M,T2MDEW,RH2M,WS10M,WD10M,ALLSKY_SFC_SW_DWN,PRECTOTCORR&community=RE&longitude=54.408571066&latitude=24.492787052&start=20230604&end=20230604&format=JSON&time-standard=UTC",
+      "retrievedAt": "2026-12-05T11:43:54.325559+00:00",
+      "httpStatus": 200,
+      "byteSize": 4078,
+      "sha256": "1aa698b4f84da67f7cf1d6e5bdfca05950e42dad53f5a2c93620ec80d6d8628e",
+      "contentType": "application/json",
+      "lastModified": null
+    }
+  ],
+  "publishedExploratorySummary": {
+    "config": {
+      "thresholdK": 3.0,
+      "connectivity": 8,
+      "bootstrapSeed": 42,
+      "bootstrapUnit": "ACQUISITION_DATE",
+      "minimumScenes": 5,
+      "bootstrapIterations": 200,
+      "minimumSceneCoverage": 0.7,
+      "persistenceThreshold": 0.6,
+      "minimumComponentCells": 3,
+      "minimumReferenceCells": 30,
+      "minimumReferenceCoverage": 0.7
+    },
+    "scenes": [
+      {
+        "date": "2023-06-04",
+        "sceneId": "LC09_L2SP_160043_20230604_02_T1",
+        "anomalyLabel": "Urban-relative LST anomaly",
+        "referenceKind": "URBAN_RELATIVE",
+        "referenceMedianC": 46.26479148864746,
+        "sceneValidFraction": 0.7920926791133243,
+        "referenceValidCells": 708,
+        "referenceMissingReason": null,
+        "referenceValidFraction": 1.0
+      },
+      {
+        "date": "2023-06-20",
+        "sceneId": "LC09_L2SP_160043_20230620_02_T1",
+        "anomalyLabel": "Urban-relative LST anomaly",
+        "referenceKind": "URBAN_RELATIVE",
+        "referenceMedianC": 52.833621978759766,
+        "sceneValidFraction": 0.7920926791133243,
+        "referenceValidCells": 708,
+        "referenceMissingReason": null,
+        "referenceValidFraction": 1.0
+      },
+      {
+        "date": "2023-08-23",
+        "sceneId": "LC09_L2SP_160043_20230823_02_T1",
+        "anomalyLabel": "Urban-relative LST anomaly",
+        "referenceKind": "URBAN_RELATIVE",
+        "referenceMedianC": 50.19090461730957,
+        "sceneValidFraction": 0.7920926791133243,
+        "referenceValidCells": 708,
+        "referenceMissingReason": null,
+        "referenceValidFraction": 1.0
+      },
+      {
+        "date": "2023-09-08",
+        "sceneId": "LC09_L2SP_160043_20230908_02_T1",
+        "anomalyLabel": "Urban-relative LST anomaly",
+        "referenceKind": "URBAN_RELATIVE",
+        "referenceMedianC": 46.00005340576172,
+        "sceneValidFraction": 0.7920926791133243,
+        "referenceValidCells": 708,
+        "referenceMissingReason": null,
+        "referenceValidFraction": 1.0
+      },
+      {
+        "date": "2023-09-24",
+        "sceneId": "LC09_L2SP_160043_20230924_02_T1",
+        "anomalyLabel": "Urban-relative LST anomaly",
+        "referenceKind": "URBAN_RELATIVE",
+        "referenceMedianC": 44.27741813659668,
+        "sceneValidFraction": 0.7920926791133243,
+        "referenceValidCells": 708,
+        "referenceMissingReason": null,
+        "referenceValidFraction": 1.0
+      }
+    ],
+    "aoiCells": 1055,
+    "limitations": [
+      "Exploratory urban-relative LST persistence; not nonurban SUHI, air temperature or UTCI.",
+      "Weather, coastal-distance, elevation and contemporary land-cover comparability are NOT_ESTABLISHED.",
+      "Five sampled dates in one summer do not establish long-term climatological persistence.",
+      "No causal, cooling, personal heat-risk or operational inference; scientific review PENDING and independent validation NOT_PERFORMED."
+    ],
+    "reviewStatus": "PENDING",
+    "sourceRunIds": [
+      "edf800ef-1fb8-4516-baee-2f45fef64343",
+      "7203fb8f-b628-4fb0-986a-cfbc98526e46",
+      "93f3ea01-577b-4ab3-975d-b3150747b87d",
+      "9836d974-b509-416b-9579-f079f9864cec",
+      "6fadf204-63ad-4a37-bb4b-9b21a1456e8b"
+    ],
+    "evidenceClass": "OBSERVED",
+    "referenceKind": "URBAN_RELATIVE",
+    "componentCells": 13,
+    "componentCount": 3,
+    "operationalUse": false,
+    "referenceCells": 708,
+    "publicationStatus": "EXPLORATORY",
+    "uniqueObservations": 5,
+    "comparabilityStatus": "PARTIAL",
+    "referenceDefinition": "Fixed full accepted cells from the first chronological source; per-scene median.",
+    "cellsWithPersistence": 708,
+    "weatherComparability": "NOT_ESTABLISHED",
+    "independentValidation": "NOT_PERFORMED",
+    "matchedReferenceStatus": "NOT_APPROVED",
+    "validPersistenceAreaFraction": 0.7920926791133243
+  },
+  "acquisitions": [
+    {
+      "sceneId": "LC09_L2SP_160043_20230604_02_T1",
+      "lstRunId": "edf800ef-1fb8-4516-baee-2f45fef64343",
+      "acquisitionRunId": "6d955e18-43b1-4977-ac80-9a106370deec",
+      "mtlAssetId": "57faa46c-e3a6-40d0-a940-c3d5c88cedcd",
+      "mtlSha256": "2c8c3294ac1d50e580dcd21df6ba4ce52597ca16b50614f2ed9ff979915e1719",
+      "mtlFormat": "mtl.xml",
+      "nativeAcquiredAt": "2023-06-04T06:46:01.6110179Z",
+      "publishedAcquiredAt": "2023-06-04T06:46:01.611017Z",
+      "acquiredAtDubaiNative": "2023-06-04T10:46:01.6110179+04:00",
+      "timestampComparison": "EQUAL_AFTER_NATIVE_FRACTION_TRUNCATION_TO_MICROSECONDS",
+      "spacecraft": "LANDSAT_9",
+      "sensor": "OLI_TIRS",
+      "path": 160,
+      "row": 43,
+      "solarElevationDegrees": 68.91092103,
+      "solarAzimuthDegrees": 91.13376915,
+      "sceneCloudPercent": 0.0,
+      "sceneLandCloudPercent": 0.0,
+      "nativeThermalResolutionMeters": 100,
+      "deliveredPixelMeters": 30,
+      "analysisGridMeters": 100,
+      "evidenceClass": "OBSERVED",
+      "reviewStatus": "PENDING",
+      "stacAssetId": "d999e4de-b0cb-4b33-a988-b41016d452f7",
+      "stacSha256": "c716b8cda4d089ddd5185e6f1cafff9f8083386f4d721673503fb0ba781ab447",
+      "recordedMtlLicense": "USGS-public-domain",
+      "thermalSourceSha256": "79536f08c6929ecd7dbb64901e602c67a05e965108bc6b963113d7828b60d4d3",
+      "sourceGridSha256": "85c5b470bdfe48164675ade031159d66451806b7d281801095ab942bc5b36537",
+      "power": {
+        "sourceSha256": "809013a9c5c47a9e46f093d1f856c6214a3480f5b6dc7984dfa6c3b827212deb",
+        "api": {
+          "version": "v2.10.5",
+          "name": "POWER Hourly API"
+        },
+        "variablesAroundAcquisition": {
+          "T2M": {
+            "unit": "C",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-04T06:00:00+00:00",
+                "value": 33.19,
+                "nullReason": null,
+                "labelOffsetSeconds": -2761.611017
+              },
+              {
+                "timeLabelUtc": "2023-06-04T07:00:00+00:00",
+                "value": 34.39,
+                "nullReason": null,
+                "labelOffsetSeconds": 838.388983
+              }
+            ]
+          },
+          "T2MDEW": {
+            "unit": "C",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-04T06:00:00+00:00",
+                "value": 23.18,
+                "nullReason": null,
+                "labelOffsetSeconds": -2761.611017
+              },
+              {
+                "timeLabelUtc": "2023-06-04T07:00:00+00:00",
+                "value": 22.75,
+                "nullReason": null,
+                "labelOffsetSeconds": 838.388983
+              }
+            ]
+          },
+          "RH2M": {
+            "unit": "%",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-04T06:00:00+00:00",
+                "value": 56.27,
+                "nullReason": null,
+                "labelOffsetSeconds": -2761.611017
+              },
+              {
+                "timeLabelUtc": "2023-06-04T07:00:00+00:00",
+                "value": 51.73,
+                "nullReason": null,
+                "labelOffsetSeconds": 838.388983
+              }
+            ]
+          },
+          "WS10M": {
+            "unit": "m/s",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-04T06:00:00+00:00",
+                "value": 2.98,
+                "nullReason": null,
+                "labelOffsetSeconds": -2761.611017
+              },
+              {
+                "timeLabelUtc": "2023-06-04T07:00:00+00:00",
+                "value": 2.54,
+                "nullReason": null,
+                "labelOffsetSeconds": 838.388983
+              }
+            ]
+          },
+          "WD10M": {
+            "unit": "Degrees",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-04T06:00:00+00:00",
+                "value": 187.1,
+                "nullReason": null,
+                "labelOffsetSeconds": -2761.611017
+              },
+              {
+                "timeLabelUtc": "2023-06-04T07:00:00+00:00",
+                "value": 196.2,
+                "nullReason": null,
+                "labelOffsetSeconds": 838.388983
+              }
+            ]
+          },
+          "ALLSKY_SFC_SW_DWN": {
+            "unit": "Wh/m^2",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              1,
+              1
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-04T06:00:00+00:00",
+                "value": 815.4,
+                "nullReason": null,
+                "labelOffsetSeconds": -2761.611017
+              },
+              {
+                "timeLabelUtc": "2023-06-04T07:00:00+00:00",
+                "value": 906.22,
+                "nullReason": null,
+                "labelOffsetSeconds": 838.388983
+              }
+            ]
+          },
+          "PRECTOTCORR": {
+            "unit": "mm/hour",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-04T06:00:00+00:00",
+                "value": 0.0,
+                "nullReason": null,
+                "labelOffsetSeconds": -2761.611017
+              },
+              {
+                "timeLabelUtc": "2023-06-04T07:00:00+00:00",
+                "value": 0.0,
+                "nullReason": null,
+                "labelOffsetSeconds": 838.388983
+              }
+            ]
+          }
+        }
+      },
+      "stations": [
+        {
+          "provider": "NOAA NCEI ISD",
+          "stationId": "41216099999",
+          "name": "BATEEN, AE",
+          "evidenceClass": "OBSERVED",
+          "spatialSupport": "STATION_POINT; footprint representativeness unknown",
+          "sensorHeightsMeters": null,
+          "sensorHeightsNullReason": "NOT_PROVIDED_IN_SERVICE_RESPONSE",
+          "radiation": null,
+          "radiationNullReason": "NOT_INGESTED_FROM_THIS_PRODUCT",
+          "records": [
+            {
+              "observedAtUtc": "2023-06-04T06:00:00Z",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 32.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 26.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0260",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 2.6,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 220.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "220",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2761.611017
+            },
+            {
+              "observedAtUtc": "2023-06-04T06:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 32.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 26.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0260",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 2.6,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 220.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "220",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2761.611017
+            },
+            {
+              "observedAtUtc": "2023-06-04T07:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 34.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0340",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 24.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0240",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 2.6,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": null,
+                "unit": "degree_from_north",
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": 838.388983
+            }
+          ],
+          "reviewStatus": "PENDING",
+          "use": "BACKGROUND_STATION_EVIDENCE_ONLY",
+          "sourceSha256": "d2d1e17c5777b530c036ffe1f4e96ba6a8e38ea2ff1d6a30197178d451ca430f",
+          "dayRecordCount": 32
+        },
+        {
+          "provider": "NOAA NCEI ISD",
+          "stationId": "41217099999",
+          "name": "ABU DHABI INTERNATIONAL, AE",
+          "evidenceClass": "OBSERVED",
+          "spatialSupport": "STATION_POINT; footprint representativeness unknown",
+          "sensorHeightsMeters": null,
+          "sensorHeightsNullReason": "NOT_PROVIDED_IN_SERVICE_RESPONSE",
+          "radiation": null,
+          "radiationNullReason": "NOT_INGESTED_FROM_THIS_PRODUCT",
+          "records": [
+            {
+              "observedAtUtc": "2023-06-04T06:00:00Z",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 32.3,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0323",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 23.4,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0234",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 4.6,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0046",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 160.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "160",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2761.611017
+            },
+            {
+              "observedAtUtc": "2023-06-04T06:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 32.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 23.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0230",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 4.6,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0046",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 160.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "160",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2761.611017
+            },
+            {
+              "observedAtUtc": "2023-06-04T07:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 35.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0350",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 21.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0210",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 4.6,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0046",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 190.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "190",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": 838.388983
+            }
+          ],
+          "reviewStatus": "PENDING",
+          "use": "BACKGROUND_STATION_EVIDENCE_ONLY",
+          "sourceSha256": "985f00715fc9d64ed1c5cfeaf54bb22645f971bab8045642466807a82576a0aa",
+          "dayRecordCount": 34
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230620_02_T1",
+      "lstRunId": "7203fb8f-b628-4fb0-986a-cfbc98526e46",
+      "acquisitionRunId": "edb12bc0-c76f-4f08-870e-cdb84c750c64",
+      "mtlAssetId": "195a9480-7d0e-4965-8d4e-10e87c9d552c",
+      "mtlSha256": "8cb7c02c8c74935808d49207850abc3d320987c47f9d4ebef9a510449a2914a0",
+      "mtlFormat": "mtl.xml",
+      "nativeAcquiredAt": "2023-06-20T06:45:53.8289810Z",
+      "publishedAcquiredAt": "2023-06-20T06:45:53.828981Z",
+      "acquiredAtDubaiNative": "2023-06-20T10:45:53.8289810+04:00",
+      "timestampComparison": "EQUAL_AFTER_NATIVE_FRACTION_TRUNCATION_TO_MICROSECONDS",
+      "spacecraft": "LANDSAT_9",
+      "sensor": "OLI_TIRS",
+      "path": 160,
+      "row": 43,
+      "solarElevationDegrees": 68.33795769,
+      "solarAzimuthDegrees": 88.04213753,
+      "sceneCloudPercent": 0.0,
+      "sceneLandCloudPercent": 0.0,
+      "nativeThermalResolutionMeters": 100,
+      "deliveredPixelMeters": 30,
+      "analysisGridMeters": 100,
+      "evidenceClass": "OBSERVED",
+      "reviewStatus": "PENDING",
+      "stacAssetId": "8f810fa3-842d-44e3-9f74-a21f0604b530",
+      "stacSha256": "cd39b7a40229fc03c63e3b4be08a53ca9b9f9e9cedeea4eefa290f32acfafeb4",
+      "recordedMtlLicense": "USGS-public-domain",
+      "thermalSourceSha256": "da9203a2433e4c9875fd00170f6fc366bd00f78717a1533dab03e600613fc795",
+      "sourceGridSha256": "3fccd35ab5a2e4a1efb89255c394c5b4d60fbd4bdb7966732cc2f6291be2812c",
+      "power": {
+        "sourceSha256": "1d6835bd171690a722a8d5adf178fa94f15ac6a50b858836f0292d40bc67eb8f",
+        "api": {
+          "version": "v2.10.5",
+          "name": "POWER Hourly API"
+        },
+        "variablesAroundAcquisition": {
+          "T2M": {
+            "unit": "C",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-20T06:00:00+00:00",
+                "value": 36.59,
+                "nullReason": null,
+                "labelOffsetSeconds": -2753.828981
+              },
+              {
+                "timeLabelUtc": "2023-06-20T07:00:00+00:00",
+                "value": 37.37,
+                "nullReason": null,
+                "labelOffsetSeconds": 846.171019
+              }
+            ]
+          },
+          "T2MDEW": {
+            "unit": "C",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-20T06:00:00+00:00",
+                "value": 20.17,
+                "nullReason": null,
+                "labelOffsetSeconds": -2753.828981
+              },
+              {
+                "timeLabelUtc": "2023-06-20T07:00:00+00:00",
+                "value": 20.22,
+                "nullReason": null,
+                "labelOffsetSeconds": 846.171019
+              }
+            ]
+          },
+          "RH2M": {
+            "unit": "%",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-20T06:00:00+00:00",
+                "value": 40.15,
+                "nullReason": null,
+                "labelOffsetSeconds": -2753.828981
+              },
+              {
+                "timeLabelUtc": "2023-06-20T07:00:00+00:00",
+                "value": 38.74,
+                "nullReason": null,
+                "labelOffsetSeconds": 846.171019
+              }
+            ]
+          },
+          "WS10M": {
+            "unit": "m/s",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-20T06:00:00+00:00",
+                "value": 1.54,
+                "nullReason": null,
+                "labelOffsetSeconds": -2753.828981
+              },
+              {
+                "timeLabelUtc": "2023-06-20T07:00:00+00:00",
+                "value": 2.05,
+                "nullReason": null,
+                "labelOffsetSeconds": 846.171019
+              }
+            ]
+          },
+          "WD10M": {
+            "unit": "Degrees",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-20T06:00:00+00:00",
+                "value": 251.4,
+                "nullReason": null,
+                "labelOffsetSeconds": -2753.828981
+              },
+              {
+                "timeLabelUtc": "2023-06-20T07:00:00+00:00",
+                "value": 263.0,
+                "nullReason": null,
+                "labelOffsetSeconds": 846.171019
+              }
+            ]
+          },
+          "ALLSKY_SFC_SW_DWN": {
+            "unit": "Wh/m^2",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              1,
+              1
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-20T06:00:00+00:00",
+                "value": 758.33,
+                "nullReason": null,
+                "labelOffsetSeconds": -2753.828981
+              },
+              {
+                "timeLabelUtc": "2023-06-20T07:00:00+00:00",
+                "value": 860.15,
+                "nullReason": null,
+                "labelOffsetSeconds": 846.171019
+              }
+            ]
+          },
+          "PRECTOTCORR": {
+            "unit": "mm/hour",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-06-20T06:00:00+00:00",
+                "value": 0.0,
+                "nullReason": null,
+                "labelOffsetSeconds": -2753.828981
+              },
+              {
+                "timeLabelUtc": "2023-06-20T07:00:00+00:00",
+                "value": 0.0,
+                "nullReason": null,
+                "labelOffsetSeconds": 846.171019
+              }
+            ]
+          }
+        }
+      },
+      "stations": [
+        {
+          "provider": "NOAA NCEI ISD",
+          "stationId": "41216099999",
+          "name": "BATEEN, AE",
+          "evidenceClass": "OBSERVED",
+          "spatialSupport": "STATION_POINT; footprint representativeness unknown",
+          "sensorHeightsMeters": null,
+          "sensorHeightsNullReason": "NOT_PROVIDED_IN_SERVICE_RESPONSE",
+          "radiation": null,
+          "radiationNullReason": "NOT_INGESTED_FROM_THIS_PRODUCT",
+          "records": [
+            {
+              "observedAtUtc": "2023-06-20T06:00:00Z",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 38.3,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0383",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 17.6,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0176",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 1.0,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0010",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": null,
+                "unit": "degree_from_north",
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2753.828981
+            },
+            {
+              "observedAtUtc": "2023-06-20T06:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 38.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0380",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 18.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0180",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 1.0,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0010",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": null,
+                "unit": "degree_from_north",
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2753.828981
+            },
+            {
+              "observedAtUtc": "2023-06-20T07:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 41.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0410",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 16.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0160",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 1.0,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0010",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": null,
+                "unit": "degree_from_north",
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": 846.171019
+            }
+          ],
+          "reviewStatus": "PENDING",
+          "use": "BACKGROUND_STATION_EVIDENCE_ONLY",
+          "sourceSha256": "3663743939d4a6618d51a51a4b025456c6c41c556c6143313470265dd2064a0e",
+          "dayRecordCount": 32
+        },
+        {
+          "provider": "NOAA NCEI ISD",
+          "stationId": "41217099999",
+          "name": "ABU DHABI INTERNATIONAL, AE",
+          "evidenceClass": "OBSERVED",
+          "spatialSupport": "STATION_POINT; footprint representativeness unknown",
+          "sensorHeightsMeters": null,
+          "sensorHeightsNullReason": "NOT_PROVIDED_IN_SERVICE_RESPONSE",
+          "radiation": null,
+          "radiationNullReason": "NOT_INGESTED_FROM_THIS_PRODUCT",
+          "records": [
+            {
+              "observedAtUtc": "2023-06-20T06:00:00Z",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 38.5,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0385",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 16.7,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0167",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 2.1,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 80.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "080",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2753.828981
+            },
+            {
+              "observedAtUtc": "2023-06-20T06:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 39.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0390",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 17.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0170",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 2.1,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 80.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "080",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2753.828981
+            },
+            {
+              "observedAtUtc": "2023-06-20T07:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 41.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0410",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 16.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0160",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 1.5,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 30.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "030",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": 846.171019
+            }
+          ],
+          "reviewStatus": "PENDING",
+          "use": "BACKGROUND_STATION_EVIDENCE_ONLY",
+          "sourceSha256": "884c74a0708d31cc15855d2ceb4092fa0c070d6b05be8ef8e4f1eb1a1d1381be",
+          "dayRecordCount": 32
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230823_02_T1",
+      "lstRunId": "93f3ea01-577b-4ab3-975d-b3150747b87d",
+      "acquisitionRunId": "4d408b54-fb77-466a-9017-12670b9eb751",
+      "mtlAssetId": "d790b5a8-122b-4b79-9ba0-ffb3ee523dcf",
+      "mtlSha256": "2ef38151dea661c8f312814b1009c3be25535b399548d7f4bc9d33bb6cc839f1",
+      "mtlFormat": "mtl.xml",
+      "nativeAcquiredAt": "2023-08-23T06:46:25.5204680Z",
+      "publishedAcquiredAt": "2023-08-23T06:46:25.520468Z",
+      "acquiredAtDubaiNative": "2023-08-23T10:46:25.5204680+04:00",
+      "timestampComparison": "EQUAL_AFTER_NATIVE_FRACTION_TRUNCATION_TO_MICROSECONDS",
+      "spacecraft": "LANDSAT_9",
+      "sensor": "OLI_TIRS",
+      "path": 160,
+      "row": 43,
+      "solarElevationDegrees": 63.87647023,
+      "solarAzimuthDegrees": 115.69748794,
+      "sceneCloudPercent": 0.0,
+      "sceneLandCloudPercent": 0.0,
+      "nativeThermalResolutionMeters": 100,
+      "deliveredPixelMeters": 30,
+      "analysisGridMeters": 100,
+      "evidenceClass": "OBSERVED",
+      "reviewStatus": "PENDING",
+      "stacAssetId": "e2790d51-1287-4d09-843f-76010865d0a0",
+      "stacSha256": "f460734b24418c5d183413296e0c870e9a08de53c7e98c65a9b3bfadf4450005",
+      "recordedMtlLicense": "USGS-public-domain",
+      "thermalSourceSha256": "803901109dd04fa1b99a7133a16e4e63761f846b5297af83bb26f9685107eb97",
+      "sourceGridSha256": "9e0fa4141d8496b448ecc9bb102a6a805f4e653221f725407e1d5ae622fb0379",
+      "power": {
+        "sourceSha256": "3adb916d5dd82e504295a5fd577b85c713e68861f5d1484dc9cd1f38365f9ef7",
+        "api": {
+          "version": "v2.10.5",
+          "name": "POWER Hourly API"
+        },
+        "variablesAroundAcquisition": {
+          "T2M": {
+            "unit": "C",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-08-23T06:00:00+00:00",
+                "value": 37.5,
+                "nullReason": null,
+                "labelOffsetSeconds": -2785.520468
+              },
+              {
+                "timeLabelUtc": "2023-08-23T07:00:00+00:00",
+                "value": 38.3,
+                "nullReason": null,
+                "labelOffsetSeconds": 814.479532
+              }
+            ]
+          },
+          "T2MDEW": {
+            "unit": "C",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-08-23T06:00:00+00:00",
+                "value": 25.6,
+                "nullReason": null,
+                "labelOffsetSeconds": -2785.520468
+              },
+              {
+                "timeLabelUtc": "2023-08-23T07:00:00+00:00",
+                "value": 24.86,
+                "nullReason": null,
+                "labelOffsetSeconds": 814.479532
+              }
+            ]
+          },
+          "RH2M": {
+            "unit": "%",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-08-23T06:00:00+00:00",
+                "value": 52.27,
+                "nullReason": null,
+                "labelOffsetSeconds": -2785.520468
+              },
+              {
+                "timeLabelUtc": "2023-08-23T07:00:00+00:00",
+                "value": 49.05,
+                "nullReason": null,
+                "labelOffsetSeconds": 814.479532
+              }
+            ]
+          },
+          "WS10M": {
+            "unit": "m/s",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-08-23T06:00:00+00:00",
+                "value": 2.66,
+                "nullReason": null,
+                "labelOffsetSeconds": -2785.520468
+              },
+              {
+                "timeLabelUtc": "2023-08-23T07:00:00+00:00",
+                "value": 3.48,
+                "nullReason": null,
+                "labelOffsetSeconds": 814.479532
+              }
+            ]
+          },
+          "WD10M": {
+            "unit": "Degrees",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-08-23T06:00:00+00:00",
+                "value": 269.8,
+                "nullReason": null,
+                "labelOffsetSeconds": -2785.520468
+              },
+              {
+                "timeLabelUtc": "2023-08-23T07:00:00+00:00",
+                "value": 290.4,
+                "nullReason": null,
+                "labelOffsetSeconds": 814.479532
+              }
+            ]
+          },
+          "ALLSKY_SFC_SW_DWN": {
+            "unit": "Wh/m^2",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              1,
+              1
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-08-23T06:00:00+00:00",
+                "value": 773.75,
+                "nullReason": null,
+                "labelOffsetSeconds": -2785.520468
+              },
+              {
+                "timeLabelUtc": "2023-08-23T07:00:00+00:00",
+                "value": 871.05,
+                "nullReason": null,
+                "labelOffsetSeconds": 814.479532
+              }
+            ]
+          },
+          "PRECTOTCORR": {
+            "unit": "mm/hour",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-08-23T06:00:00+00:00",
+                "value": 0.03,
+                "nullReason": null,
+                "labelOffsetSeconds": -2785.520468
+              },
+              {
+                "timeLabelUtc": "2023-08-23T07:00:00+00:00",
+                "value": 0.03,
+                "nullReason": null,
+                "labelOffsetSeconds": 814.479532
+              }
+            ]
+          }
+        }
+      },
+      "stations": [
+        {
+          "provider": "NOAA NCEI ISD",
+          "stationId": "41216099999",
+          "name": "BATEEN, AE",
+          "evidenceClass": "OBSERVED",
+          "spatialSupport": "STATION_POINT; footprint representativeness unknown",
+          "sensorHeightsMeters": null,
+          "sensorHeightsNullReason": "NOT_PROVIDED_IN_SERVICE_RESPONSE",
+          "radiation": null,
+          "radiationNullReason": "NOT_INGESTED_FROM_THIS_PRODUCT",
+          "records": [
+            {
+              "observedAtUtc": "2023-08-23T06:00:00Z",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 35.1,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0351",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 27.5,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0275",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 2.1,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 220.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "220",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2785.520468
+            },
+            {
+              "observedAtUtc": "2023-08-23T06:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 35.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0350",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 28.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 2.1,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 220.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "220",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2785.520468
+            },
+            {
+              "observedAtUtc": "2023-08-23T07:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 37.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0370",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 25.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0250",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 2.6,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 230.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "230",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": 814.479532
+            }
+          ],
+          "reviewStatus": "PENDING",
+          "use": "BACKGROUND_STATION_EVIDENCE_ONLY",
+          "sourceSha256": "7898cdbd770323b3da1b03bbe0e24b5be39d4036697cc0c153539835d6c80433",
+          "dayRecordCount": 32
+        },
+        {
+          "provider": "NOAA NCEI ISD",
+          "stationId": "41217099999",
+          "name": "ABU DHABI INTERNATIONAL, AE",
+          "evidenceClass": "OBSERVED",
+          "spatialSupport": "STATION_POINT; footprint representativeness unknown",
+          "sensorHeightsMeters": null,
+          "sensorHeightsNullReason": "NOT_PROVIDED_IN_SERVICE_RESPONSE",
+          "radiation": null,
+          "radiationNullReason": "NOT_INGESTED_FROM_THIS_PRODUCT",
+          "records": [
+            {
+              "observedAtUtc": "2023-08-23T06:00:00Z",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 37.4,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0374",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 24.2,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0242",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 3.1,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 170.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "170",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2785.520468
+            },
+            {
+              "observedAtUtc": "2023-08-23T06:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 37.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0370",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 24.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0240",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 3.1,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 170.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "170",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2785.520468
+            },
+            {
+              "observedAtUtc": "2023-08-23T07:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 39.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0390",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 21.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0210",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 2.6,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 160.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "160",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": 814.479532
+            }
+          ],
+          "reviewStatus": "PENDING",
+          "use": "BACKGROUND_STATION_EVIDENCE_ONLY",
+          "sourceSha256": "ab02f3187839a0e6b908112f02a91f0f72fcc18b4dcaacfbbbb8e3974e94ac5e",
+          "dayRecordCount": 33
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230908_02_T1",
+      "lstRunId": "9836d974-b509-416b-9579-f079f9864cec",
+      "acquisitionRunId": "8d727603-737a-4401-bad1-20a489aeacb8",
+      "mtlAssetId": "7176a1f2-a888-4472-a901-88575aeff4db",
+      "mtlSha256": "253310326e9d2d48e3fb3d3199d71cad1da4ea92ce9d162d1bc04b38f8f004c6",
+      "mtlFormat": "mtl.xml",
+      "nativeAcquiredAt": "2023-09-08T06:46:35.8612840Z",
+      "publishedAcquiredAt": "2023-09-08T06:46:35.861284Z",
+      "acquiredAtDubaiNative": "2023-09-08T10:46:35.8612840+04:00",
+      "timestampComparison": "EQUAL_AFTER_NATIVE_FRACTION_TRUNCATION_TO_MICROSECONDS",
+      "spacecraft": "LANDSAT_9",
+      "sensor": "OLI_TIRS",
+      "path": 160,
+      "row": 43,
+      "solarElevationDegrees": 61.29124919,
+      "solarAzimuthDegrees": 127.17977822,
+      "sceneCloudPercent": 0.0,
+      "sceneLandCloudPercent": 0.0,
+      "nativeThermalResolutionMeters": 100,
+      "deliveredPixelMeters": 30,
+      "analysisGridMeters": 100,
+      "evidenceClass": "OBSERVED",
+      "reviewStatus": "PENDING",
+      "stacAssetId": "6fad74e4-ab19-46f6-98b0-fdeb56aad2b7",
+      "stacSha256": "2a5edd974571ceffa81f66a0cf9adc45f73faf8abc06571f731b4c3be55e1075",
+      "recordedMtlLicense": "USGS-public-domain",
+      "thermalSourceSha256": "f3b04813b93ea116a8066c928fbbd5731f4e11bb5c94b4f3da96779fba4c35e6",
+      "sourceGridSha256": "095b4ae2ff0aca73ce6390bf86bbd004a4dbfe2278f662f747cafe3cb7aab306",
+      "power": {
+        "sourceSha256": "e4b13f4daf5ce297c3d27d6c90733aa2d251b3fa0ba454337c9f8e16db8d4632",
+        "api": {
+          "version": "v2.10.5",
+          "name": "POWER Hourly API"
+        },
+        "variablesAroundAcquisition": {
+          "T2M": {
+            "unit": "C",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-08T06:00:00+00:00",
+                "value": 38.08,
+                "nullReason": null,
+                "labelOffsetSeconds": -2795.861284
+              },
+              {
+                "timeLabelUtc": "2023-09-08T07:00:00+00:00",
+                "value": 39.01,
+                "nullReason": null,
+                "labelOffsetSeconds": 804.138716
+              }
+            ]
+          },
+          "T2MDEW": {
+            "unit": "C",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-08T06:00:00+00:00",
+                "value": 20.02,
+                "nullReason": null,
+                "labelOffsetSeconds": -2795.861284
+              },
+              {
+                "timeLabelUtc": "2023-09-08T07:00:00+00:00",
+                "value": 20.36,
+                "nullReason": null,
+                "labelOffsetSeconds": 804.138716
+              }
+            ]
+          },
+          "RH2M": {
+            "unit": "%",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-08T06:00:00+00:00",
+                "value": 35.68,
+                "nullReason": null,
+                "labelOffsetSeconds": -2795.861284
+              },
+              {
+                "timeLabelUtc": "2023-09-08T07:00:00+00:00",
+                "value": 34.66,
+                "nullReason": null,
+                "labelOffsetSeconds": 804.138716
+              }
+            ]
+          },
+          "WS10M": {
+            "unit": "m/s",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-08T06:00:00+00:00",
+                "value": 5.49,
+                "nullReason": null,
+                "labelOffsetSeconds": -2795.861284
+              },
+              {
+                "timeLabelUtc": "2023-09-08T07:00:00+00:00",
+                "value": 4.01,
+                "nullReason": null,
+                "labelOffsetSeconds": 804.138716
+              }
+            ]
+          },
+          "WD10M": {
+            "unit": "Degrees",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-08T06:00:00+00:00",
+                "value": 164.9,
+                "nullReason": null,
+                "labelOffsetSeconds": -2795.861284
+              },
+              {
+                "timeLabelUtc": "2023-09-08T07:00:00+00:00",
+                "value": 168.5,
+                "nullReason": null,
+                "labelOffsetSeconds": 804.138716
+              }
+            ]
+          },
+          "ALLSKY_SFC_SW_DWN": {
+            "unit": "Wh/m^2",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              1,
+              1
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-08T06:00:00+00:00",
+                "value": 761.28,
+                "nullReason": null,
+                "labelOffsetSeconds": -2795.861284
+              },
+              {
+                "timeLabelUtc": "2023-09-08T07:00:00+00:00",
+                "value": 849.05,
+                "nullReason": null,
+                "labelOffsetSeconds": 804.138716
+              }
+            ]
+          },
+          "PRECTOTCORR": {
+            "unit": "mm/hour",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-08T06:00:00+00:00",
+                "value": 0.0,
+                "nullReason": null,
+                "labelOffsetSeconds": -2795.861284
+              },
+              {
+                "timeLabelUtc": "2023-09-08T07:00:00+00:00",
+                "value": 0.0,
+                "nullReason": null,
+                "labelOffsetSeconds": 804.138716
+              }
+            ]
+          }
+        }
+      },
+      "stations": [
+        {
+          "provider": "NOAA NCEI ISD",
+          "stationId": "41216099999",
+          "name": "BATEEN, AE",
+          "evidenceClass": "OBSERVED",
+          "spatialSupport": "STATION_POINT; footprint representativeness unknown",
+          "sensorHeightsMeters": null,
+          "sensorHeightsNullReason": "NOT_PROVIDED_IN_SERVICE_RESPONSE",
+          "radiation": null,
+          "radiationNullReason": "NOT_INGESTED_FROM_THIS_PRODUCT",
+          "records": [
+            {
+              "observedAtUtc": "2023-09-08T06:00:00Z",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 35.4,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0354",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 19.7,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0197",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 6.7,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0067",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 140.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2795.861284
+            },
+            {
+              "observedAtUtc": "2023-09-08T06:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 35.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0350",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 20.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0200",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 6.7,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0067",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 140.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2795.861284
+            },
+            {
+              "observedAtUtc": "2023-09-08T07:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 37.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0370",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 19.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0190",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 6.2,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0062",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 140.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": 804.138716
+            }
+          ],
+          "reviewStatus": "PENDING",
+          "use": "BACKGROUND_STATION_EVIDENCE_ONLY",
+          "sourceSha256": "4089168377bc6d33b544d11656c28514a9c5d90e7abbcf9c2920226d42f23967",
+          "dayRecordCount": 32
+        },
+        {
+          "provider": "NOAA NCEI ISD",
+          "stationId": "41217099999",
+          "name": "ABU DHABI INTERNATIONAL, AE",
+          "evidenceClass": "OBSERVED",
+          "spatialSupport": "STATION_POINT; footprint representativeness unknown",
+          "sensorHeightsMeters": null,
+          "sensorHeightsNullReason": "NOT_PROVIDED_IN_SERVICE_RESPONSE",
+          "radiation": null,
+          "radiationNullReason": "NOT_INGESTED_FROM_THIS_PRODUCT",
+          "records": [
+            {
+              "observedAtUtc": "2023-09-08T06:00:00Z",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 35.6,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0356",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 19.9,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0199",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 7.7,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0077",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 150.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2795.861284
+            },
+            {
+              "observedAtUtc": "2023-09-08T06:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 36.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0360",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 20.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0200",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 7.7,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0077",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 150.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2795.861284
+            },
+            {
+              "observedAtUtc": "2023-09-08T07:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 38.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0380",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 20.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0200",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 6.7,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0067",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 170.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "170",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": 804.138716
+            }
+          ],
+          "reviewStatus": "PENDING",
+          "use": "BACKGROUND_STATION_EVIDENCE_ONLY",
+          "sourceSha256": "db012e51b306ac3dc61f20462ade10177bca03f8a9e881c88339766210a9c7d7",
+          "dayRecordCount": 32
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230924_02_T1",
+      "lstRunId": "6fadf204-63ad-4a37-bb4b-9b21a1456e8b",
+      "acquisitionRunId": "a00b8a5a-3ebd-48eb-8d69-9b16037fa496",
+      "mtlAssetId": "9a3a8323-ea69-43c8-8a60-e0b9f780febc",
+      "mtlSha256": "370e8fe6fb9b1b6228a505830734dfd6ef5bcbfad54c9ea6139fd489d70e764e",
+      "mtlFormat": "mtl.json",
+      "nativeAcquiredAt": "2023-09-24T06:46:36.6541780Z",
+      "publishedAcquiredAt": "2023-09-24T06:46:36.654178Z",
+      "acquiredAtDubaiNative": "2023-09-24T10:46:36.6541780+04:00",
+      "timestampComparison": "EQUAL_AFTER_NATIVE_FRACTION_TRUNCATION_TO_MICROSECONDS",
+      "spacecraft": "LANDSAT_9",
+      "sensor": "OLI_TIRS",
+      "path": 160,
+      "row": 43,
+      "solarElevationDegrees": 57.6982858,
+      "solarAzimuthDegrees": 137.44145205,
+      "sceneCloudPercent": 0.03,
+      "sceneLandCloudPercent": 0.0,
+      "nativeThermalResolutionMeters": 100,
+      "deliveredPixelMeters": 30,
+      "analysisGridMeters": 100,
+      "evidenceClass": "OBSERVED",
+      "reviewStatus": "PENDING",
+      "stacAssetId": "b9632da6-e294-407e-bd33-daab59c63a3d",
+      "stacSha256": "a08d6d732e96d520461cf3d935515086ac4704985eed9486338c0ed4412380fa",
+      "recordedMtlLicense": "proprietary",
+      "thermalSourceSha256": "54e6558218261a0363f0caec1dfbeeef845cd576ddbbe955de3d58c1bc97b59e",
+      "sourceGridSha256": "7f9a08b8737a9598777825cf8a72f010ca165030fecc0a45bbb9313ad53d7332",
+      "power": {
+        "sourceSha256": "216d6af0d5525e6b220c6c34123784160f62856c88e7d05264115809aa1d34b0",
+        "api": {
+          "version": "v2.10.5",
+          "name": "POWER Hourly API"
+        },
+        "variablesAroundAcquisition": {
+          "T2M": {
+            "unit": "C",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-24T06:00:00+00:00",
+                "value": 38.01,
+                "nullReason": null,
+                "labelOffsetSeconds": -2796.654178
+              },
+              {
+                "timeLabelUtc": "2023-09-24T07:00:00+00:00",
+                "value": 38.91,
+                "nullReason": null,
+                "labelOffsetSeconds": 803.345822
+              }
+            ]
+          },
+          "T2MDEW": {
+            "unit": "C",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-24T06:00:00+00:00",
+                "value": 19.75,
+                "nullReason": null,
+                "labelOffsetSeconds": -2796.654178
+              },
+              {
+                "timeLabelUtc": "2023-09-24T07:00:00+00:00",
+                "value": 20.21,
+                "nullReason": null,
+                "labelOffsetSeconds": 803.345822
+              }
+            ]
+          },
+          "RH2M": {
+            "unit": "%",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-24T06:00:00+00:00",
+                "value": 35.4,
+                "nullReason": null,
+                "labelOffsetSeconds": -2796.654178
+              },
+              {
+                "timeLabelUtc": "2023-09-24T07:00:00+00:00",
+                "value": 34.7,
+                "nullReason": null,
+                "labelOffsetSeconds": 803.345822
+              }
+            ]
+          },
+          "WS10M": {
+            "unit": "m/s",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-24T06:00:00+00:00",
+                "value": 5.89,
+                "nullReason": null,
+                "labelOffsetSeconds": -2796.654178
+              },
+              {
+                "timeLabelUtc": "2023-09-24T07:00:00+00:00",
+                "value": 4.99,
+                "nullReason": null,
+                "labelOffsetSeconds": 803.345822
+              }
+            ]
+          },
+          "WD10M": {
+            "unit": "Degrees",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-24T06:00:00+00:00",
+                "value": 175.3,
+                "nullReason": null,
+                "labelOffsetSeconds": -2796.654178
+              },
+              {
+                "timeLabelUtc": "2023-09-24T07:00:00+00:00",
+                "value": 192.4,
+                "nullReason": null,
+                "labelOffsetSeconds": 803.345822
+              }
+            ]
+          },
+          "ALLSKY_SFC_SW_DWN": {
+            "unit": "Wh/m^2",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              1,
+              1
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-24T06:00:00+00:00",
+                "value": 637.0,
+                "nullReason": null,
+                "labelOffsetSeconds": -2796.654178
+              },
+              {
+                "timeLabelUtc": "2023-09-24T07:00:00+00:00",
+                "value": 793.67,
+                "nullReason": null,
+                "labelOffsetSeconds": 803.345822
+              }
+            ]
+          },
+          "PRECTOTCORR": {
+            "unit": "mm/hour",
+            "evidenceClass": "MODELLED",
+            "gridDegreesLatitudeLongitude": [
+              0.5,
+              0.625
+            ],
+            "temporalSupport": "PROVIDER_HOURLY_MEAN; exact averaging bounds not inferred",
+            "qaStatus": "PROVIDER_QA_NOT_EXPOSED",
+            "records": [
+              {
+                "timeLabelUtc": "2023-09-24T06:00:00+00:00",
+                "value": 0.0,
+                "nullReason": null,
+                "labelOffsetSeconds": -2796.654178
+              },
+              {
+                "timeLabelUtc": "2023-09-24T07:00:00+00:00",
+                "value": 0.0,
+                "nullReason": null,
+                "labelOffsetSeconds": 803.345822
+              }
+            ]
+          }
+        }
+      },
+      "stations": [
+        {
+          "provider": "NOAA NCEI ISD",
+          "stationId": "41216099999",
+          "name": "BATEEN, AE",
+          "evidenceClass": "OBSERVED",
+          "spatialSupport": "STATION_POINT; footprint representativeness unknown",
+          "sensorHeightsMeters": null,
+          "sensorHeightsNullReason": "NOT_PROVIDED_IN_SERVICE_RESPONSE",
+          "radiation": null,
+          "radiationNullReason": "NOT_INGESTED_FROM_THIS_PRODUCT",
+          "records": [
+            {
+              "observedAtUtc": "2023-09-24T06:00:00Z",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 37.4,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0374",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 16.3,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0163",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 5.7,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0057",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 140.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2796.654178
+            },
+            {
+              "observedAtUtc": "2023-09-24T06:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 37.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0370",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 16.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0160",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 5.7,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0057",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 140.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2796.654178
+            },
+            {
+              "observedAtUtc": "2023-09-24T07:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "stationElevationMeters": 4.87,
+              "airTemperature": {
+                "value": 39.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0390",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 16.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0160",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 4.6,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0046",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 150.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": 803.345822
+            }
+          ],
+          "reviewStatus": "PENDING",
+          "use": "BACKGROUND_STATION_EVIDENCE_ONLY",
+          "sourceSha256": "38661ec0c629f8560bccbeb04b5eaaacb7742e3faa81367c6655d867bb24f9f4",
+          "dayRecordCount": 32
+        },
+        {
+          "provider": "NOAA NCEI ISD",
+          "stationId": "41217099999",
+          "name": "ABU DHABI INTERNATIONAL, AE",
+          "evidenceClass": "OBSERVED",
+          "spatialSupport": "STATION_POINT; footprint representativeness unknown",
+          "sensorHeightsMeters": null,
+          "sensorHeightsNullReason": "NOT_PROVIDED_IN_SERVICE_RESPONSE",
+          "radiation": null,
+          "radiationNullReason": "NOT_INGESTED_FROM_THIS_PRODUCT",
+          "records": [
+            {
+              "observedAtUtc": "2023-09-24T06:00:00Z",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 38.4,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0384",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 16.6,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0166",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 7.2,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0072",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 150.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2796.654178
+            },
+            {
+              "observedAtUtc": "2023-09-24T06:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 38.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0380",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 17.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0170",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 7.2,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0072",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 150.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "N",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": -2796.654178
+            },
+            {
+              "observedAtUtc": "2023-09-24T07:00:00Z",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "providerQualityControl": "V020",
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "stationElevationMeters": 26.82,
+              "airTemperature": {
+                "value": 40.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0400",
+                "providerQualityCode": "1"
+              },
+              "dewPoint": {
+                "value": 16.0,
+                "unit": "degree_Celsius",
+                "nullReason": null,
+                "providerEncodedValue": "+0160",
+                "providerQualityCode": "1"
+              },
+              "windSpeed": {
+                "value": 6.2,
+                "unit": "m/s",
+                "nullReason": null,
+                "providerEncodedValue": "0062",
+                "providerQualityCode": "1"
+              },
+              "windDirection": {
+                "value": 160.0,
+                "unit": "degree_from_north",
+                "nullReason": null,
+                "providerEncodedValue": "160",
+                "providerQualityCode": "1"
+              },
+              "windTypeCode": "V",
+              "precipitationFieldsRaw": {},
+              "labelOffsetSeconds": 803.345822
+            }
+          ],
+          "reviewStatus": "PENDING",
+          "use": "BACKGROUND_STATION_EVIDENCE_ONLY",
+          "sourceSha256": "d01ca3b631fafda79222d7fbb466a7394afa4c661c1beaafd6fa53db3aa969df",
+          "dayRecordCount": 33
+        }
+      ]
+    }
+  ],
+  "assessment": {
+    "algorithm": {
+      "id": "COMPARABILITY_EVIDENCE_AUDIT",
+      "version": "1.0.0"
+    },
+    "uniqueAcquisitions": 5,
+    "uniqueDates": 5,
+    "fiveDistinctDatesPresent": true,
+    "scientificallyComparableScenes": null,
+    "comparableScenesNullReason": "NO_APPROVED_WEATHER_COMPARABILITY_POLICY_OR_REVIEW",
+    "weatherComparability": "NOT_ESTABLISHED",
+    "matchedReferenceStatus": "NOT_APPROVED",
+    "referenceEvidence": {
+      "kind": "URBAN_RELATIVE",
+      "fixedFullCells": 708,
+      "minimumCells": 30,
+      "minimumCoverage": 0.7,
+      "contemporaryLandCoverMatching": "NOT_ESTABLISHED",
+      "elevationMatching": "NOT_ESTABLISHED",
+      "coastalDistanceMatching": "NOT_ESTABLISHED"
+    },
+    "comparabilityStatus": "PARTIAL",
+    "taskStatus": "blocked",
+    "TH014Eligible": false,
+    "reviewStatus": "PENDING",
+    "independentValidation": "NOT_PERFORMED",
+    "operationalUse": false,
+    "requiredDecisions": [
+      "Scientifically approve variables, source representativeness, temporal support, weather grouping and exclusion rules; no new numerical thresholds are supplied by this audit.",
+      "Review all five acquisition conditions against those rules and record which scenes qualify.",
+      "Confirm continued approved urban-relative alternative; genuine matched-reference use requires contemporary matching evidence and separate scientific approval.",
+      "Retain exploratory labels; independent LST validation remains a separate operational-publication gate."
+    ]
+  },
+  "limitations": [
+    "Audit bundle only; original published scientific labels and all datasets remain unchanged.",
+    "Station-point and coarse model evidence are never 100 m urban-cell measurements.",
+    "Hour labels and station reports are shown without interpolation or approved temporal tolerance.",
+    "No antecedent window, weather similarity threshold, station height or matching weight was assumed.",
+    "NASA POWER is supplementary candidate context; use in the scientific gate requires a documented source decision.",
+    "Air observations do not validate radiometric LST; independent scientific validation NOT_PERFORMED."
+  ]
+}

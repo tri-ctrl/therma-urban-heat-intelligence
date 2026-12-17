@@ -1,0 +1,17 @@
+# A unique therma-it-* project isolates networks and test-only volumes.
+# No host ports; local developer services and datasets remain untouched.
+services:
+  postgres:
+    ports: !reset []
+  redis:
+    ports: !reset []
+  seaweedfs:
+    ports: !reset []
+  api:
+    ports: !reset []
+  science-api:
+    ports: !reset []
+  tile-server:
+    ports: !reset []
+  web:
+    ports: !reset []

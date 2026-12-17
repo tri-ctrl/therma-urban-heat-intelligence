@@ -1,0 +1,109 @@
+{
+  "scope": "DATED_LOCAL_RESEARCH_RUNTIME_NOT_EXTERNAL_RELEASE",
+  "images": [
+    {
+      "ID": "sha256:69de80cd3808e9773379a0bae4c91fb70c6d60bade78243a43cdaa5e605207ef",
+      "ContainerName": "therma-postgres-1",
+      "Repository": "",
+      "Tag": "",
+      "Platform": "unknown",
+      "Size": 0
+    },
+    {
+      "ID": "sha256:015d7d84f73096f8cea3007d1f004bef1f927887fbeeb9db9733c3857b172ffd",
+      "ContainerName": "therma-tile-server-1",
+      "Repository": "",
+      "Tag": "",
+      "Platform": "unknown",
+      "Size": 0
+    },
+    {
+      "ID": "sha256:65b1519f90ed0752d96125804945107661143db344d9fcb954024cbf3a374693",
+      "ContainerName": "therma-api-1",
+      "Repository": "therma-api",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 557871908,
+      "Created": "2026-12-06T08:34:12.959413963Z",
+      "LastTagTime": "2026-12-06T08:34:14.075215547Z"
+    },
+    {
+      "ID": "sha256:dfb76fb9890864759330b19e4e4875ddc1729b33017f265592849fd85a52dbac",
+      "ContainerName": "therma-storage-init-1",
+      "Repository": "therma-storage-init",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 1932044985,
+      "Created": "2026-12-04T17:26:25.025658464Z",
+      "LastTagTime": "2026-12-04T17:26:25.374742715Z"
+    },
+    {
+      "ID": "sha256:49312939c00c01e5ee6afbd7d728b18027821d3764c35a797a72acd4fdf3296a",
+      "ContainerName": "therma-seaweedfs-1",
+      "Repository": "chrislusf/seaweedfs",
+      "Tag": "",
+      "Platform": "linux/arm64",
+      "Size": 174572423,
+      "Created": "2025-02-18T00:57:56.006354068Z",
+      "LastTagTime": "2026-12-02T21:53:42.413076006Z"
+    },
+    {
+      "ID": "sha256:512731b349a7944541d7584d0d55b7f7fa17cb2e792c1463367bab19c74ae4b0",
+      "ContainerName": "therma-science-worker-1",
+      "Repository": "therma-science-worker",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 654796420,
+      "Created": "2026-12-05T10:38:52.822173839Z",
+      "LastTagTime": "2026-12-05T10:38:53.139398131Z"
+    },
+    {
+      "ID": "sha256:ad0b4900425e6cf39398c1b51e6ae26ca83684bf8b9e5fcd4f668be340380ce5",
+      "ContainerName": "therma-database-init-1",
+      "Repository": "",
+      "Tag": "",
+      "Platform": "unknown",
+      "Size": 0
+    },
+    {
+      "ID": "sha256:9409c59bdfb65dbffa20b11e6f18b8abb9281d480c7ca402f51ed3d5977e6007",
+      "ContainerName": "therma-identity-1",
+      "Repository": "quay.io/keycloak/keycloak",
+      "Tag": "",
+      "Platform": "linux/arm64",
+      "Size": 718020689,
+      "Created": "2025-12-01T08:16:58.02737723Z",
+      "LastTagTime": "2026-12-03T19:28:36.54763113Z"
+    },
+    {
+      "ID": "sha256:d21534b7dd2c39d7f2cfbcacf71c24eb847a68c577954c0a32cbf63e4f5b61d8",
+      "ContainerName": "therma-web-1",
+      "Repository": "therma-web",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 93904525,
+      "Created": "2026-12-06T08:33:46.44822184Z",
+      "LastTagTime": "2026-12-06T08:33:46.698482256Z"
+    },
+    {
+      "ID": "sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe",
+      "ContainerName": "therma-redis-1",
+      "Repository": "redis",
+      "Tag": "",
+      "Platform": "linux/arm64/v8",
+      "Size": 58770053,
+      "Created": "2026-11-09T20:09:26.701357753Z",
+      "LastTagTime": "2026-12-03T01:14:05.150480091Z"
+    },
+    {
+      "ID": "sha256:8d0a771c1c8f4a3ae7a0a3892e024f990ce2e6355d0edf75959943970b23e207",
+      "ContainerName": "therma-science-api-1",
+      "Repository": "therma-science-api",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 2313618910,
+      "Created": "2026-12-06T07:53:46.146469548Z",
+      "LastTagTime": "2026-12-06T07:53:53.801269052Z"
+    }
+  ]
+}

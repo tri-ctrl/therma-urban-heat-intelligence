@@ -1,6 +1,6 @@
 # High-level architecture and detailed engineering design
 ## Architecture decision
-Use a modular monolith for control plane, separate Python compute workers and a tile service. Avoid Kafka, Kubernetes and Airflow until measured demand warrants them. Local Docker Compose first; ARM64 images must be tested. Java 21 / Spring Boot 3.x supported patch, Python 3.12 / FastAPI, React / TypeScript / Vite / MapLibre GL, PostgreSQL 16 + PostGIS, Redis for bounded cache, S3-compatible storage (SeaweedFS or local filesystem adapter). Pin versions after compatibility tests. Use Flyway and Alembic only for separately owned schemas; Java owns control schema. Python workers do not mutate control tables directly.
+Use a modular monolith for control plane, separate Python compute workers and a tile service. Avoid Kafka, Kubernetes and Airflow until measured demand warrants them. Local Docker Compose first; ARM64 images must be tested. Java 21 / Spring Boot 3.x supported patch, Python 3.12 / FastAPI, React / TypeScript / Vite / MapLibre GL, PostgreSQL 16 + PostGIS, Redis for bounded cache, S3-compatible storage (SeaweedFS or local filesystem adapter). Pin versions after compatibility tests. Flyway owns both control and shared therma schemas through the preserved control.flyway_schema_history (ADR 0009). Alembic must not manage either schema; a future separately owned schema requires an explicit ownership decision. Python workers do not mutate control tables directly.
 
 ```mermaid
 flowchart LR

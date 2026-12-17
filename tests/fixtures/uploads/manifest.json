@@ -1,0 +1,17 @@
+{
+  "synthetic-100m.tif": {
+    "sha256": "4b2c8d5b83def7d990a9e9c1ad2c538a1d89bbd14297b048828760d566e1a3e7",
+    "byteSize": 914,
+    "dataMode": "SYNTHETIC"
+  },
+  "synthetic.gpkg": {
+    "sha256": "a1e2d80c2e42354b8baedefaacd05f4ab869dffd6f843d614b247a9113d7ccbf",
+    "byteSize": 98304,
+    "dataMode": "SYNTHETIC"
+  },
+  "synthetic-shapefile.zip": {
+    "sha256": "033bc81a276fb855a04ea93cdbc00794805d454d2e9f2aa8671fabc156612302",
+    "byteSize": 820,
+    "dataMode": "SYNTHETIC"
+  }
+}

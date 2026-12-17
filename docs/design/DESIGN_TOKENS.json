@@ -1,0 +1,52 @@
+{
+  "version": "1.0.0-prototype",
+  "identity": "THERMA 3.0",
+  "classification": "PROTOTYPE DATA — NOT SCIENTIFIC RESULTS",
+  "themes": {
+    "light": {
+      "background": "#f5f7f8", "surface": "#ffffff", "surfaceSecondary": "#f3f6f6", "surfaceRaised": "#eaf1f0",
+      "textPrimary": "#1b3038", "textSecondary": "#586d76", "border": "#dce4e7",
+      "primary": "#146f68", "primarySoft": "#e6f3ef", "secondary": "#396e78",
+      "warningText": "#80502f", "warningSurface": "#fcf5eb", "selection": "#185e5e",
+      "shadow": "0 10px 35px #1d3e4810"
+    },
+    "dark": {
+      "background": "#0c1721", "surface": "#14232e", "surfaceSecondary": "#1b2e3a", "surfaceRaised": "#223d48",
+      "textPrimary": "#e0eaf0", "textSecondary": "#9aafb9", "border": "#314551",
+      "primary": "#83d1c2", "primarySoft": "#25453f", "secondary": "#b1d7dc",
+      "warningText": "#e2c998", "warningSurface": "#342f25", "selection": "#91dacf",
+      "shadow": "0 12px 45px #00000033"
+    }
+  },
+  "typography": {"family": "Inter, Arial, sans-serif", "localWeights": [400,600], "bodyPx": 14, "controlPx": [11,12,14], "secondaryMetadataPx": [9,10,11,12], "headingPx": [17,20,25,29], "dataPx": [23,25], "uppercaseTrackingPx": 1.5, "lineHeight": 1.5, "note": "Dense GIS desktop labels use compact sizes. Increase task-critical sizes in production after owner review; visual accessibility acceptance remains pending."},
+  "spacingPx": [4,8,12,16,20,24,32,48,64],
+  "radiusPx": {"tag":4,"control":7,"card":9,"floatingPanel":11,"galleryCard":14},
+  "layout": {"desktopHeaderPx":69,"researchRibbonPx":30,"railPx":59,"leftSidebarPx":284,"rightSidebarPx":326,"sidebarMinPx":240,"sidebarMaxPx":430,"timelineMinPx":107,"statusbarPx":23,"breakpointsPx":[760,1100,1300,1700],"acceptanceWidthsPx":[390,1024,1280,1440,1920]},
+  "icons": {"system":"Local inline SVG, 24 × 24 viewBox", "strokePx":1.65,"defaultPx":18,"defaultHitAreaPx":34,"policy":"Icon-only actions have accessible names and title hints; no remote icon service."},
+  "map": {
+    "basemapLight": {"water":"#dce8e8","land":"#f1f1e7","road":"#fdfdf8","building":"#9baaaa","park":"#9dbb9d"},
+    "basemapDark": {"water":"#102733","land":"#263f49","road":"#6c8790","building":"#5c7680","park":"#446e60"},
+    "thermal": {"unit":"°C", "domain":[30,48], "stops":[[30,"#f6e8b5"],[35,"#f8d99b"],[39,"#efad75"],[43,"#d77957"],[48,"#a74638"]],"meaning":"Illustrative LST only; not air temperature or UTCI"},
+    "ndvi": {"unit":"unitless","domain":[-1,1],"stops":[[-1,"#cfbc9d"],[0,"#d7d5aa"],[0.3,"#a8c397"],[0.6,"#65a27b"],[1,"#28634d"]]},
+    "persistence": {"unit":"sampled fraction","domain":[0,1],"stops":[[0,"#f1dec1"],[1,"#a64d35"]]},
+    "noData": {"fill":"transparent","legend":"Hatched symbol and No data label","reason":"Illustrative QA mask"},
+    "hotspot": {"color":"#ba684c","widthPx":2,"dash":[3,1.5]},
+    "context": {"color":"#287c85","widthPx":2,"dash":[4,3],"fillOpacity":0.06},
+    "proposal": {"color":"#177868","widthPx":3,"fillOpacity":0.22},
+    "previousProposal": {"color":"#e3b351","widthPx":3,"dash":[3,2]},
+    "selection": {"widthPx":3,"fillOpacity":0.12,"pointRadiusPx":12},
+    "scaleVisibility": {"buildingMinZoom":13,"mapMinZoom":11,"mapMaxZoom":18},
+    "symbols": {"school":"Graduation cap inside circle","hospital":"Medical cross inside circle","bus":"Small bus circle","park":"Sage polygon","road":"Continuous road line","path":"Dashed teal line","analysisArea":"Dashed teal boundary"}
+  },
+  "status": {
+    "SYNTHETIC": {"text":"SYNTHETIC / PROTOTYPE DATA","shape":"Labelled rectangular badge and persistent research ribbon"},
+    "review": {"text":"PENDING","independentOfClassification":true},
+    "validation": {"text":"NOT_PERFORMED","independentOfEngineering":true},
+    "unavailable": {"text":"UNAVAILABLE","interaction":"Disabled layer toggle; expandable missing-data reason"},
+    "loading": {"text":"Preparing local geographic workspace…","interaction":"Map loading surface; feature controls remain visible"},
+    "empty": {"text":"No matching objects in this illustrative fixture.","interaction":"Keep search and filter editable"},
+    "error": {"text":"Local map could not initialize.","interaction":"Keep geographic feature list and provenance available"},
+    "partial": {"text":"Synthetic QA support; missing cells remain transparent","interaction":"Independent observation identity and QA metadata retained"}
+  },
+  "motion": {"transitionMs":150,"cameraMs":500,"playbackMs":1800,"reducedMotion":"CSS transitions disabled; browser acceptance pending"}
+}

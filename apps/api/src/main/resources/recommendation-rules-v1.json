@@ -1,0 +1,19 @@
+{
+  "id": "THERMA_SCREENING",
+  "version": "1.0.0",
+  "reviewStatus": "PENDING",
+  "scope": "Object-specific research candidate screening; site feasibility is not established",
+  "requiredChecks": [
+    {"id": "SITE_FEASIBILITY", "nullReason": "SITE_PERMISSION_UTILITIES_AND_ACCESS_REVIEW_UNAVAILABLE", "requiredSource": "Site survey, owner permission, utilities and accessibility review"},
+    {"id": "HEIGHT", "nullReason": "SUITABLE_HEIGHT_GEOMETRY_UNAVAILABLE", "requiredSource": "Dated surveyed building/canopy geometry or suitable DSM; OSM tags alone are insufficient"},
+    {"id": "CANOPY", "nullReason": "SUITABLE_CANOPY_DATA_UNAVAILABLE", "requiredSource": "Dated canopy inventory or suitable validated imagery; NDVI is not canopy fraction"},
+    {"id": "WATER", "nullReason": "WATER_REQUIREMENT_AND_SUPPLY_REVIEW_UNAVAILABLE", "requiredSource": "Climate/species/material-specific water requirement and approved supply assessment"},
+    {"id": "MAINTENANCE", "nullReason": "MAINTENANCE_PLAN_AND_RESPONSIBILITY_UNAVAILABLE", "requiredSource": "Costed maintenance plan, lifecycle assumptions and responsible owner"}
+  ],
+  "rules": [
+    {"id": "PATH_CANOPY", "objectCategory": "PEDESTRIAN_PATH", "action": "TREE_CANOPY", "title": "Screen pedestrian canopy options", "rationale": "A mapped pedestrian path intersects the selected hotspot context", "assumptions": ["Mature height, crown diameter, growth horizon and seasonal transmissivity require explicit scenario inputs", "Irrigation demand and maintenance are unknown; no default tree count or cooling benefit is assigned"], "additionalChecks": ["Species and root space, utilities, irrigation, sightlines and accessible path clearance"]},
+    {"id": "PARK_CANOPY", "objectCategory": "PARK", "action": "TREE_CANOPY", "title": "Screen park canopy options", "rationale": "A mapped park intersects the selected hotspot context", "assumptions": ["Mapped park membership does not establish existing canopy or planting suitability", "Water and maintenance assumptions require a dated source and site review"], "additionalChecks": ["Existing vegetation inventory, ecological suitability, species and water budget"]},
+    {"id": "STOP_SHADE", "objectCategory": "BUS_STOP", "action": "SHADE_STRUCTURE", "title": "Screen bus stop shade options", "rationale": "A mapped bus stop intersects the selected hotspot context", "assumptions": ["Mapped stop membership does not establish pedestrian use or present shade", "Water and maintenance requirements, including cleaning, remain unassessed"], "additionalChecks": ["Transit authority permission, structural design, wind loading and accessible boarding clearance"]},
+    {"id": "ROOF_MATERIAL", "objectCategory": "BUILDING", "action": "COOL_MATERIAL", "title": "Screen roof material options", "rationale": "A mapped building intersects the selected hotspot context", "assumptions": ["Roof access, structure, existing albedo/emissivity and material suitability are unknown", "Glare, reflected radiation, water use and maintenance require explicit assessment"], "additionalChecks": ["Roof ownership and structural review; albedo/emissivity, glare and reflected radiation assessment"]}
+  ]
+}

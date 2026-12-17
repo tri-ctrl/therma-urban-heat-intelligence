@@ -1,0 +1,291 @@
+{
+  "algorithm": "TH012_REFERENCE_AVAILABILITY/1.0.0",
+  "status": "EXPLORATORY_EVIDENCE_AUDIT",
+  "nearestOpticalMetadata": [
+    {
+      "sceneId": "LC09_L2SP_160043_20230604_02_T1",
+      "nativeAcquiredAt": "2023-06-04T06:46:01.6110179Z",
+      "candidates": [
+        {
+          "id": "S2A_40RBN_20230605_0_L2A",
+          "acquiredAt": "2023-06-05T07:12:43.774000Z",
+          "offsetSeconds": 88002.162983,
+          "sceneCloudPercent": 22.314784,
+          "qualityMetadata": {
+            "eo:cloud_cover": 22.314784,
+            "view:sun_azimuth": 94.9195891827633,
+            "view:sun_elevation": 74.4111909202878,
+            "s2:degraded_msi_data_percentage": 0.0324,
+            "s2:nodata_pixel_percentage": 30.516705,
+            "s2:saturated_defective_pixel_percentage": 0,
+            "s2:cloud_shadow_percentage": 0,
+            "s2:medium_proba_clouds_percentage": 20.875016,
+            "s2:high_proba_clouds_percentage": 1.438856
+          },
+          "nativeQaCoverage": null,
+          "nativeQaNullReason": "OPTICAL_QA_NOT_PROCESSED",
+          "pageSha256": "b808fa168abe0e8fa338c5b8d9443323e0a40449be7e0b30eb1e8d73f6872b1d"
+        },
+        {
+          "id": "S2A_39RZH_20230605_0_L2A",
+          "acquiredAt": "2023-06-05T07:12:44.309000Z",
+          "offsetSeconds": 88002.697983,
+          "sceneCloudPercent": 20.990686,
+          "qualityMetadata": {
+            "eo:cloud_cover": 20.990686,
+            "view:sun_azimuth": 94.7983633305363,
+            "view:sun_elevation": 74.35521364387981,
+            "s2:degraded_msi_data_percentage": 0.0297,
+            "s2:nodata_pixel_percentage": 25.164217,
+            "s2:saturated_defective_pixel_percentage": 0,
+            "s2:cloud_shadow_percentage": 0.000226,
+            "s2:medium_proba_clouds_percentage": 19.581661,
+            "s2:high_proba_clouds_percentage": 1.408086
+          },
+          "nativeQaCoverage": null,
+          "nativeQaNullReason": "OPTICAL_QA_NOT_PROCESSED",
+          "pageSha256": "b808fa168abe0e8fa338c5b8d9443323e0a40449be7e0b30eb1e8d73f6872b1d"
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230620_02_T1",
+      "nativeAcquiredAt": "2023-06-20T06:45:53.8289810Z",
+      "candidates": [
+        {
+          "id": "S2B_40RBN_20230620_0_L2A",
+          "acquiredAt": "2023-06-20T07:12:44.334000Z",
+          "offsetSeconds": 1610.505019,
+          "sceneCloudPercent": 40.371135,
+          "qualityMetadata": {
+            "eo:cloud_cover": 40.371135,
+            "view:sun_azimuth": 91.2034084323719,
+            "view:sun_elevation": 73.8770426462326,
+            "s2:degraded_msi_data_percentage": 0.0287,
+            "s2:nodata_pixel_percentage": 29.966632,
+            "s2:saturated_defective_pixel_percentage": 0,
+            "s2:cloud_shadow_percentage": 0.025966,
+            "s2:medium_proba_clouds_percentage": 28.169522,
+            "s2:high_proba_clouds_percentage": 12.201598
+          },
+          "nativeQaCoverage": null,
+          "nativeQaNullReason": "OPTICAL_QA_NOT_PROCESSED",
+          "pageSha256": "b808fa168abe0e8fa338c5b8d9443323e0a40449be7e0b30eb1e8d73f6872b1d"
+        },
+        {
+          "id": "S2B_39RZH_20230620_0_L2A",
+          "acquiredAt": "2023-06-20T07:12:44.878000Z",
+          "offsetSeconds": 1611.049019,
+          "sceneCloudPercent": 40.054637,
+          "qualityMetadata": {
+            "eo:cloud_cover": 40.054637,
+            "view:sun_azimuth": 91.09817383719,
+            "view:sun_elevation": 73.8194758278144,
+            "s2:degraded_msi_data_percentage": 0.0264,
+            "s2:nodata_pixel_percentage": 24.618867,
+            "s2:saturated_defective_pixel_percentage": 0,
+            "s2:cloud_shadow_percentage": 0.023125,
+            "s2:medium_proba_clouds_percentage": 28.635663,
+            "s2:high_proba_clouds_percentage": 11.418965
+          },
+          "nativeQaCoverage": null,
+          "nativeQaNullReason": "OPTICAL_QA_NOT_PROCESSED",
+          "pageSha256": "b808fa168abe0e8fa338c5b8d9443323e0a40449be7e0b30eb1e8d73f6872b1d"
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230823_02_T1",
+      "nativeAcquiredAt": "2023-08-23T06:46:25.5204680Z",
+      "candidates": [
+        {
+          "id": "S2A_40RBN_20230824_0_L2A",
+          "acquiredAt": "2023-08-24T07:12:46.154000Z",
+          "offsetSeconds": 87980.633532,
+          "sceneCloudPercent": 11.271449,
+          "qualityMetadata": {
+            "eo:cloud_cover": 11.271449,
+            "view:sun_azimuth": 125.699250559194,
+            "view:sun_elevation": 68.2616087773096,
+            "s2:degraded_msi_data_percentage": 0.0313,
+            "s2:nodata_pixel_percentage": 30.651242,
+            "s2:saturated_defective_pixel_percentage": 0,
+            "s2:cloud_shadow_percentage": 0,
+            "s2:medium_proba_clouds_percentage": 1.972406,
+            "s2:high_proba_clouds_percentage": 0.330388
+          },
+          "nativeQaCoverage": null,
+          "nativeQaNullReason": "OPTICAL_QA_NOT_PROCESSED",
+          "pageSha256": "b808fa168abe0e8fa338c5b8d9443323e0a40449be7e0b30eb1e8d73f6872b1d"
+        },
+        {
+          "id": "S2A_39RZH_20230824_0_L2A",
+          "acquiredAt": "2023-08-24T07:12:46.687000Z",
+          "offsetSeconds": 87981.166532,
+          "sceneCloudPercent": 14.285436,
+          "qualityMetadata": {
+            "eo:cloud_cover": 14.285436,
+            "view:sun_azimuth": 125.543851324747,
+            "view:sun_elevation": 68.22699739965219,
+            "s2:degraded_msi_data_percentage": 0.0288,
+            "s2:nodata_pixel_percentage": 25.297835,
+            "s2:saturated_defective_pixel_percentage": 0,
+            "s2:cloud_shadow_percentage": 0,
+            "s2:medium_proba_clouds_percentage": 1.869301,
+            "s2:high_proba_clouds_percentage": 0.339329
+          },
+          "nativeQaCoverage": null,
+          "nativeQaNullReason": "OPTICAL_QA_NOT_PROCESSED",
+          "pageSha256": "b808fa168abe0e8fa338c5b8d9443323e0a40449be7e0b30eb1e8d73f6872b1d"
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230908_02_T1",
+      "nativeAcquiredAt": "2023-09-08T06:46:35.8612840Z",
+      "candidates": [
+        {
+          "id": "S2B_40RBN_20230908_0_L2A",
+          "acquiredAt": "2023-09-08T07:12:44.303000Z",
+          "offsetSeconds": 1568.441716,
+          "sceneCloudPercent": 2.627108,
+          "qualityMetadata": {
+            "eo:cloud_cover": 2.627108,
+            "view:sun_azimuth": 137.219017321498,
+            "view:sun_elevation": 65.1208786665001,
+            "s2:degraded_msi_data_percentage": 0.0284,
+            "s2:nodata_pixel_percentage": 30.827221,
+            "s2:saturated_defective_pixel_percentage": 0,
+            "s2:cloud_shadow_percentage": 0,
+            "s2:medium_proba_clouds_percentage": 2.175695,
+            "s2:high_proba_clouds_percentage": 0.451121
+          },
+          "nativeQaCoverage": null,
+          "nativeQaNullReason": "OPTICAL_QA_NOT_PROCESSED",
+          "pageSha256": "b808fa168abe0e8fa338c5b8d9443323e0a40449be7e0b30eb1e8d73f6872b1d"
+        },
+        {
+          "id": "S2B_39RZH_20230908_0_L2A",
+          "acquiredAt": "2023-09-08T07:12:44.837000Z",
+          "offsetSeconds": 1568.975716,
+          "sceneCloudPercent": 2.588514,
+          "qualityMetadata": {
+            "eo:cloud_cover": 2.588514,
+            "view:sun_azimuth": 137.068942907394,
+            "view:sun_elevation": 65.0972150684081,
+            "s2:degraded_msi_data_percentage": 0.026,
+            "s2:nodata_pixel_percentage": 25.472528,
+            "s2:saturated_defective_pixel_percentage": 0,
+            "s2:cloud_shadow_percentage": 0,
+            "s2:medium_proba_clouds_percentage": 2.14447,
+            "s2:high_proba_clouds_percentage": 0.44383
+          },
+          "nativeQaCoverage": null,
+          "nativeQaNullReason": "OPTICAL_QA_NOT_PROCESSED",
+          "pageSha256": "b808fa168abe0e8fa338c5b8d9443323e0a40449be7e0b30eb1e8d73f6872b1d"
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230924_02_T1",
+      "nativeAcquiredAt": "2023-09-24T06:46:36.6541780Z",
+      "candidates": [
+        {
+          "id": "S2A_39RZH_20230923_0_L2A",
+          "acquiredAt": "2023-09-23T07:12:42.421000Z",
+          "offsetSeconds": -84834.233178,
+          "sceneCloudPercent": 29.133877,
+          "qualityMetadata": {
+            "eo:cloud_cover": 29.133877,
+            "view:sun_azimuth": 146.629435019292,
+            "view:sun_elevation": 61.056267231036,
+            "s2:degraded_msi_data_percentage": 0.0286,
+            "s2:nodata_pixel_percentage": 24.704881,
+            "s2:saturated_defective_pixel_percentage": 0,
+            "s2:cloud_shadow_percentage": 0.018511,
+            "s2:medium_proba_clouds_percentage": 4.38519,
+            "s2:high_proba_clouds_percentage": 1.686391
+          },
+          "nativeQaCoverage": null,
+          "nativeQaNullReason": "OPTICAL_QA_NOT_PROCESSED",
+          "pageSha256": "b808fa168abe0e8fa338c5b8d9443323e0a40449be7e0b30eb1e8d73f6872b1d"
+        },
+        {
+          "id": "S2A_40RBN_20230923_0_L2A",
+          "acquiredAt": "2023-09-23T07:12:41.880000Z",
+          "offsetSeconds": -84834.774178,
+          "sceneCloudPercent": 29.240197,
+          "qualityMetadata": {
+            "eo:cloud_cover": 29.240197,
+            "view:sun_azimuth": 146.765362618343,
+            "view:sun_elevation": 61.070112103370604,
+            "s2:degraded_msi_data_percentage": 0.0311,
+            "s2:nodata_pixel_percentage": 30.051774,
+            "s2:saturated_defective_pixel_percentage": 0,
+            "s2:cloud_shadow_percentage": 0.02836,
+            "s2:medium_proba_clouds_percentage": 4.445045,
+            "s2:high_proba_clouds_percentage": 1.694038
+          },
+          "nativeQaCoverage": null,
+          "nativeQaNullReason": "OPTICAL_QA_NOT_PROCESSED",
+          "pageSha256": "b808fa168abe0e8fa338c5b8d9443323e0a40449be7e0b30eb1e8d73f6872b1d"
+        }
+      ]
+    }
+  ],
+  "approvedReferenceMembers": null,
+  "membersNullReason": "NO_REVIEWED_CONTEMPORARY_CLASSIFICATION_STABILITY_AND_MATCHING_PROTOCOL",
+  "categories": [
+    {
+      "category": "FIXED_URBAN_RELATIVE",
+      "surfaceClassification": "Mixed urban land; not a nonurban class",
+      "existingEvidence": "708 fixed full accepted cells; five native thermal dates",
+      "temporalSuitability": "Thermal support aligned; physical surface stability unestablished",
+      "observationQuality": "Original QA retained; stricter cloud mask excludes June dates",
+      "missing": "Contemporary class/change/irrigation assessment; covariance and surface-change review"
+    },
+    {
+      "category": "VEGETATED",
+      "surfaceClassification": "Sentinel SCL class 4 candidate; NDVI cannot establish canopy or nonurban character",
+      "existingEvidence": "One retained 2023-09-30 optical date plus catalogue candidates",
+      "temporalSuitability": "Same-day candidates June20/Sep08; other dates offset; tolerance unapproved",
+      "observationQuality": "SCL/cloud/shadow/native valid fractions require actual evaluation",
+      "missing": "Multi-date stable members; irrigation, soil wetness and urban-park versus nonurban distinction"
+    },
+    {
+      "category": "NON_VEGETATED",
+      "surfaceClassification": "SCL class 5 cannot separate bare desert, construction and impervious surfaces",
+      "existingEvidence": "Authoritative SCL semantics and contemporary optical catalogue; no current member classification",
+      "temporalSuitability": "Multi-date classification needed; construction/reclamation risk",
+      "observationQuality": "Classification error and thermal mixed footprints unresolved",
+      "missing": "Verified bare versus built class and temporal stability; coastal/elevation covariates"
+    },
+    {
+      "category": "BUILT_OR_IMPERVIOUS",
+      "surfaceClassification": "No verified contemporary inventory; SCL5 or NDBI alone is insufficient",
+      "existingEvidence": "2026 OSM and historical 2021 WorldCover context only",
+      "temporalSuitability": "Cannot assign 2023 surface class from 2026 mapped objects",
+      "observationQuality": "OSM completeness unknown; no suitable canopy data",
+      "missing": "Contemporary reviewed land-cover evidence distinguishing construction/bare surfaces"
+    },
+    {
+      "category": "WATER_OR_COASTAL_MIXED",
+      "surfaceClassification": "SCL6 candidate water; inherited A01 excludes water",
+      "existingEvidence": "Approved coastline geometry and native water QA",
+      "temporalSuitability": "Coastline source vintages differ; tide/mixed-footprint history absent",
+      "observationQuality": "Water differs in thermal inertia/emissivity and is not a land reference substitute",
+      "missing": "Any scientific case for an alternative water estimand; no such method authorized"
+    },
+    {
+      "category": "GENUINE_MATCHED_NONURBAN",
+      "surfaceClassification": "No contemporary matched inventory",
+      "existingEvidence": "Historical WorldCover is context, not contemporary matching evidence",
+      "temporalSuitability": "Surface stability and weather alignment required for actual dates",
+      "observationQuality": "Elevation, coast/exposure and land-cover balance unestablished",
+      "missing": "Reviewer-defined estimand/covariates/member rules plus separate approval; external AOI needs owner authorization"
+    }
+  ],
+  "referenceSelection": "No selection using temperature outcomes or original 13 hotspot cells",
+  "additionalRasterProcessing": "NONE; review class distinction and temporal/stability requirements before collecting imagery",
+  "scientificAcceptanceAllowed": false
+}

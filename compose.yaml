@@ -1,195 +1,293 @@
 name: therma
+x-runtime-environment: &runtime-environment
+  POSTGRES_HOST: postgres
+  POSTGRES_PORT: 5432
+  POSTGRES_DB: ${POSTGRES_DB:-therma}
+  POSTGRES_USER: ${THERMA_APP_USER:-therma_app}
+  POSTGRES_PASSWORD: ${THERMA_APP_PASSWORD:?Set THERMA_APP_PASSWORD in ignored .env}
+  POSTGRES_SCHEMA: therma
+  REDIS_HOST: redis
+  S3_ENDPOINT: http://seaweedfs:8333
+  S3_ACCESS_KEY: therma-local
+  S3_SECRET_KEY: local-dev-secret
+  S3_BUCKET: therma-assets
+  THERMA_INTERNAL_TOKEN: local-control-validation-only
+x-python-health: &python-health
+  interval: 10s
+  timeout: 8s
+  retries: 10
+  start_period: 30s
+secrets:
+  build_ca:
+    file: ${THERMA_BUILD_CA_FILE:-/dev/null}
 services:
+  identity:
+    image: quay.io/keycloak/keycloak:26.4.7@sha256:9409c59bdfb65dbffa20b11e6f18b8abb9281d480c7ca402f51ed3d5977e6007
+    command: [start-dev, --import-realm, --http-relative-path=/identity, --spi-theme--default=therma]
+    environment:
+      KC_HOSTNAME: http://127.0.0.1:${THERMA_WEB_PORT:-3000}/identity
+      KC_HTTP_ENABLED: 'true'
+      KC_HEALTH_ENABLED: 'true'
+      JAVA_OPTS_KC_HEAP: '-Xms128m -Xmx512m'
+    volumes:
+      - identity-data:/opt/keycloak/data
+      - ./infrastructure/identity/therma-realm.json:/opt/keycloak/data/import/therma-realm.json:ro
+      - ./infrastructure/identity/themes/therma:/opt/keycloak/themes/therma:ro
+    healthcheck:
+      test: [CMD-SHELL, "bash -c 'exec 3<>/dev/tcp/127.0.0.1/9000; printf \"GET /identity/health/ready HTTP/1.0\\r\\n\\r\\n\" >&3; cat <&3 | head -1 | grep -q 200'"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 60s
+    mem_limit: 1g
+    restart: unless-stopped
   postgres:
-    image: postgis/postgis:16-3.5
+    build:
+      context: ./infrastructure/postgres
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-therma}
       POSTGRES_USER: ${POSTGRES_USER:-therma}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-dev-only}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Preserve or set POSTGRES_PASSWORD in ignored .env}
     ports:
-    - 127.0.0.1:55432:5432
+      - 127.0.0.1:${THERMA_POSTGRES_PORT:-55432}:5432
     volumes:
-    - postgres-data:/var/lib/postgresql/data
+      - postgres-data:/var/lib/postgresql/data
     healthcheck:
-      test:
-      - CMD-SHELL
-      - pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"
+      test: [CMD-SHELL, 'pg_isready -U "$$POSTGRES_USER" -d postgres && psql -U "$$POSTGRES_USER" -d postgres -tAc "SELECT 1"']
       interval: 5s
       timeout: 5s
       retries: 20
-    mem_limit: 3g
+    mem_limit: 1g
+    restart: unless-stopped
+  database-init:
+    build:
+      context: ./infrastructure/postgres
+    environment:
+      PGHOST: postgres
+      PGPORT: 5432
+      PGUSER: ${POSTGRES_USER:-therma}
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in ignored .env}
+      PGDATABASE: ${POSTGRES_DB:-therma}
+      THERMA_APP_USER: ${THERMA_APP_USER:-therma_app}
+      THERMA_APP_PASSWORD: ${THERMA_APP_PASSWORD:?Set THERMA_APP_PASSWORD in ignored .env}
+    entrypoint: [bash, /opt/therma/provision.sh]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    mem_limit: 128m
+    restart: 'no'
   redis:
-    image: redis:7.4-alpine
+    image: redis:7.4-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
     ports:
-    - 127.0.0.1:56379:6379
+      - 127.0.0.1:${THERMA_REDIS_PORT:-56379}:6379
     healthcheck:
-      test:
-      - CMD
-      - redis-cli
-      - ping
+      test: [CMD, redis-cli, ping]
       interval: 5s
       timeout: 3s
       retries: 20
-    mem_limit: 512m
+    mem_limit: 256m
+    restart: unless-stopped
   seaweedfs:
-    image: chrislusf/seaweedfs:3.85
+    image: chrislusf/seaweedfs:3.85@sha256:49312939c00c01e5ee6afbd7d728b18027821d3764c35a797a72acd4fdf3296a
     command:
-    - server
-    - -dir=/data
-    - -s3
-    - -s3.config=/etc/seaweedfs/s3.json
-    - -ip=seaweedfs
+      - server
+      - -dir=/data
+      - -s3
+      - -s3.config=/etc/seaweedfs/s3.json
+      - -s3.allowDeleteBucketNotEmpty=false
+      - -ip=seaweedfs
+      - -ip.bind=0.0.0.0
+      - -volume.max=16
+      - -master.volumeSizeLimitMB=256
+      - -volume.fileSizeLimitMB=32
     ports:
-    - 127.0.0.1:8333:8333
+      - 127.0.0.1:${THERMA_S3_PORT:-8333}:8333
     volumes:
-    - seaweed-data:/data
-    - ./infrastructure/seaweedfs/s3.json:/etc/seaweedfs/s3.json:ro
-    mem_limit: 2g
+      - seaweed-data:/data
+      - ./infrastructure/seaweedfs/s3.json:/etc/seaweedfs/s3.json:ro
+      - ./infrastructure/seaweedfs/ready.sh:/etc/seaweedfs/ready.sh:ro
+      - ./infrastructure/seaweedfs/master.toml:/etc/seaweedfs/master.toml:ro
+    healthcheck:
+      test: [CMD, sh, /etc/seaweedfs/ready.sh]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+    mem_limit: 1g
+    restart: unless-stopped
+  storage-init:
+    build:
+      context: .
+      secrets: [build_ca]
+      dockerfile: services/science-api/Dockerfile
+      target: runtime
+    environment: *runtime-environment
+    command: [python, therma_runtime.py]
+    depends_on:
+      seaweedfs:
+        condition: service_healthy
+    mem_limit: 256m
+    restart: on-failure:3
   api:
     build:
       context: ./apps/api
+      secrets: [build_ca]
       target: runtime
-    mem_limit: 2g
+    environment:
+      <<: *runtime-environment
+      OIDC_ISSUER: http://127.0.0.1:${THERMA_WEB_PORT:-3000}/identity/realms/therma
+      FLYWAY_USER: ${POSTGRES_USER:-therma}
+      FLYWAY_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in ignored .env}
+    mem_limit: 1g
     ports:
-    - 127.0.0.1:8080:8080
+      - 127.0.0.1:${THERMA_API_PORT:-8080}:8080
     depends_on:
+      identity:
+        condition: service_healthy
+      database-init:
+        condition: service_completed_successfully
       postgres:
         condition: service_healthy
       redis:
         condition: service_healthy
     healthcheck:
-      test:
-      - CMD-SHELL
-      - bash -c "echo > /dev/tcp/127.0.0.1/8080"
+      test: [CMD, java, -cp, /app/probe, org.therma.ReadinessCheck]
       interval: 10s
-      timeout: 5s
+      timeout: 8s
       retries: 15
       start_period: 30s
+    restart: unless-stopped
   api-test:
     build:
       context: ./apps/api
+      secrets: [build_ca]
       target: test
-    profiles:
-    - test
-    entrypoint:
-    - 'true'
+    profiles: [test]
+    entrypoint: ['true']
   science-api:
     build:
-      context: ./services/science-api
+      context: .
+      secrets: [build_ca]
+      dockerfile: services/science-api/Dockerfile
       target: runtime
-    mem_limit: 1g
+    environment: *runtime-environment
+    mem_limit: 512m
     ports:
-    - 127.0.0.1:8000:8000
+      - 127.0.0.1:${THERMA_SCIENCE_API_PORT:-8000}:8000
     depends_on:
+      database-init:
+        condition: service_completed_successfully
       postgres:
         condition: service_healthy
       redis:
         condition: service_healthy
-      seaweedfs:
-        condition: service_started
+      storage-init:
+        condition: service_completed_successfully
     healthcheck:
-      test:
-      - CMD
-      - python
-      - -c
-      - import urllib.request; urllib.request.urlopen("http://127.0.0.1:8000/health",timeout=3)
-      interval: 10s
-      timeout: 5s
-      retries: 15
-      start_period: 30s
+      <<: *python-health
+      test: [CMD, python, -c, 'import urllib.request; urllib.request.urlopen("http://127.0.0.1:8000/ready",timeout=7)']
+    restart: unless-stopped
   science-api-test:
     build:
-      context: ./services/science-api
+      context: .
+      secrets: [build_ca]
+      dockerfile: services/science-api/Dockerfile
       target: test
-    profiles:
-    - test
-    entrypoint:
-    - 'true'
+    profiles: [test]
+    entrypoint: ['true']
   science-worker:
+    secrets: [build_ca]
     build:
-      context: ./services/science-worker
+      context: .
+      secrets: [build_ca]
+      dockerfile: services/science-worker/Dockerfile
       target: runtime
-    mem_limit: 8g
+    environment:
+      <<: *runtime-environment
+      THERMA_CONTROL_URL: http://api:8080
+    mem_limit: 2g
     depends_on:
+      api:
+        condition: service_healthy
       postgres:
         condition: service_healthy
       redis:
         condition: service_healthy
-      seaweedfs:
-        condition: service_started
+      storage-init:
+        condition: service_completed_successfully
     healthcheck:
-      test:
-      - CMD
-      - python
-      - -c
-      - import urllib.request; urllib.request.urlopen("http://127.0.0.1:8002/health",timeout=3)
-      interval: 10s
-      timeout: 5s
-      retries: 15
-      start_period: 30s
+      <<: *python-health
+      test: [CMD, python, -c, 'import urllib.request; urllib.request.urlopen("http://127.0.0.1:8002/ready",timeout=7)']
+    restart: unless-stopped
   science-worker-test:
     build:
-      context: ./services/science-worker
+      context: .
+      secrets: [build_ca]
+      dockerfile: services/science-worker/Dockerfile
       target: test
-    profiles:
-    - test
-    entrypoint:
-    - 'true'
+    profiles: [test]
+    entrypoint: ['true']
   tile-server:
     build:
-      context: ./services/tile-server
+      context: .
+      secrets: [build_ca]
+      dockerfile: services/tile-server/Dockerfile
       target: runtime
-    mem_limit: 2g
+    environment: *runtime-environment
+    mem_limit: 512m
     ports:
-    - 127.0.0.1:8001:8001
+      - 127.0.0.1:${THERMA_TILES_PORT:-8001}:8001
     depends_on:
-      seaweedfs:
-        condition: service_started
+      postgres:
+        condition: service_healthy
+      storage-init:
+        condition: service_completed_successfully
     healthcheck:
-      test:
-      - CMD
-      - python
-      - -c
-      - import urllib.request; urllib.request.urlopen("http://127.0.0.1:8001/health",timeout=3)
-      interval: 10s
-      timeout: 5s
-      retries: 15
-      start_period: 30s
+      <<: *python-health
+      test: [CMD, python, -c, 'import urllib.request; urllib.request.urlopen("http://127.0.0.1:8001/ready",timeout=7)']
+    restart: unless-stopped
   tile-server-test:
     build:
-      context: ./services/tile-server
+      context: .
+      secrets: [build_ca]
+      dockerfile: services/tile-server/Dockerfile
       target: test
-    profiles:
-    - test
-    entrypoint:
-    - 'true'
+    profiles: [test]
+    entrypoint: ['true']
   web:
     build:
       context: ./apps/web
+      secrets: [build_ca]
       target: final
-    mem_limit: 512m
+    mem_limit: 256m
     ports:
-    - 127.0.0.1:3000:80
+      - 127.0.0.1:${THERMA_WEB_PORT:-3000}:80
     healthcheck:
-      test:
-      - CMD
-      - wget
-      - -q
-      - -O
-      - /dev/null
-      - http://127.0.0.1/
+      test: [CMD, wget, -q, -O, /dev/null, http://127.0.0.1/]
       interval: 10s
       timeout: 5s
       retries: 15
       start_period: 30s
+    restart: unless-stopped
   web-test:
     build:
       context: ./apps/web
+      secrets: [build_ca]
       target: test
-    profiles:
-    - test
-    entrypoint:
-    - 'true'
+    profiles: [test]
+    entrypoint: ['true']
+  integration:
+    build:
+      context: .
+      secrets: [build_ca]
+      dockerfile: infrastructure/checks/Dockerfile
+    environment:
+      <<: *runtime-environment
+      THERMA_TEST_ADMIN_USER: ${POSTGRES_USER:-therma}
+      THERMA_TEST_ADMIN_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in ignored .env}
+    profiles: [integration]
+    mem_limit: 512m
 volumes:
   postgres-data: {}
   seaweed-data: {}
+  identity-data: {}

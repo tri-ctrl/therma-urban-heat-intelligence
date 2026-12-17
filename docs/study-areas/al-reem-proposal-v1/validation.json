@@ -1,0 +1,36 @@
+{
+  "valid": true,
+  "valid_reason": "Valid Geometry",
+  "srid": 4326,
+  "geometry_type": "ST_MultiPolygon",
+  "empty": false,
+  "coordinate_count": 1330,
+  "component_count": 3,
+  "bbox": [
+    54.3909532,
+    24.4719971,
+    54.4264172,
+    24.5130073
+  ],
+  "centroid": {
+    "type": "Point",
+    "coordinates": [
+      54.408571066,
+      24.492787052
+    ]
+  },
+  "geodesic_area_m2": 8930274.500365434,
+  "utm40n_area_m2": 8938347.982114041,
+  "components_m2": [
+    6028376.337450363,
+    1553763.0775555968,
+    1348135.0853594742
+  ],
+  "postgis_version": "POSTGIS=\"3.7.0 1fdbb1c\" [EXTENSION] PGSQL=\"160\" GEOS=\"3.15.1-CAPI-1.21.2\" PROJ=\"9.9.0 NETWORK_ENABLED=OFF URL_ENDPOINT=https://cdn.proj.org USER_WRITABLE_DIRECTORY=/var/lib/postgresql/.local/share/proj DATABASE_PATH=/usr/share/proj/proj.db\" (compiled against PROJ 9.9.0) LIBXML=\"2.9.14\" LIBJSON=\"0.16\" LIBPROTOBUF=\"1.4.1\" WAGYU=\"0.5.0 (Internal)\"",
+  "coordinate_order": "longitude,latitude",
+  "algorithm": "osm-closed-outer-ways-v1",
+  "geometry_repair_applied": false,
+  "simplification_applied": false,
+  "scientific_validation": "NOT_PERFORMED",
+  "validation_review_status": "PENDING"
+}

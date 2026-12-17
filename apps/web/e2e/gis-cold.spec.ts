@@ -1,0 +1,58 @@
+import { test, expect } from '@playwright/test';
+import { showStudyLayers, showStudyInspector } from './helpers/study';
+import { performance } from 'node:perf_hooks';
+import { writeFileSync } from 'node:fs';
+test('three fresh authenticated sessions hydrate a retained study and common profile', async ({ browser }) => {
+  test.skip(!process.env.THERMA_GIS_COLD, 'Opt-in bounded retained-study cold acceptance.'); test.setTimeout(120000);
+  const measurements = await Promise.all([1, 2, 3].map(async session => {
+    const context = await browser.newContext({ viewport: { width: 1440, height: 1000 } }); const page = await context.newPage();
+    const origin = performance.now();
+    const network: { method: string; path: string; query: string; startMs: number; endMs?: number; status?: number; timing?: ReturnType<import('@playwright/test').Request['timing']>; failure?: string }[] = [];
+    const pending = new Map<import('@playwright/test').Request, typeof network[number]>();
+    const javascriptErrors: string[] = []; const consoleErrors: string[] = [];
+    page.on('pageerror', error => javascriptErrors.push(error.message));
+    page.on('console', message => { if (message.type() === 'error') consoleErrors.push(message.text()); });
+    page.on('request', request => {
+      const url = new URL(request.url());
+      // Never retain identity codes, tokens, cookies, headers or signed URLs.
+      if (!url.pathname.startsWith('/api/') && !url.pathname.startsWith('/identity/') && !['document', 'script', 'stylesheet', 'font'].includes(request.resourceType())) return;
+      const row = { method: request.method(), path: url.pathname, query: url.pathname.startsWith('/api/v1/') ? url.search : '', startMs: performance.now() - origin };
+      network.push(row); pending.set(request, row);
+    });
+    page.on('response', response => { const row = pending.get(response.request()); if (row) row.status = response.status(); });
+    page.on('requestfinished', request => { const row = pending.get(request); if (row) { row.endMs = performance.now() - origin; row.timing = request.timing(); } });
+    page.on('requestfailed', request => { const row = pending.get(request); if (row) { row.endMs = performance.now() - origin; row.failure = request.failure()?.errorText; } });
+    const failures: { url: string; status: number }[] = []; const counts: Record<string, number> = {};
+    page.on('response', r => { const u = new URL(r.url()); if (u.pathname.startsWith('/api/v1/')) { counts[u.pathname] = (counts[u.pathname] ?? 0) + 1; if (r.status() >= 400) failures.push({ url: u.pathname, status: r.status() }); } });
+    const shellStart = performance.now(); await page.goto('/?workspace=projects'); await expect(page.getByRole('button', { name: 'Sign in', exact: true })).toBeVisible(); const shellMs = performance.now() - shellStart;
+    await page.getByRole('button', { name: 'Sign in', exact: true }).click(); await page.locator('#username').fill('planner'); await page.locator('#password').fill('local-planner-only');
+    const signInStart = performance.now(); await page.locator('#kc-login').click();
+    const project = page.getByRole('combobox', { name: 'Project', exact: true }); await expect(project).toBeEnabled({ timeout: 30000 }); const signInMs = performance.now() - signInStart;
+    const projectStart = performance.now();
+    const id = '1bdc93b0-c696-5843-8a44-a30d7af9987b'; while (!(await project.locator(`option[value="${id}"]`).count())) await page.getByRole('button', { name: 'Load more projects' }).click(); await project.selectOption(id);
+    const aoi = page.getByLabel('Selected AOI', { exact: true }); await expect(aoi.locator('option[value="e7f78f70-39ff-5d76-bdaa-a7a4ca14ceaf"]')).toHaveCount(1);
+    const projectLoadingMs = performance.now() - projectStart;
+    const studyStart = performance.now(); await aoi.selectOption('e7f78f70-39ff-5d76-bdaa-a7a4ca14ceaf');
+    await expect(page.locator('[data-study-ready=true]')).toBeVisible({ timeout: 30000 }); await expect(page.getByRole('region', { name: 'AOI map', exact: true })).toHaveAttribute('data-map-ready', 'true', { timeout: 30000 });
+    const essentialMapReadyMs = performance.now() - studyStart;
+    await showStudyInspector(page);
+    const hotspot = page.getByRole('button', { name: /^Hotspot 1/ }); await expect(hotspot).toBeVisible({ timeout: 30000 }); const inventoryMapMs = performance.now() - studyStart;
+    await showStudyLayers(page);
+    const sourceDate = await page.getByRole('combobox', { name: 'Thermal observation', exact: true }).locator('option:checked').textContent();
+    await showStudyInspector(page);
+    await hotspot.click(); await expect(page.getByRole('region', { name: 'Selected hotspot profile', exact: true })).toContainText(sourceDate!, { timeout: 30000 }); const authenticatedHydrationMs = performance.now() - studyStart;
+    await expect(page.getByRole('region', { name: 'AOI map', exact: true })).toHaveAttribute('data-map-idle', 'true', { timeout: 30000 }); const fullHydrationIncludingTilesMs = performance.now() - studyStart;
+    const hydrationEndMs = performance.now() - origin;
+    if (process.env.THERMA_GIS_TIMING_OUTPUT) await page.screenshot({ path: process.env.THERMA_GIS_TIMING_OUTPUT.replace(/\.json$/, `-session-${session}.png`) });
+    await page.getByRole('button', { name: 'Who is affected?', exact: true }).click(); await expect(page.getByRole('region', { name: 'Selected hotspot profile', exact: true })).toContainText('2023-09-30T07:02:46.869000Z');
+    expect(failures).toEqual([]); expect(counts['/api/v1/study/snapshot']).toBe(1); expect(counts['/api/v1/study/analysis']).toBe(1);
+    for (const p of ['/api/v1/heat-diagnoses','/api/v1/exposure-summaries','/api/v1/reports/research','/api/v1/impact-assessments']) expect(counts[p] ?? 0).toBe(0);
+    expect(javascriptErrors).toEqual([]);
+    const token = network.find(row => row.path.endsWith('/protocol/openid-connect/token'));
+    const authenticationInitializationMs = token?.endMs == null ? null : token.endMs - (signInStart - origin);
+    await context.close(); return { session, shellMs, signInMs, projectLoadingMs, essentialMapReadyMs, inventoryMapMs, authenticatedHydrationMs, fullHydrationIncludingTilesMs, authenticationInitializationMs, studyStartMs: studyStart - origin, hydrationEndMs, failures, counts, javascriptErrors, consoleErrors, network };
+  }));
+  const evidence = { scope: 'Local retained Al Reem; three fresh browser sessions; shell/sign-in/full study+profile measured separately; no production capacity claim', measurements };
+  if (process.env.THERMA_GIS_TIMING_OUTPUT) writeFileSync(process.env.THERMA_GIS_TIMING_OUTPUT, JSON.stringify(evidence, null, 2));
+  console.log(JSON.stringify(evidence));
+});

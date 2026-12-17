@@ -1,0 +1,51 @@
+name: Local stack checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  repository:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate ephemeral database credentials
+        run: |
+          python3 - <<'PY'
+          import os, secrets
+          with open(os.environ['GITHUB_ENV'], 'a') as output:
+              for key in ('POSTGRES_PASSWORD', 'THERMA_APP_PASSWORD'):
+                  output.write(key + '=' + secrets.token_urlsafe(32) + '\n')
+          PY
+      - run: python3 scripts/check_status.py
+      - run: python3 -m unittest discover -s tests -v
+      - run: make config
+  containers:
+    strategy:
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate ephemeral database credentials
+        run: |
+          python3 - <<'PY'
+          import os, secrets
+          with open(os.environ['GITHUB_ENV'], 'a') as output:
+              for key in ('POSTGRES_PASSWORD', 'THERMA_APP_PASSWORD'):
+                  output.write(key + '=' + secrets.token_urlsafe(32) + '\n')
+          PY
+      - run: make test-all
+      - run: make integration
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - run: npm ci --prefix apps/web --no-audit --no-fund
+      - run: npm ci --prefix packages/contracts --no-audit --no-fund
+      - run: npm --prefix packages/contracts run check
+      - run: cd apps/web && npx playwright install --with-deps chromium
+      - run: make up
+      - run: BASE_URL=http://127.0.0.1:3000 npm --prefix apps/web run test:e2e -- --workers=2
+      - if: always()
+        run: docker compose down

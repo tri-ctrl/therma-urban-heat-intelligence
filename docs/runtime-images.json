@@ -1,0 +1,41 @@
+{
+  "observed_date": "2026-12-03",
+  "services": {
+    "postgres": {
+      "uname_m": "aarch64",
+      "image_id_at_check": "sha256:c55bfdcdc58a32d6a1474c0a70f5edc2b24e364a21cb7d49b611d50c07e2a20b"
+    },
+    "redis": {
+      "uname_m": "aarch64",
+      "image_id_at_check": "sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe"
+    },
+    "seaweedfs": {
+      "uname_m": "aarch64",
+      "image_id_at_check": "sha256:49312939c00c01e5ee6afbd7d728b18027821d3764c35a797a72acd4fdf3296a"
+    },
+    "api": {
+      "uname_m": "aarch64",
+      "image_id_at_check": "sha256:3d7d9de1d96baa3f5b765d9f54169e212f970469ed55336fec9474a0622908ae"
+    },
+    "science-api": {
+      "uname_m": "aarch64",
+      "image_id_at_check": "sha256:651ca6066a3fa71fce20dba835f002c5a12153b66a34ddbda133460bfb3d0d6e"
+    },
+    "science-worker": {
+      "uname_m": "aarch64",
+      "image_id_at_check": "sha256:bdcf54d80c2fc7e4d896cd00520170e9bf49a4c2e3283544bea93c7903cc3cc5"
+    },
+    "tile-server": {
+      "uname_m": "aarch64",
+      "image_id_at_check": "sha256:fc1ef12188a34b87df01f27fe8f94be648e7bb3c48ec90613dc20a5c2791a8bc"
+    },
+    "web": {
+      "uname_m": "aarch64",
+      "image_id_at_check": "sha256:afd51daa3350502614d16d14242122fc43d18f93ce044065a732663faff6701e"
+    },
+    "identity": {
+      "uname_m": "aarch64",
+      "image_id_at_check": "sha256:9409c59bdfb65dbffa20b11e6f18b8abb9281d480c7ca402f51ed3d5977e6007"
+    }
+  }
+}

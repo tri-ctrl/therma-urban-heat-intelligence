@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-06T20:20:19.593Z",
+  "type": "DOM/state/geometry/style validation; NOT browser or visual acceptance",
+  "results": [
+    {
+      "name": "Workspace initializes and mounts all declared available layers",
+      "result": "PASS"
+    },
+    {
+      "name": "Fixture IDs are unique, deterministic and explicitly synthetic",
+      "result": "PASS"
+    },
+    {
+      "name": "Local metric geometry returns known distance and area",
+      "result": "PASS"
+    },
+    {
+      "name": "All fixture polygons are closed and finite",
+      "result": "PASS"
+    },
+    {
+      "name": "Buffers expand geometry and change intersecting feature context",
+      "result": "PASS"
+    },
+    {
+      "name": "All inspector variants render the proper type and source details",
+      "result": "PASS"
+    },
+    {
+      "name": "Mode switch preserves geographic state and map instance",
+      "result": "PASS"
+    },
+    {
+      "name": "Observation and opacity controls update actual source and style properties",
+      "result": "PASS"
+    },
+    {
+      "name": "Proposal creation, version save, reopen and comparison keep immutable geometry",
+      "result": "PASS"
+    },
+    {
+      "name": "Unavailable analyses retain explicit prerequisite reasons",
+      "result": "PASS"
+    },
+    {
+      "name": "Building heights, shadow, population and impact are never fabricated",
+      "result": "PASS"
+    },
+    {
+      "name": "Generated local MapLibre style passes installed style-spec validation",
+      "result": "PASS"
+    }
+  ]
+}

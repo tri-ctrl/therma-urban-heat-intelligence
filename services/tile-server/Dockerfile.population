@@ -1,0 +1,3 @@
+FROM therma-human-exposure-base-tiles:20261212 AS runtime
+COPY services/tile-server/population_*.py /app/
+CMD ["python","-m","uvicorn","population_main:app","--host","0.0.0.0","--port","8001"]

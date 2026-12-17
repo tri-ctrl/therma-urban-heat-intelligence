@@ -1,0 +1,2 @@
+rio-cogeo==5.4.1
+morecantile==6.2.0

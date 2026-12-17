@@ -1,0 +1,285 @@
+.project-workspace-main,.project-workspace-header {
+  color: var(--text); background: var(--background);
+}
+.project-workspace-header { height: 56px; padding: 6px 18px; background: white; gap: 12px; flex-wrap: nowrap; }
+.project-workspace-header .brand { font-size: 18px; color: var(--forest); }
+.project-workspace-header > div { display: flex; align-items: center; gap: 16px; }
+.project-workspace-header a { font-size: 11px; color: var(--forest); }
+.project-workspace-header .demo-label { font-size: 10px; padding: 4px 8px; }
+.project-workspace-header > button { font-size: 12px; min-height: 34px; padding: 6px 10px; }
+.project-workspace-main { max-width: none; padding: 0; }
+.project-workspace-main.has-study { height: calc(100dvh - 56px); display: flex; flex-direction: column; overflow: hidden; }
+.project-workspace-main > .card { margin: 20px; }
+.project-connection { flex-shrink: 0; margin: 0; background: white; border-bottom: 1px solid var(--border); }
+.project-connection > summary { padding: 5px 18px; min-height: 30px; font-size: 11px; cursor: pointer; }
+.project-connection[open] { overflow: auto; max-height: 65dvh; }
+.project-connection .project-controls { margin: 8px; }
+.study-workspace {
+  --layers-width: 284px; --inspector-width: 326px;
+  background: var(--background); color: var(--text); min-width: 0; min-height: 0; flex: 1;
+  display: flex; flex-direction: column; overflow: hidden; line-height: 1.5;
+}
+.study-workspace:fullscreen { height: 100dvh; }
+.study-workspace button,.study-workspace select,.study-workspace input { font-size: 12px; }
+.study-workspace button { padding: 7px 10px; min-height: 34px; border-radius: 7px; border-color: var(--border); }
+.study-workspace button:hover { background: var(--surface-raised); border-color: #91aaa9; }
+.study-workspace button[aria-pressed=true] { background: var(--accent-soft); color: var(--forest); border-color: #70a59a; }
+.study-workspace button.primary { background: var(--forest); color: white; }
+.study-workspace :is(button,select,input,textarea,summary,[tabindex]):focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.study-workspace h2 { font-size: 17px; margin: 0; letter-spacing: -.4px; }
+.study-workspace h3 { margin: 0; font-size: 15px; }
+.study-workspace h4 { font-size: 11px; margin: 20px 0 8px; }
+.study-workspace p,.study-workspace dl,.study-workspace table,.study-workspace details { font-size: 12px; }
+.study-workspace .eyebrow { font-size: 9px; margin: 0 0 4px; letter-spacing: 1.3px; }
+.study-bar { display: flex; align-items: center; gap: 18px; padding: 10px 18px; background: white; border-bottom: 1px solid var(--border); flex-shrink: 0; }
+.study-bar h2 small { color: var(--muted); font-size: 12px; }
+.study-bar nav { display: flex; gap: 3px; margin-left: auto; padding: 3px; border: 1px solid var(--border); background: var(--surface-secondary); border-radius: 9px; }
+.study-bar nav button { border-color: transparent; background: transparent; white-space: nowrap; }
+.study-bar nav button[aria-pressed=true] { background: white; color: var(--text); border-color: var(--border); }
+.study-classification { font-size: 10px; border: 1px solid #eadecc; background: var(--warning-surface); color: var(--warning-text); border-radius: 4px; padding: 3px 6px; }
+.study-questions { display: flex; gap: 4px; padding: 3px 12px; background: white; border-bottom: 1px solid var(--border); overflow-x: auto; flex-shrink: 0; }
+.study-questions button { border: 0; white-space: nowrap; min-height: 32px; font-size: 11px; }
+.study-body { display: grid; grid-template-columns: 52px min(var(--layers-width),28vw) minmax(0,1fr) min(var(--inspector-width),30vw); flex: 1; min-height: 0; position: relative; }
+.study-body.layers-collapsed { grid-template-columns: 52px minmax(0,1fr) min(var(--inspector-width),30vw); }
+.study-body.inspector-collapsed { grid-template-columns: 52px min(var(--layers-width),28vw) minmax(0,1fr); }
+.study-body.layers-collapsed.inspector-collapsed { grid-template-columns: 52px minmax(0,1fr); }
+.study-rail { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 18px 5px; background: white; border-right: 1px solid var(--border); z-index: 6; }
+.study-rail button { width: 38px; padding: 8px; border-color: transparent; }
+.study-rail button[aria-expanded=true] { background: var(--accent-soft); color: var(--forest); }
+.study-rail svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.study-layers,.study-inspector { position: relative; background: white; min-width: 0; min-height: 0; display: flex; flex-direction: column; z-index: 5; }
+.study-layers { border-right: 1px solid var(--border); }.study-inspector { border-left: 1px solid var(--border); }
+.study-panel-heading { display: flex; align-items: center; justify-content: space-between; padding: 16px; border-bottom: 1px solid var(--border); gap: 8px; flex-shrink: 0; }
+.study-panel-heading button { width: 32px; min-height: 32px; font-size: 18px; }
+.study-panel-scroll { padding: 14px 16px 24px; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; min-height: 0; }
+.study-panel-resize { position: absolute; top: 0; bottom: 0; width: 8px; z-index: 7; cursor: ew-resize; touch-action: none; }
+.resize-layers { right: -4px; }.resize-inspector { left: -4px; }
+.study-panel-resize:hover,.study-panel-resize:focus-visible { background: #23899055; }
+.study-workspace label { display: block; font-size: 11px; font-weight: 600; margin: 12px 0; }
+.study-workspace select,.study-workspace input:not([type=checkbox]),.study-workspace textarea { display: block; width: 100%; margin-top: 4px; min-width: 0; border: 1px solid var(--border); border-radius: 7px; padding: 8px 10px; min-height: 36px; color: inherit; background: white; }
+.study-workspace input[type=range] { padding: 0; accent-color: var(--forest); }
+.study-workspace .study-layer { display: flex; align-items: center; gap: 8px; min-height: 36px; font-size: 12px; flex-wrap: wrap; }
+.study-layer small { font-size: 10px; color: var(--muted); }
+.study-map-stage { position: relative; overflow: hidden; min-width: 0; min-height: 0; background: var(--surface-raised); }
+.study-map-stage .project-map { height: 100%; min-height: 0; border: 0; border-radius: 0; }
+.study-map-stage > p { position: absolute; left: -10000px; }
+.study-toolbar { position: absolute; top: 12px; left: 12px; display: flex; flex-wrap: wrap; gap: 4px; max-width: calc(100% - 64px); }
+.study-toolbar button { box-shadow: 0 2px 7px #1d3e4810; }
+.study-map-caption { position: absolute; bottom: 18px; left: 16px; background: #fffffff2; box-shadow: var(--shadow); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; font-size: 10px; max-width: calc(100% - 28px); pointer-events: none; }
+.study-map-caption strong { font-size: 12px; }.study-map-caption .heat-legend { height: 7px; margin: 6px 0; width: 160px; }.study-map-caption span { display: block; margin-top: 6px; color: var(--warning-text); }
+.study-stats { display: grid; grid-template-columns: 1fr 1fr; margin: 16px 0; border: 1px solid var(--border); border-radius: 7px; overflow: hidden; }
+.study-stats > div { padding: 12px; }.study-stats > div:nth-child(even) { border-left: 1px solid var(--border); }.study-stats > div:nth-child(n+3) { border-top: 1px solid var(--border); }
+.study-stats strong { display: block; font-size: 24px; font-weight: 600; }.study-stats span { font-size: 10px; color: var(--muted); }
+.study-feature-list { display: grid; gap: 5px; }.study-feature-list button { text-align: left; }.study-feature-list small { display: block; font-size: 10px; }
+.study-inspector table { width: 100%; table-layout: fixed; }.study-inspector td,.study-inspector th { overflow-wrap: anywhere; padding: 4px; }.study-workspace pre { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }.study-workspace dd { margin-left: 0; margin-bottom: 10px; }.study-workspace dt { font-weight: 600; color: var(--muted); }
+.study-timeline { display: flex; align-items: center; gap: 18px; padding: 10px 18px; background: white; border-top: 1px solid var(--border); flex-shrink: 0; min-height: 100px; }
+.study-timeline strong { font-size: 12px; }.study-timeline small { display: block; font-size: 9px; color: var(--muted); }.study-dates { display: flex; gap: 5px; overflow-x: auto; min-width: 0; flex: 1; }.study-dates button { flex-shrink: 0; min-height: 40px; }.study-dates button[aria-pressed=true] small { color: var(--forest); }
+.study-error { padding: 10px; background: var(--warning-surface); font-size: 12px; }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.study-workspace .study-layer { flex-direction: row; }
+.study-workspace input[type=checkbox] { width: 18px; height: 18px; min-height: 18px; padding: 0; flex: 0 0 18px; accent-color: #245a46; }
+.study-workspace summary { min-height: 36px; padding: 7px 0; cursor: pointer; }
+@media(max-width:760px) { .study-bar nav { flex-wrap: nowrap; overflow-x: auto; }.study-bar nav button { flex: 0 0 auto; white-space: nowrap; overflow-wrap: normal; font-size: 10px; padding: 7px 8px; } }
+
+.study-map-stage .map-retry { position: absolute; top: 70px; left: 12px; right: 12px; background: #fff3e8; border: 1px solid #b67549; border-radius: 5px; padding: 10px; font-size: 12px; }.map-retry button { margin-left: 8px; }
+.gis-layer-list { padding: 0; list-style: none; margin: 12px 0; }.gis-layer-list > li { border: 1px solid var(--border); border-radius: 5px; padding: 0 10px; margin: 8px 0; background: #fafbf9; }.gis-layer-list .study-layer { margin: 8px 0; }.gis-layer-list details { border-top: 1px solid var(--border); }.gis-layer-list summary { font-size: 10px; }.gis-attribution { color: var(--muted); line-height: 1.6; }.gis-row { display: flex; gap: 5px; flex-wrap: wrap; margin: 8px 0; }.gis-feature { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 16px; }.gis-feature dd { overflow-wrap: anywhere; }.gis-table { padding: 8px 0; border-block: 1px solid var(--border); margin: 10px 0; }.study-workspace textarea { resize: vertical; min-height: 80px; font: 11px 'IBM Plex Mono',monospace; }.study-toolbar { z-index: 2; }
+@media(max-width:760px) { .project-workspace-header { position: static; }.study-toolbar { max-width: calc(100% - 62px); }.study-toolbar button { font-size: 10px; padding: 6px; } }
+.gis-comparison { position: absolute; inset: 0; pointer-events: none; }.gis-comparison-map { position: absolute; inset: 0; pointer-events: auto; }.gis-comparison-side { left: 50%; border-left: 2px solid #245a46; }.comparison-side > .project-map { width: 50%; }.gis-compare-controls { position: absolute; z-index: 4; right: 10px; bottom: 10px; width: min(270px,calc(100% - 20px)); background: #fffffff2; border: 1px solid var(--border); border-radius: 6px; padding: 10px; pointer-events: auto; }.gis-compare-controls p { font-size: 10px; }.gis-compare-controls label { margin: 3px 0; }.gis-comparison-map > p { display: none; }.study-timeline > details { max-width: 220px; position: relative; }.study-timeline > details[open] { background: white; position: absolute; right: 15px; bottom: 15px; z-index: 5; border: 1px solid var(--border); padding: 12px; max-width: 340px; }.study-dates > div { flex-shrink: 0; }.study-dates > div > small { margin-top: 3px; text-align: center; }.study-timeline .gis-row { margin: 4px 0 0; }
+.gis-bar { height: 5px; background: #739d82; min-width: 1px; margin: 4px 0; }.study-timeline { position: relative; }.study-dates button { white-space: nowrap; }.gis-dashboard { border-top: 1px solid var(--border); padding-top: 8px; }.gis-comparison .map-retry { pointer-events: auto; z-index: 4; }
+.study-toolbar { pointer-events: none; }.study-toolbar button { pointer-events: auto; }.comparison-side .study-map-caption { max-width: calc(50% - 24px); bottom: 78px; }.study-map-caption .heat-legend { max-width: 100%; }.study-map-caption { max-width: calc(100% - 74px); overflow-wrap: anywhere; }.gis-comparison-side .gis-compare-controls { bottom: 80px; }
+.skip-link:not(:focus) { clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; padding: 0; }.study-map-caption { width: 280px; }.gis-compare-controls { max-height: calc(100% - 90px); overflow: auto; }
+@media(max-width:1100px) { .gis-compare-controls,.gis-comparison-side .gis-compare-controls { top: 112px; bottom: auto; max-height: 300px; } }
+@media(max-width:760px) { .gis-compare-controls,.gis-comparison-side .gis-compare-controls { top: 105px; max-height: 145px; }.study-map-caption { font-size: 9px; } }
+.gis-compare-controls > p { position: sticky; top: 0; z-index: 1; background: #fff; padding: 4px 0; }
+.gis-exports { border-block: 1px solid var(--border); padding: 8px 0; margin: 12px 0; }.research-print-report { width: min(1100px,calc(100% - 32px)); max-height: calc(100dvh - 32px); overflow: auto; border: 1px solid var(--border); padding: 20px; color: #243b32; background: white; border-radius: 6px; }.research-print-report::backdrop { background: #192b29aa; }.research-print-report img { display: block; max-width: 100%; height: auto; }.research-print-report pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+@media print { body * { visibility: hidden; }.research-print-report,.research-print-report * { visibility: visible; }.research-print-report { position: absolute; inset: 0; margin: 0; width: 100%; max-height: none; overflow: visible; border: 0; }.research-print-report button { display: none; } }
+@media(max-width:760px) { .gis-compare-controls { width: min(240px,calc(100% - 20px)); padding: 6px; }.gis-compare-controls p { margin: 4px 0; }.gis-compare-controls label { font-size: 10px; }.gis-comparison-side .gis-compare-controls { width: calc(200% - 20px); max-width: 240px; }.study-timeline > details { max-width: none; }.study-timeline > details[open] { position: static; } }
+
+/* Concept B overlays keep the same map mounted at constrained widths. */
+@media(max-width:1100px) {
+  .study-bar { gap: 8px; flex-wrap: wrap; padding: 8px 14px; }
+  .study-bar nav { margin-left: auto; }.study-bar nav button { padding: 6px 8px; font-size: 11px; }
+  .study-classification { margin-left: auto; }
+  .study-body,.study-body.layers-collapsed,.study-body.inspector-collapsed,.study-body.layers-collapsed.inspector-collapsed { display: grid; grid-template-columns: 52px minmax(0,1fr); }
+  .study-map-stage { grid-column: 2; grid-row: 1; height: auto; }
+  .study-rail { grid-column: 1; grid-row: 1; }
+  .study-layers,.study-inspector { position: absolute; top: 0; bottom: 0; width: 326px; max-width: calc(100% - 52px); box-shadow: 0 10px 35px #1d3e4820; z-index: 5; }
+  .study-layers { left: 52px; }.study-inspector { right: 0; }
+  .study-panel-resize { display: none; }
+  .study-timeline { gap: 12px; }.study-timeline > details { max-width: 150px; }
+}
+@media(max-width:760px) {
+  .project-workspace-header { padding: 6px 12px; height: 50px; gap: 8px; position: static; }
+  .project-workspace-header .brand { font-size: 16px; letter-spacing: 3px; }.project-workspace-header > div { gap: 8px; }
+  .project-workspace-header a { font-size: 9px; max-width: 45px; line-height: 1.3; }
+  .project-workspace-header:has(+ .has-study) .demo-label { display: none; }
+  .project-workspace-header:not(:has(+ .has-study)) { height: auto; min-height: 50px; flex-wrap: wrap; }
+  .project-workspace-header:not(:has(+ .has-study)) .demo-label { order: 3; width: 100%; }
+  .project-workspace-header > button { margin-left: auto; }
+  .project-workspace-main.has-study { height: calc(100dvh - 50px); }.project-connection > summary { padding: 5px 10px; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+  .study-workspace { height: auto; min-height: 0; overflow: hidden; }
+  .study-bar { padding: 8px 10px; gap: 6px; }.study-bar h2 { font-size: 13px; }.study-bar .eyebrow { font-size: 8px; }
+  .study-classification { font-size: 8px; padding: 3px; }
+  .study-bar nav { width: 100%; margin: 0; flex-wrap: nowrap; overflow-x: auto; }.study-bar nav button { flex: 1 0 auto; font-size: 10px; padding: 5px 8px; min-height: 30px; }
+  .study-questions { padding: 2px 6px; }.study-questions button { font-size: 10px; padding: 6px; }
+  .study-body,.study-body.layers-collapsed,.study-body.inspector-collapsed,.study-body.layers-collapsed.inspector-collapsed { display: block; min-height: 180px; }
+  .study-map-stage { height: 100%; width: 100%; order: initial; }
+  .study-rail { position: absolute; left: 8px; top: 8px; flex-direction: row; gap: 2px; padding: 3px; border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 2px 7px #1d3e4810; }
+  .study-rail button { width: 34px; min-height: 34px; padding: 7px; }
+  .study-layers,.study-inspector { top: auto; bottom: 0; left: 0; right: 0; height: min(65%,420px); width: 100%; max-width: none; max-height: none; border: 1px solid var(--border); border-radius: 12px 12px 0 0; z-index: 7; }
+  .study-panel-heading { padding: 10px 14px; }.study-panel-heading h3 { font-size: 14px; }.study-panel-scroll { padding: 10px 14px 20px; }
+  .study-toolbar { top: 8px; left: 92px; max-width: calc(100% - 104px); justify-content: flex-end; gap: 3px; }.study-toolbar button { font-size: 9px; padding: 5px; min-height: 30px; }
+  .study-map-caption { left: 10px; bottom: 10px; width: 235px; padding: 8px 10px; font-size: 9px; }.study-map-caption strong { font-size: 10px; }.study-map-caption span { margin-top: 4px; }
+  .study-timeline { order: initial; display: grid; grid-template-columns: 1fr auto; gap: 5px 8px; padding: 8px 10px; min-height: 115px; align-items: center; }
+  .study-timeline > div:first-child { display: flex; align-items: center; gap: 8px; grid-column: 1; }.study-timeline > div:first-child > small { display: none; }
+  .study-timeline strong { font-size: 10px; }.study-timeline .gis-row { flex-wrap: nowrap; margin: 0; gap: 2px; }.study-timeline .gis-row button { font-size: 9px; padding: 4px 6px; min-height: 28px; }
+  .study-dates { grid-row: 2; grid-column: 1/-1; width: 100%; }.study-dates button { font-size: 10px; min-height: 36px; padding: 5px 8px; }.study-dates small { font-size: 8px; }
+  .study-timeline > details { grid-column: 2; grid-row: 1; max-width: 104px; }.study-timeline > details > summary { font-size: 9px; line-height: 1.3; min-height: 30px; padding: 0; }
+  .study-timeline > details[open] { position: absolute; right: 8px; bottom: 8px; max-width: calc(100% - 16px); max-height: 65dvh; overflow: auto; }
+  .study-workspace:fullscreen { overflow: hidden; }.study-workspace:fullscreen .study-map-stage { height: 100%; }
+}
+@media(prefers-reduced-motion:reduce) { .study-workspace * { transition: none !important; scroll-behavior: auto !important; } }
+.study-workspace .gis-layer-list > li { border: 0; border-bottom: 1px solid var(--border); border-radius: 0; margin: 0; padding: 4px 0; background: white; }
+.study-workspace .gis-layer-list details { border-top: 0; }
+@media(max-width:760px) { .study-timeline .gis-row button { min-width: 28px; } }
+
+.study-map-caption .ndvi-legend { height: 7px; margin: 6px 0; width: 160px; max-width: 100%; }
+
+/* Project management shares Concept B surfaces without the GIS drawer constraint. */
+.project-workspace-main:not(.has-study) > .project-connection[open] { max-height: none; overflow: visible; background: var(--background); border: 0; }
+.project-workspace-main:not(.has-study) > .project-connection > summary { display: none; }
+.project-workspace-main > .notice { margin: 16px 24px; }
+.project-workspace-main > p[role=status] { margin: 12px 24px; padding: 12px 16px; background: var(--accent-soft); border: 1px solid var(--border); border-radius: var(--radius-control); }
+.project-manager { max-width: 1320px; margin: auto; padding: 0 32px 40px; font-size: 13px; }
+.project-manager-nav { display: flex; align-items: center; gap: 24px; border-bottom: 1px solid var(--border); min-height: 58px; }
+.project-manager-nav > span { display: flex; align-items: center; align-self: stretch; border-bottom: 2px solid var(--forest); color: var(--forest); font-weight: 600; padding: 0 4px; }
+.project-manager-nav > button { background: transparent; border: 0; padding: 8px 4px; color: var(--muted); }
+.project-manager-heading { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 28px 0; }
+.project-manager .eyebrow { font-size: 10px; letter-spacing: 1.3px; margin: 0 0 6px; }
+.project-manager-heading h2 { font-size: 28px; letter-spacing: -.8px; margin: 0 0 8px; }
+.project-manager-heading p:last-child { margin: 0; }
+.project-manager-account { display: flex; align-items: flex-end; flex-direction: column; gap: 8px; color: var(--muted); font-size: 12px; flex-shrink: 0; }
+.project-manager-grid { display: grid; grid-template-columns: minmax(0,1.45fr) minmax(0,1fr); gap: 24px; align-items: start; }
+.project-manager .card { padding: 24px; box-shadow: var(--shadow); }
+.project-manager .project-controls { margin: 0; }
+.project-section-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 20px; }
+.project-section-heading h3 { font-size: 17px; letter-spacing: -.3px; margin: 0; }
+.project-count { background: var(--surface-secondary); color: var(--muted); border: 1px solid var(--border); padding: 4px 8px; border-radius: var(--radius-control); font-size: 11px; white-space: nowrap; }
+.project-manager :is(input,select,textarea) { width: 100%; font-size: 13px; }
+.project-manager label { font-size: 12px; font-weight: 600; margin: 16px 0; }
+.project-manager button { font-size: 12px; }
+.project-filters { display: flex; flex-wrap: wrap; gap: 4px; padding: 4px; border: 1px solid var(--border); border-radius: var(--radius-control); background: var(--surface-secondary); }
+.project-filters button { flex: 1; white-space: nowrap; border-color: transparent; background: transparent; min-height: 36px; padding: 6px 8px; }
+.project-filters button[aria-pressed=true] { background: white; border-color: var(--border); color: var(--forest); box-shadow: 0 1px 3px #1d3e4810; }
+.project-card-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.project-manager .project-card { display: flex; flex-direction: column; gap: 12px; text-align: left; padding: 16px; background: white; color: var(--text); min-height: 150px; }
+.project-manager .project-card[aria-pressed=true],.project-manager .project-study-card[aria-pressed=true] { background: var(--accent-soft); border-color: var(--forest); color: var(--text); }
+.project-manager .project-card:hover,.project-manager .project-study-card:hover { background: var(--surface-raised); border-color: var(--forest); }
+.project-card-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; font-size: 10px; color: var(--muted); }
+.project-card strong { font-size: 14px; font-weight: 600; line-height: 1.5; }
+.project-mode { display: inline-flex; align-items: center; border: 1px solid var(--border); border-radius: 4px; background: var(--accent-soft); color: var(--forest); padding: 3px 6px; font-size: 10px; font-weight: 600; letter-spacing: .5px; }
+.project-mode.is-synthetic { color: var(--warning-text); background: var(--warning-surface); }
+.project-card-date { font-size: 11px; color: var(--muted); margin-top: auto; }
+.project-pagination { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 16px 0 0; color: var(--muted); font-size: 11px; }
+.project-pagination > span { width: 100%; }
+.project-manager :is(.project-create,.project-boundary-editor) { margin-top: 20px; border-top: 1px solid var(--border); padding-top: 8px; }
+.project-manager summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 600; color: var(--forest); }
+.project-manager .project-selected-name { font-size: 21px; line-height: 1.4; letter-spacing: -.5px; margin: 0 0 8px; }
+.project-manager .project-study-selection { font-size: 11px; color: var(--muted); margin: 8px 0 16px; }
+.project-study-list { display: flex; flex-direction: column; gap: 8px; }
+.project-manager .project-study-card { display: flex; flex-direction: column; gap: 8px; text-align: left; padding: 14px; background: white; color: var(--text); }
+.project-study-card > span { font-size: 11px; color: var(--muted); display: flex; justify-content: space-between; }
+.project-research-note { margin: 24px 0 0; background: var(--surface-secondary); border: 1px solid var(--border); border-radius: var(--radius-control); padding: 12px; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.project-manager .project-map { height: 280px; }
+.project-manager .form-row { gap: 8px; }
+.project-manager .form-row label { min-width: 110px; }
+.project-manager .notice { margin: 16px 0; }
+@media(max-width:1100px) {
+  .project-manager { padding-inline: 24px; }
+  .project-manager-grid { gap: 16px; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); }
+  .project-manager .card { padding: 20px; }.project-card-list { grid-template-columns: 1fr; }
+}
+@media(max-width:760px) {
+  .project-manager { padding: 0 16px 28px; }
+  .project-manager-nav { min-height: 52px; gap: 20px; }
+  .project-manager-heading { padding: 24px 0; display: block; }
+  .project-manager-heading h2 { font-size: 25px; }
+  .project-manager-account { margin-top: 16px; flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; }
+  .project-manager-grid { grid-template-columns: 1fr; }
+  .project-manager .card { padding: 18px; }
+  .project-card-list { grid-template-columns: 1fr; }
+  .project-manager .project-card { min-height: 130px; }
+  .project-filters button { font-size: 11px; min-height: 44px; }
+  .project-manager button { min-height: 44px; }
+  .project-manager .project-map { height: 260px; }
+}
+
+.population-legend { height: 8px; width: 160px; margin: 4px 0; background: linear-gradient(90deg, #f0f9f8, #238b99); }
+.population-panel dl { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 10px; }
+.population-panel dd { margin: 0; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.population-panel .notice { margin-block: 10px; }
+.study-map-caption:has(.population-legend) { max-height: 45%; overflow: auto; }
+/* Facility comparison extends the existing Concept B inspector and primary map. */
+.facility-discovery-row { display: flex; gap: 6px; align-items: center; }
+.facility-discovery-row > button:first-child { flex: 1; min-width: 0; text-align: left; }
+.study-feature-list > div:not(.facility-discovery-row) { display: contents; }
+.facility-selected { display: grid; gap: 4px; margin-block: 10px; }
+.facility-selected .gis-row > button:first-child { flex: 1; overflow-wrap: anywhere; text-align: left; }
+.facility-table-scroll { max-width: 100%; overflow: auto; border: 1px solid var(--border, #dce4e6); border-radius: 6px; }
+.facility-table { border-collapse: collapse; width: 100%; min-width: 680px; font-size: 12px; }
+.facility-table caption { text-align: left; padding: 8px; }
+.facility-table th, .facility-table td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--border, #dce4e6); }
+.facility-table th:first-child { min-width: 140px; }
+.facility-table small { display: block; color: var(--text-muted, #536571); margin-top: 5px; font-weight: normal; }
+.facility-table tr[aria-selected="true"] { background: var(--accent-soft, #e8f5f2); }
+.facility-comparison pre { max-height: 300px; }
+@media print { .facility-comparison { display: none !important; } }
+
+.morphology-camera { position: relative; pointer-events: auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-control); padding: 0 8px; max-width: 200px; }.morphology-camera[open] { padding-bottom: 8px; }.morphology-camera p { font-size: 10px; }.morphology-panel dl dd { margin-bottom: 9px; }.morphology-legend p { margin: 4px 0; }.morphology-legend i { display: inline-block; width: 10px; height: 10px; border: 1px solid #586d76; }.height-known { background: #146f68; }.height-unknown { background: #b9b8b1; }.building-height-legend { height: 8px; background: linear-gradient(90deg,#d9eddf,#91bbaa,#397c86,#40558b,#4c2c6e); }.building-density-legend { height: 8px; background: linear-gradient(90deg,#edf3e9,#c8d5ad,#75a79a,#275d74); }.study-map-caption:has(.morphology-legend) { max-height: 48%; overflow: auto; }
+
+.vegetation-panel .vegetation-threshold { display: grid; grid-template-columns: minmax(0, 1fr) 86px; gap: 8px; align-items: center; margin-block: 8px; }
+.vegetation-panel .vegetation-threshold input[type=number] { min-width: 0; width: 100%; }
+.vegetation-panel table { width: 100%; border-collapse: collapse; font-size: 11px; }
+.vegetation-panel th, .vegetation-panel td { text-align: left; padding: 5px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.vegetation-panel dd { overflow-wrap: anywhere; }
+
+.shadow-panel > label { display: grid; gap: 5px; margin-block: 10px; }
+.shadow-panel input[type="date"], .shadow-panel input:not([type]), .shadow-panel select { width: 100%; }
+.shadow-panel .gis-row { flex-wrap: wrap; }
+.shadow-panel output { font-family: var(--font-mono); font-size: 11px; }
+.shadow-panel table { table-layout: fixed; width: 100%; overflow-wrap: anywhere; }
+.shadow-panel table button { white-space: normal; }
+.shadow-map-label { max-width: 360px; border-left: 3px solid #63667e; padding-left: 8px; }
+.shadow-map-label p { margin: 3px 0; }
+
+.pedestrian-panel > section { margin-top: var(--space-4); }
+.pedestrian-comparison meter { display: block; width: 100%; accent-color: var(--primary); }
+.pedestrian-map-label { color: var(--text); }
+
+.intervention-feasibility .constraint-check {
+  border-bottom: 1px solid var(--border);
+  padding-block: var(--space-1);
+}
+
+.intervention-feasibility .constraint-check button {
+  display: grid;
+  justify-items: start;
+  text-align: start;
+  width: 100%;
+  gap: var(--space-1);
+}
+
+.intervention-feasibility .constraint-check button:disabled {
+  opacity: 1;
+}
+
+.intervention-feasibility .constraint-check small {
+  display: block;
+  margin: var(--space-1) var(--space-2);
+  overflow-wrap: anywhere;
+}
+
+.intervention-feasibility [data-outcome="CONFLICT_DETECTED"] { color: var(--error); }
+.intervention-feasibility [data-outcome="INSUFFICIENT_EVIDENCE"] { color: var(--warning-text); }
+.intervention-feasibility [data-outcome="NO_CONFLICT_DETECTED"] { color: var(--primary); }

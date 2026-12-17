@@ -1,0 +1,11 @@
+# Additive local TH-017 build overlay; preserve compose.yaml and original Dockerfiles.
+services:
+  science-worker:
+    build:
+      dockerfile: services/science-worker/Dockerfile.population
+  science-api:
+    build:
+      dockerfile: services/science-api/Dockerfile.population
+  tile-server:
+    build:
+      dockerfile: services/tile-server/Dockerfile.population

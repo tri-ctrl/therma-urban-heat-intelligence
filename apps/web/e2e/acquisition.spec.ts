@@ -1,0 +1,54 @@
+import { test, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+
+test('approved REAL acquisition controls and published provenance stay accessible', async ({ page }) => {
+  test.skip(!process.env.THERMA_REAL_ACQUISITION_UI, 'Opt-in: requires the exact approved local study and a published Landsat acquisition.');
+  test.setTimeout(90_000);
+  await page.goto('/?workspace=projects');
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click();
+  await page.locator('#username').fill('planner');
+  await page.locator('#password').fill('local-planner-only');
+  await page.locator('#kc-login').click();
+  await expect(page.getByRole('button', { name: 'Sign out', exact: true })).toBeVisible({ timeout: 20_000 });
+  const project = page.getByRole('combobox', { name: 'Project', exact: true });
+  await expect(project).toBeEnabled({ timeout: 20_000 });
+  const projectId = '1bdc93b0-c696-5843-8a44-a30d7af9987b';
+  while (await project.locator(`option[value="${projectId}"]`).count() === 0) {
+    const more = page.getByRole('button', { name: 'Load more projects' });
+    await expect(more).toBeVisible(); await more.click();
+  }
+  await project.selectOption(projectId);
+  await page.getByLabel('Selected AOI', { exact: true }).selectOption('e7f78f70-39ff-5d76-bdaa-a7a4ca14ceaf');
+  await page.getByRole('button', { name: 'Data & Science', exact: true }).click();
+  await expect(page.getByRole('form', { name: 'Public data acquisition' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Acquire public data' })).toBeEnabled();
+  await page.getByLabel('Public source').selectOption('OSM');
+  await expect(page.getByLabel('Start date', { exact: true })).toBeDisabled();
+  await page.getByLabel('Public source').selectOption('SENTINEL2');
+  await expect(page.getByLabel('Start date', { exact: true })).toBeEnabled();
+  await expect(page.getByRole('button', { name: 'Run synthetic input audit' })).toHaveCount(0);
+  const job = page.getByRole('article', { name: 'Job cd7d7fbf-5c00-41f9-b42d-e805905e1993', exact: true });
+  await expect(job).toContainText('REAL · SUCCEEDED');
+  await job.getByRole('button', { name: 'View run manifest' }).click();
+  const manifest = page.getByLabel('Run manifest', { exact: true });
+  await expect(manifest).toContainText('LC09_L2SP_160043_20230924_02_T1');
+  await expect(manifest).toContainText('49c119b231b7fef64d8eec53084688cb4d7d7d44ca9f8dd8120ce0670d038124');
+  await expect(manifest).not.toContainText('sig=');
+  await expect(page.getByLabel('Landsat thermal original').locator('option').nth(1)).toHaveCount(1);
+  await page.getByLabel('Landsat thermal original').selectOption({ index: 1 });
+  const submitted = page.waitForResponse(response => response.url().includes('/api/v1/analysis/lst/runs') && response.request().method() === 'POST');
+  await page.getByRole('button', { name: 'Compute LST at 100 m' }).click();
+  const response = await submitted;
+  expect(response.status()).toBe(202);
+  const processingJob = await response.json();
+  const processingArticle = page.getByRole('article', { name: `Job ${processingJob.id}`, exact: true });
+  await expect(processingArticle).toContainText('SUCCEEDED', { timeout: 45_000 });
+  await processingArticle.getByRole('button', { name: 'View run manifest' }).click();
+  await expect(manifest).toContainText('LAND_SURFACE_TEMPERATURE');
+  await expect(manifest).toContainText('degree_Celsius');
+  await expect(manifest).toContainText('sourceAcquiredAtDubai');
+  const findings = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+  expect(findings.violations).toEqual([]);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  await page.screenshot({ path: `test-results/acquisition-${test.info().project.name}.png`, fullPage: true });
+});

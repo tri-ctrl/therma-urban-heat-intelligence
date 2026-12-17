@@ -1,0 +1,4103 @@
+{
+  "algorithm": "TH012_RETAINED_ANTECEDENT_SUPPORT/1.0.0",
+  "normalizedEvidenceSha256": "b79298c3b4a867fd5a0cb453b34bfd99c3a9ebc3d3dbf5b07968859bad756afc",
+  "evidenceClass": "OBSERVED",
+  "acquisitions": [
+    {
+      "sceneId": "LC09_L2SP_160043_20230604_02_T1",
+      "nativeAcquiredAt": "2023-06-04T06:46:01.6110179Z",
+      "stations": [
+        {
+          "stationId": "41216099999",
+          "sourceSha256": "d2d1e17c5777b530c036ffe1f4e96ba6a8e38ea2ff1d6a30197178d451ca430f",
+          "reports": [
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0290",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 29.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0261",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 26.1
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-04T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "160",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 160.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -24361.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0290",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 29.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0260",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 26.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-04T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "160",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 160.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -24361.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0290",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 29.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0260",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 26.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-04T01:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "220",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 220.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -20761.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0260",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 26.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-04T02:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "190",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 190.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -17161.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0284",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.4
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0257",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 25.7
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-04T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "190",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 190.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13561.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0260",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 26.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-04T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "190",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 190.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -13561.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0290",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 29.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0260",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 26.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-04T04:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "180",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 180.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -9961.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0300",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 30.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0260",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 26.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-04T05:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "180",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 180.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -6361.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0260",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 26.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-04T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "220",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 220.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.6
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2761.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0260",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 26.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-04T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "220",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 220.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.6
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -2761.611017
+            }
+          ],
+          "availableSupport": "ACTUAL_ACQUISITION_UTC_DAY_REPORTS_BEFORE_NATIVE_OVERPASS_ONLY",
+          "scientificallyRequiredAntecedentWindow": null,
+          "windowNullReason": "NO_REVIEWED_ANTECEDENT_VARIABLE_OR_WINDOW",
+          "previousDays": "ANNUAL_ARCHIVES_AVAILABLE; NO_MULTI_DAY_WEATHER_METHOD_SELECTED"
+        },
+        {
+          "stationId": "41217099999",
+          "sourceSha256": "985f00715fc9d64ed1c5cfeaf54bb22645f971bab8045642466807a82576a0aa",
+          "reports": [
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0285",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.5
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0248",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.8
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-04T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "100",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 100.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.6
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -24361.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0290",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 29.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0250",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 25.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-04T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "100",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 100.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.6
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -24361.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0250",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 25.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-04T01:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "190",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 190.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -20761.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0250",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 25.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-04T02:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "180",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 180.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -17161.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0281",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.1
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0254",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 25.4
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-04T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "190",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 190.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.6
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13561.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0250",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 25.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-04T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "190",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 190.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.6
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -13561.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0290",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 29.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0260",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 26.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-04T03:21:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-16",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "230",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 230.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -12301.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0290",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 29.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0260",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 26.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-04T04:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "250",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 250.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.6
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -9961.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0250",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 25.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-04T05:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "200",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 200.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.6
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -6361.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0323",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.3
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0234",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 23.4
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-04T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "160",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 160.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0046",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 4.6
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2761.611017
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0230",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 23.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-04T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "160",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 160.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0046",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 4.6
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -2761.611017
+            }
+          ],
+          "availableSupport": "ACTUAL_ACQUISITION_UTC_DAY_REPORTS_BEFORE_NATIVE_OVERPASS_ONLY",
+          "scientificallyRequiredAntecedentWindow": null,
+          "windowNullReason": "NO_REVIEWED_ANTECEDENT_VARIABLE_OR_WINDOW",
+          "previousDays": "ANNUAL_ARCHIVES_AVAILABLE; NO_MULTI_DAY_WEATHER_METHOD_SELECTED"
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230620_02_T1",
+      "nativeAcquiredAt": "2023-06-20T06:45:53.8289810Z",
+      "stations": [
+        {
+          "stationId": "41216099999",
+          "sourceSha256": "3663743939d4a6618d51a51a4b025456c6c41c556c6143313470265dd2064a0e",
+          "reports": [
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0318",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.8
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0241",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.1
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-20T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0000",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 0.0
+              },
+              "windTypeCode": "C",
+              "offsetSeconds": -24353.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0240",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-20T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0000",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 0.0
+              },
+              "windTypeCode": "C",
+              "offsetSeconds": -24353.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0240",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-20T01:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "100",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 100.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0010",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.0
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -20753.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0240",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-20T02:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "050",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 50.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -17153.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0321",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.1
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0244",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.4
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-20T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "080",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 80.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13553.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0240",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-20T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "080",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 80.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -13553.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0340",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 34.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0190",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 19.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-20T04:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "090",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 90.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -9953.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0360",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 36.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0170",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 17.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-20T05:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "120",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 120.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -6353.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0383",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 38.3
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0176",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 17.6
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-20T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0010",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.0
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -2753.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0380",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 38.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0180",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 18.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-06-20T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0010",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.0
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -2753.828981
+            }
+          ],
+          "availableSupport": "ACTUAL_ACQUISITION_UTC_DAY_REPORTS_BEFORE_NATIVE_OVERPASS_ONLY",
+          "scientificallyRequiredAntecedentWindow": null,
+          "windowNullReason": "NO_REVIEWED_ANTECEDENT_VARIABLE_OR_WINDOW",
+          "previousDays": "ANNUAL_ARCHIVES_AVAILABLE; NO_MULTI_DAY_WEATHER_METHOD_SELECTED"
+        },
+        {
+          "stationId": "41217099999",
+          "sourceSha256": "884c74a0708d31cc15855d2ceb4092fa0c070d6b05be8ef8e4f1eb1a1d1381be",
+          "reports": [
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0319",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.9
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0244",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.4
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-20T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0010",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.0
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -24353.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0240",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-20T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0010",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.0
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -24353.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0230",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 23.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-20T01:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "090",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 90.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -20753.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0240",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-20T02:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "080",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 80.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -17153.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0313",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.3
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0243",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.3
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-20T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "080",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 80.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13553.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0240",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-20T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "080",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 80.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13553.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0330",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0230",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 23.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-20T04:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "110",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 110.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -9953.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0360",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 36.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0180",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 18.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-20T05:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "100",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 100.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.6
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -6353.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0385",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 38.5
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0167",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 16.7
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-20T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "080",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 80.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2753.828981
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0390",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 39.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0170",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 17.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-06-20T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "080",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 80.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -2753.828981
+            }
+          ],
+          "availableSupport": "ACTUAL_ACQUISITION_UTC_DAY_REPORTS_BEFORE_NATIVE_OVERPASS_ONLY",
+          "scientificallyRequiredAntecedentWindow": null,
+          "windowNullReason": "NO_REVIEWED_ANTECEDENT_VARIABLE_OR_WINDOW",
+          "previousDays": "ANNUAL_ARCHIVES_AVAILABLE; NO_MULTI_DAY_WEATHER_METHOD_SELECTED"
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230823_02_T1",
+      "nativeAcquiredAt": "2023-08-23T06:46:25.5204680Z",
+      "stations": [
+        {
+          "stationId": "41216099999",
+          "sourceSha256": "7898cdbd770323b3da1b03bbe0e24b5be39d4036697cc0c153539835d6c80433",
+          "reports": [
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0328",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.8
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0277",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 27.7
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-08-23T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0010",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.0
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -24385.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0330",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-08-23T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0010",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.0
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -24385.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0290",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 29.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-08-23T01:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "200",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 200.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -20785.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-08-23T02:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "210",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 210.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -17185.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0315",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.5
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0275",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 27.5
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-08-23T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 150.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13585.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-08-23T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 150.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.6
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -13585.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-08-23T04:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "190",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 190.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -9985.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0330",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-08-23T05:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "200",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 200.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0026",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.6
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -6385.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0351",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 35.1
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0275",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 27.5
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-08-23T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "220",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 220.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2785.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0350",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 35.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-08-23T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "220",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 220.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -2785.520468
+            }
+          ],
+          "availableSupport": "ACTUAL_ACQUISITION_UTC_DAY_REPORTS_BEFORE_NATIVE_OVERPASS_ONLY",
+          "scientificallyRequiredAntecedentWindow": null,
+          "windowNullReason": "NO_REVIEWED_ANTECEDENT_VARIABLE_OR_WINDOW",
+          "previousDays": "ANNUAL_ARCHIVES_AVAILABLE; NO_MULTI_DAY_WEATHER_METHOD_SELECTED"
+        },
+        {
+          "stationId": "41217099999",
+          "sourceSha256": "ab02f3187839a0e6b908112f02a91f0f72fcc18b4dcaacfbbbb8e3974e94ac5e",
+          "reports": [
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0323",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.3
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0285",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.5
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-08-23T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -24385.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0290",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 29.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-08-23T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -24385.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0290",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 29.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-08-23T01:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "180",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 180.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -20785.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-08-23T02:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "160",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 160.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -17185.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0311",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.1
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0282",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.2
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-08-23T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "170",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 170.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0036",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.6
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13585.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-08-23T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "170",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 170.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0036",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.6
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13585.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0280",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 28.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-08-23T04:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "190",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 190.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -9985.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0340",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 34.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0270",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 27.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-08-23T05:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "200",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 200.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -6385.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0374",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 37.4
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0242",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.2
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-08-23T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "170",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 170.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2785.520468
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0370",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 37.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0240",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 24.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-08-23T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "170",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 170.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -2785.520468
+            }
+          ],
+          "availableSupport": "ACTUAL_ACQUISITION_UTC_DAY_REPORTS_BEFORE_NATIVE_OVERPASS_ONLY",
+          "scientificallyRequiredAntecedentWindow": null,
+          "windowNullReason": "NO_REVIEWED_ANTECEDENT_VARIABLE_OR_WINDOW",
+          "previousDays": "ANNUAL_ARCHIVES_AVAILABLE; NO_MULTI_DAY_WEATHER_METHOD_SELECTED"
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230908_02_T1",
+      "nativeAcquiredAt": "2023-09-08T06:46:35.8612840Z",
+      "stations": [
+        {
+          "stationId": "41216099999",
+          "sourceSha256": "4089168377bc6d33b544d11656c28514a9c5d90e7abbcf9c2920226d42f23967",
+          "reports": [
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0321",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.1
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0221",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 22.1
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-08T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0010",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.0
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -24395.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0220",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 22.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-08T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0010",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.0
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -24395.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0330",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0210",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 21.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-08T01:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "100",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 100.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -20795.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0330",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0200",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 20.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-08T02:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "110",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 110.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -17195.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0331",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.1
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0180",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 18.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-08T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 140.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0062",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 6.2
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13595.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0330",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0180",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 18.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-08T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 140.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0062",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 6.2
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13595.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0330",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0190",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 19.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-08T04:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 140.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0067",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 6.7
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -9995.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0354",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 35.4
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0197",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 19.7
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-08T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 140.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0067",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 6.7
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2795.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0350",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 35.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0200",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 20.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-08T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 140.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0067",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 6.7
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2795.861284
+            }
+          ],
+          "availableSupport": "ACTUAL_ACQUISITION_UTC_DAY_REPORTS_BEFORE_NATIVE_OVERPASS_ONLY",
+          "scientificallyRequiredAntecedentWindow": null,
+          "windowNullReason": "NO_REVIEWED_ANTECEDENT_VARIABLE_OR_WINDOW",
+          "previousDays": "ANNUAL_ARCHIVES_AVAILABLE; NO_MULTI_DAY_WEATHER_METHOD_SELECTED"
+        },
+        {
+          "stationId": "41217099999",
+          "sourceSha256": "db012e51b306ac3dc61f20462ade10177bca03f8a9e881c88339766210a9c7d7",
+          "reports": [
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0325",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.5
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0209",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 20.9
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-08T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "050",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 50.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0036",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.6
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -24395.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0330",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0210",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 21.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-08T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "050",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 50.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0036",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.6
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -24395.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0330",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0210",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 21.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-08T01:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "110",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 110.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0041",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 4.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -20795.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0200",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 20.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-08T02:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "120",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 120.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0062",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 6.2
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -17195.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0323",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.3
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0188",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 18.8
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-08T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 140.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0072",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 7.2
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13595.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0190",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 19.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-08T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 140.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0072",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 7.2
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13595.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0330",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0200",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 20.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-08T04:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 140.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0077",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 7.7
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -9995.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0356",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 35.6
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0199",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 19.9
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-08T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 150.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0077",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 7.7
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2795.861284
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0360",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 36.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0200",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 20.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-08T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 150.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0077",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 7.7
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2795.861284
+            }
+          ],
+          "availableSupport": "ACTUAL_ACQUISITION_UTC_DAY_REPORTS_BEFORE_NATIVE_OVERPASS_ONLY",
+          "scientificallyRequiredAntecedentWindow": null,
+          "windowNullReason": "NO_REVIEWED_ANTECEDENT_VARIABLE_OR_WINDOW",
+          "previousDays": "ANNUAL_ARCHIVES_AVAILABLE; NO_MULTI_DAY_WEATHER_METHOD_SELECTED"
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230924_02_T1",
+      "nativeAcquiredAt": "2023-09-24T06:46:36.6541780Z",
+      "stations": [
+        {
+          "stationId": "41216099999",
+          "sourceSha256": "38661ec0c629f8560bccbeb04b5eaaacb7742e3faa81367c6655d867bb24f9f4",
+          "reports": [
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0322",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.2
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0228",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 22.8
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-24T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -24396.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0230",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 23.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-24T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": "PROVIDER_MISSING",
+                "providerEncodedValue": "999",
+                "providerQualityCode": "9",
+                "unit": "degree_from_north",
+                "value": null
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -24396.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0200",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 20.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-24T01:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "090",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 90.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "V",
+              "offsetSeconds": -20796.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0150",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 15.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-24T02:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "110",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 110.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0021",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 2.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -17196.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0307",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 30.7
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0158",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 15.8
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-24T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "130",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 130.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13596.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0160",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 16.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-24T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "130",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 130.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13596.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0330",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0160",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 16.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-24T04:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 150.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0046",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 4.6
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -9996.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0340",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 34.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0170",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 17.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-24T05:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 140.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0057",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 5.7
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -6396.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0374",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 37.4
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0163",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 16.3
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-24T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 140.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0057",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 5.7
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2796.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0370",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 37.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0160",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 16.0
+              },
+              "latitude": 24.428333,
+              "longitude": 54.458084,
+              "observedAtUtc": "2023-09-24T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 4.87,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 140.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0057",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 5.7
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2796.654178
+            }
+          ],
+          "availableSupport": "ACTUAL_ACQUISITION_UTC_DAY_REPORTS_BEFORE_NATIVE_OVERPASS_ONLY",
+          "scientificallyRequiredAntecedentWindow": null,
+          "windowNullReason": "NO_REVIEWED_ANTECEDENT_VARIABLE_OR_WINDOW",
+          "previousDays": "ANNUAL_ARCHIVES_AVAILABLE; NO_MULTI_DAY_WEATHER_METHOD_SELECTED"
+        },
+        {
+          "stationId": "41217099999",
+          "sourceSha256": "d01ca3b631fafda79222d7fbb466a7394afa4c661c1beaafd6fa53db3aa969df",
+          "reports": [
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0315",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.5
+              },
+              "dewPoint": {
+                "nullReason": "PROVIDER_QC_SUSPECT_OR_ERRONEOUS",
+                "providerEncodedValue": "+0162",
+                "providerQualityCode": "2",
+                "unit": "degree_Celsius",
+                "value": null
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-24T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "090",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 90.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -24396.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0320",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 32.0
+              },
+              "dewPoint": {
+                "nullReason": "PROVIDER_QC_SUSPECT_OR_ERRONEOUS",
+                "providerEncodedValue": "+0160",
+                "providerQualityCode": "2",
+                "unit": "degree_Celsius",
+                "value": null
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-24T00:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "090",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 90.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0031",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -24396.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0120",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 12.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-24T01:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "120",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 120.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0015",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 1.5
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -20796.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": "PROVIDER_QC_SUSPECT_OR_ERRONEOUS",
+                "providerEncodedValue": "+0100",
+                "providerQualityCode": "2",
+                "unit": "degree_Celsius",
+                "value": null
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-24T02:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "120",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 120.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0051",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 5.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -17196.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0314",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.4
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0126",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 12.6
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-24T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "160",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 160.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0036",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.6
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13596.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0310",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 31.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0130",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 13.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-24T03:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "160",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 160.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0036",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 3.6
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -13596.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0330",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 33.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0180",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 18.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-24T04:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 150.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0051",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 5.1
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -9996.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0350",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 35.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0180",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 18.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-24T05:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "140",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 140.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0072",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 7.2
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -6396.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0384",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 38.4
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0166",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 16.6
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-24T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-12",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 150.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0072",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 7.2
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2796.654178
+            },
+            {
+              "airTemperature": {
+                "nullReason": null,
+                "providerEncodedValue": "+0380",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 38.0
+              },
+              "dewPoint": {
+                "nullReason": null,
+                "providerEncodedValue": "+0170",
+                "providerQualityCode": "1",
+                "unit": "degree_Celsius",
+                "value": 17.0
+              },
+              "latitude": 24.432972,
+              "longitude": 54.651138,
+              "observedAtUtc": "2023-09-24T06:00:00Z",
+              "precipitationFieldsRaw": {},
+              "providerQualityControl": "V020",
+              "reportType": "FM-15",
+              "sourceCode": "4",
+              "stationElevationMeters": 26.82,
+              "windDirection": {
+                "nullReason": null,
+                "providerEncodedValue": "150",
+                "providerQualityCode": "1",
+                "unit": "degree_from_north",
+                "value": 150.0
+              },
+              "windSpeed": {
+                "nullReason": null,
+                "providerEncodedValue": "0072",
+                "providerQualityCode": "1",
+                "unit": "m/s",
+                "value": 7.2
+              },
+              "windTypeCode": "N",
+              "offsetSeconds": -2796.654178
+            }
+          ],
+          "availableSupport": "ACTUAL_ACQUISITION_UTC_DAY_REPORTS_BEFORE_NATIVE_OVERPASS_ONLY",
+          "scientificallyRequiredAntecedentWindow": null,
+          "windowNullReason": "NO_REVIEWED_ANTECEDENT_VARIABLE_OR_WINDOW",
+          "previousDays": "ANNUAL_ARCHIVES_AVAILABLE; NO_MULTI_DAY_WEATHER_METHOD_SELECTED"
+        }
+      ]
+    }
+  ],
+  "scientificAcceptanceAllowed": false,
+  "limitations": [
+    "Retained reports retain QC, duplicates, variable-wind flags, source support and null reasons.",
+    "Within-day available support is not an approved antecedent duration or an interpolated overpass estimate.",
+    "No breeze phase, rainfall absence, irrigation, surface/soil moisture or meteorological equivalence inferred."
+  ]
+}

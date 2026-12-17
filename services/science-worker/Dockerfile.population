@@ -1,0 +1,6 @@
+# Local base built with the retained original Dockerfile; see docs/DOCKER_DEVELOPMENT.md.
+FROM therma-human-exposure-base-worker:20261212 AS runtime
+COPY packages/science/population*.py /app/
+COPY apps/api/src/main/resources/population-source-v1.json /app/
+COPY services/science-worker/population_*.py /app/
+CMD ["python","-m","uvicorn","population_main:app","--host","0.0.0.0","--port","8002"]

@@ -1,0 +1,48 @@
+import { test, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+test('real diagnosis preserves evidence, missing associations, selection, retry and accessibility', async ({ page }) => {
+  test.skip(!process.env.THERMA_REAL_DIAGNOSIS_UI, 'Requires retained real publications.');
+  test.setTimeout(120_000);
+  await page.goto('/?workspace=projects');
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click();
+  await page.locator('#username').fill('planner'); await page.locator('#password').fill('local-planner-only');
+  await page.locator('#kc-login').click();
+  await expect(page.getByRole('button', { name: 'Sign out', exact: true })).toBeVisible({ timeout: 20_000 });
+  const project = page.getByRole('combobox', { name: 'Project', exact: true });
+  await expect(project).toBeEnabled({ timeout: 20_000 });
+  const id = '1bdc93b0-c696-5843-8a44-a30d7af9987b';
+  while (await project.locator(`option[value="${id}"]`).count() === 0) await page.getByRole('button', { name: 'Load more projects' }).click();
+  await project.selectOption(id);
+  const aoi = page.getByLabel('Selected AOI', { exact: true });
+  await aoi.selectOption('e7f78f70-39ff-5d76-bdaa-a7a4ca14ceaf');
+  const diagnosis = page.getByRole('region', { name: 'Heat diagnosis', exact: true });
+  await expect(diagnosis).toContainText('source 2023-09-24T06:46:36.654178Z', { timeout: 30_000 });
+  await expect(diagnosis).toContainText('source 2023-09-30T07:02:46.869000Z');
+  await expect(diagnosis).toContainText('Unavailable: PAIRED_INFERENCE_DISABLED');
+  await expect(diagnosis).toContainText('occupancy are unknown');
+  await diagnosis.getByText('Diagnosis evidence and missing inputs', { exact: true }).click();
+  await expect(diagnosis.getByLabel('Heat diagnosis evidence')).toContainText('SPATIAL_COOCCURRENCE');
+  await expect(diagnosis.getByLabel('Heat diagnosis evidence')).toContainText('NOT_ESTABLISHED');
+  await expect(diagnosis.getByLabel('Heat diagnosis evidence')).toContainText('"coefficient": null');
+  const selector = page.getByLabel('Context hotspot');
+  const second = await selector.locator('option').nth(1).getAttribute('value');
+  await selector.selectOption(second!);
+  await expect(diagnosis).toContainText(second!.slice(0, 12));
+  for (const title of ['Who is affected?', 'What can we change?', 'What if we intervene?', 'Where should we invest first?', 'Did the intervention work?']) {
+    await page.getByRole('button', { name: new RegExp(title.replace('?', '\\?')) }).click();
+    await expect(selector).toHaveValue(second!);
+    await expect(aoi).toHaveValue('e7f78f70-39ff-5d76-bdaa-a7a4ca14ceaf');
+    await expect(diagnosis).toContainText(second!.slice(0, 12));
+  }
+  await page.getByLabel('Context buffer').selectOption('300');
+  await expect(diagnosis).toContainText('300 m hotspot context');
+  expect((await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()).violations).toEqual([]);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  await diagnosis.screenshot({ path: `test-results/diagnosis-${test.info().project.name}.png` });
+  await page.route('**/api/v1/heat-diagnoses**', route => route.fulfill({ status: 503, contentType: 'application/problem+json', body: '{"detail":"Diagnosis temporarily unavailable"}' }));
+  await diagnosis.getByRole('button', { name: 'Refresh heat diagnosis' }).click();
+  await expect(diagnosis.getByRole('alert')).toContainText('Diagnosis temporarily unavailable');
+  await page.unroute('**/api/v1/heat-diagnoses**');
+  await diagnosis.getByRole('button', { name: 'Refresh heat diagnosis' }).click();
+  await expect(diagnosis).toContainText('Unavailable: PAIRED_INFERENCE_DISABLED');
+});

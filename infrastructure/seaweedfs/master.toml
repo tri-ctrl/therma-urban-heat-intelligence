@@ -1,0 +1,13 @@
+# Grow one 256 MiB logical volume at a time on the single local volume server.
+# The upstream default exhausted the original four-volume local cap.
+[master.volume_growth]
+copy_1 = 1
+copy_2 = 1
+copy_3 = 1
+copy_other = 1
+threshold = 0.9
+
+# No automated volume deletion or external tiering in the local pilot.
+[master.maintenance]
+scripts = ""
+sleep_minutes = 17

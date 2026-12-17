@@ -1,7 +1,17 @@
+# Owner-authorized dual-track amendment — 2026-12-05
+
+[ADR 0019](adr/0019-dual-track-dependencies.md) and
+[the revised dependency matrix and graph](ROADMAP_DEPENDENCIES.md) govern scheduling.
+The table below preserves every original functional requirement and prerequisite.
+TH-012-E satisfies engineering consumers; TH-012-S and TH-012-V remain scientific
+and release gates. TH-014–TH-028 completion is scoped to research engineering;
+scientific execution and release have separate typed dependencies in TASK_STATUS.json.
+No scientific acceptance criterion has been removed.
+
 # Eight-week POC roadmap
 Conditional estimate for an experienced engineer with AI assistance. First milestone: real Heat Atlas and traceable context.
 
-| Task | Week | Title | Dependencies | Acceptance |
+| Task | Week | Title | Original dependencies (retained audit) | Acceptance |
 |---|---|---|---|---|
 | TH-001 | 1 | Initialize repository and persistent agent state | None | Repository structure, pinned toolchain plan, state validator and CI skeleton pass |
 | TH-002 | 1 | ARM64 Docker Compose infrastructure | TH-001 | Health checks for database, storage, API, worker and web; ARM64 smoke test |

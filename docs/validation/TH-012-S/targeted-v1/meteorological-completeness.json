@@ -1,0 +1,5436 @@
+{
+  "algorithm": "TH012_TARGETED_WEATHER/1.0.0",
+  "retainedCounts": {
+    "stationReports": 324,
+    "hourlyBackgroundValues": 840
+  },
+  "stations": [
+    {
+      "stationId": "41216099999",
+      "history": {
+        "USAF": "412160",
+        "WBAN": "99999",
+        "STATION NAME": "AL BATEEN EXECUTIVE",
+        "CTRY": "AE",
+        "STATE": "",
+        "ICAO": "OMAD",
+        "LAT": "+24.428",
+        "LON": "+054.458",
+        "ELEV(M)": "+0004.9",
+        "BEGIN": "19830101",
+        "END": "20250824"
+      },
+      "historyReceipt": {
+        "url": "https://www.ncei.noaa.gov/pub/data/noaa/isd-history.csv",
+        "retrievedAt": "2026-12-05T11:43:50.611117+00:00",
+        "httpStatus": 200,
+        "byteSize": 2914601,
+        "sha256": "1994747ab4af1b97e63adb434b4d0d022f2daee76f0c144ea9ab46be2d906604",
+        "contentType": "text/csv",
+        "lastModified": "Sat, 30 Aug 2025 00:02:02 GMT"
+      },
+      "centroidDistanceMeters": 8770.81353151308,
+      "sensorHeightsMeters": null,
+      "sensorHeightsNullReason": "NOT_IN_RETAINED_STATION_HISTORY_OR_ISD_REPORTS",
+      "sitingCalibrationExposure": null,
+      "sitingNullReason": "STATION_LOGBOOK_OR_AUTHORIZED_OPERATOR_METADATA_REQUIRED",
+      "annualReceipt": {
+        "url": "https://www.ncei.noaa.gov/pub/data/noaa/2023/412160-99999-2023.gz",
+        "retrievedAt": "2026-12-05T11:45:13.137163+00:00",
+        "httpStatus": 200,
+        "byteSize": 318607,
+        "sha256": "8888257ff757cf515f8307387b630ed1ffd396c4e03dcf91c4792e111856a0bf",
+        "contentType": "application/gzip",
+        "lastModified": "Fri, 05 Jan 2024 19:55:48 GMT",
+        "finalUrl": "https://www.ncei.noaa.gov/pub/data/noaa/2023/412160-99999-2023.gz"
+      },
+      "annualPositionAndElevationCounts": [
+        {
+          "rawLatitude": "+24428",
+          "rawLongitude": "+054458",
+          "rawElevationMeters": "+0005",
+          "reports": 8680
+        },
+        {
+          "rawLatitude": "+24433",
+          "rawLongitude": "+054467",
+          "rawElevationMeters": "+0003",
+          "reports": 2847
+        },
+        {
+          "rawLatitude": "+24433",
+          "rawLongitude": "+054467",
+          "rawElevationMeters": "+0005",
+          "reports": 2
+        }
+      ],
+      "annualReportTypes": {
+        "FM-12": 2849,
+        "FM-15": 8634,
+        "FM-16": 46
+      },
+      "dailyAvailability": {
+        "2023-01-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-03": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-01-04": {
+          "reports": 33,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-01-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-06": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-01-07": {
+          "reports": 32,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-01-08": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-01-09": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-10": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-12": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-16": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-17": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-19": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-21": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-22": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-23": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-01-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-25": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-26": {
+          "reports": 32,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-01-27": {
+          "reports": 32,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-01-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-31": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-01": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-02": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-03": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-04": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-05": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-06": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-09": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-11": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-12": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-15": {
+          "reports": 28,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-16": {
+          "reports": 29,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-18": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-21": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-22": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-25": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-02": {
+          "reports": 30,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-03-03": {
+          "reports": 21,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-05": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-06": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-08": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-12": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-14": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-03-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-16": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-03-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-19": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-21": {
+          "reports": 30,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-03-22": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-23": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-24": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-25": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-27": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-03-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-31": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-02": {
+          "reports": 32,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-04-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-06": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-11": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-12": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-16": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-22": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-25": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-02": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-06": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-11": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-12": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-15": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-16": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-17": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-20": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-21": {
+          "reports": 33,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-05-22": {
+          "reports": 32,
+          "precipitationFieldCount": 3,
+          "nonmissingPrecipitationFieldCount": 3
+        },
+        "2023-05-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-25": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-31": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-01": {
+          "reports": 29,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-02": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-05": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-06": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-08": {
+          "reports": 29,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-09": {
+          "reports": 26,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-10": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-12": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-14": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-15": {
+          "reports": 27,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-16": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-22": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-23": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-25": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-29": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-06": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-09": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-10": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-12": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-14": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-16": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-19": {
+          "reports": 28,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-20": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-22": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-24": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-25": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-26": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-27": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-28": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-30": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-31": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-04": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-06": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-07": {
+          "reports": 28,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-10": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-12": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-16": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-17": {
+          "reports": 28,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-22": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-24": {
+          "reports": 29,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-25": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-26": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-27": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-28": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-29": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-31": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-05": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-06": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-07": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-12": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-14": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-15": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-16": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-17": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-18": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-19": {
+          "reports": 20,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-20": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-21": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-22": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-25": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-28": {
+          "reports": 25,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-03": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-04": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-05": {
+          "reports": 28,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-06": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-08": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-10": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-12": {
+          "reports": 28,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-16": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-17": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-22": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-25": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-26": {
+          "reports": 34,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-10-27": {
+          "reports": 32,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-10-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-29": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-31": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-05": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-06": {
+          "reports": 28,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-07": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-10": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-12": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-14": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-15": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-16": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-17": {
+          "reports": 33,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-11-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-22": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-25": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-28": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-06": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-12": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-13": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-16": {
+          "reports": 28,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-22": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-25": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-26": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-31": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        }
+      },
+      "annualPrecipitationFields": [
+        {
+          "observedAtUtc": "2023-01-03T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "2fb203499b1536f5a1c05aeda500ba84c4e38d0a3976c82f34c86288170faa67",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "9",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-04T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "cf866307908825ff41e4a8e7f4088ee68d30a2626bffdfcce826324aad2be344",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-06T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "dd3f14ba0cc43904bcd46e0c701a9ecf1e82f559df3e49fdec436de445966964",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-07T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "8d062320fd78da9f9810721463a6028d93608f8e45243f2f83aa942b3abec010",
+          "periodHours": 12,
+          "depthMm": 0.2,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-07T06:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "ed370ed743031151a34b96f294c0f2fc7618ac2974897e5c4326cedb3773b70f",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-08T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "5518b12e5c83311093711ebc468704a4a37df277b7383d78b234cd0909073ed0",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-23T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "327f2d307e78a9271a8864438e1a0c84d22a01e6f9d9aa0c26b2c886c73fe493",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "9",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-26T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "a22c10f18b8dfbe07187cf39b350ab4baa6459e758359f3dfd236f07d708c27f",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-26T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "91e4357771a5680b2fe0a2f6b54d93d4ac5f2e43a1a5e1dd3a1378069956c711",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-27T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "7f5bd99ca7b38132f2b2b8f2650a3e0955d2da955a73afc7a0490ed01b397b9c",
+          "periodHours": 12,
+          "depthMm": 18.0,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-27T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "59b963ac508d06659db9f3a556c3a46bd071a49fd1ad1a2d81a0ccc2684d6d8d",
+          "periodHours": 12,
+          "depthMm": 1.0,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-02-16T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "c293161cb192684e94308b701397f61f610e458f6782151426a5f075ad6375b3",
+          "periodHours": null,
+          "depthMm": null,
+          "conditionCode": "9",
+          "providerQualityCode": "9",
+          "nullReason": "PROVIDER_SENTINEL"
+        },
+        {
+          "observedAtUtc": "2023-03-02T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "8d497e3cb311a3d2975d857cc519e9f1fb4e09bb0577152520cba5cc53ce8aae",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "9",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-03-14T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "628b28daef0d6ff046d1c85fa8530b3a5df92c5892bc94ca12bfa24e4be7215a",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "9",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-03-16T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "a877b11a889ea5252300925633e1cec251161fc82cba17a0bb952d6959491c39",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-03-21T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "d39d1a79b1d7e3c5157b55f2c680286213a6ea13d9128ee82886338cb7458be4",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-03-27T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "6be3354b68bcf71277a103fba28d97e8d0deef06e9a763b55bab10dc77e426a3",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-04-02T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "e7c2d716b3db5d3ff471fa3ad5046c19761bfca0bd3a740afca21f2436c2954c",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-04-02T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "9e9c5fc298ab0c00cc0b9b2052122ae95fad38d1ff594e622a16a34dd79af8ef",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-05-21T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "ec2983534fa7ed7ddacffb1ce08f3ba20628deacb83b2dbe54f5271824e6a3c0",
+          "periodHours": 12,
+          "depthMm": 0.6,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-05-22T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "9b2d4c5d0cad1c55de171dd38fdcf9d7466250631d601c66b7117ee6294ff42a",
+          "periodHours": 12,
+          "depthMm": 0.6,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-05-22T06:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "9224bea40f858c0072d4cfa5a5f27ef3aecf4c095314486a7361e709d1601051",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "9",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-05-22T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "22593d556c69e6cc578ab3379dbf080ec9f7fd8a6591c1903696196ce5fdd6b8",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "9",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-10-26T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "1c0a86590a0f9074860c4a50b26e39e6f3f11779fed2390b320dbfdc10b13e48",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-10-26T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "acf40661ed88b4cfbc2c9493b0e89b59988b112bb0f10ea21707c99b39e1d383",
+          "periodHours": 12,
+          "depthMm": 0.4,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-10-27T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "f95c957bb409602af1ca4e2fe7bb7b64d359c175e9fb1006c89e180c9f59cf45",
+          "periodHours": 12,
+          "depthMm": 22.0,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-10-27T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "4935eb609d46906357cdf2ac930546b95660c7b3ff35e1d0ab031eaff7cf587a",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "9",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-11-17T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "768659060f67c4354086f7edbc04c636a3350f2838eecf8075abd1e948f47c5d",
+          "periodHours": 12,
+          "depthMm": 4.0,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        }
+      ],
+      "acquisitionDayEvidence": [
+        {
+          "date": "2023-06-04",
+          "sourceSha256": "d2d1e17c5777b530c036ffe1f4e96ba6a8e38ea2ff1d6a30197178d451ca430f",
+          "reportedPositions": [
+            [
+              "24.428333",
+              "54.458084",
+              "4.87"
+            ]
+          ],
+          "precipitationFields": []
+        },
+        {
+          "date": "2023-06-20",
+          "sourceSha256": "3663743939d4a6618d51a51a4b025456c6c41c556c6143313470265dd2064a0e",
+          "reportedPositions": [
+            [
+              "24.428333",
+              "54.458084",
+              "4.87"
+            ]
+          ],
+          "precipitationFields": []
+        },
+        {
+          "date": "2023-08-23",
+          "sourceSha256": "7898cdbd770323b3da1b03bbe0e24b5be39d4036697cc0c153539835d6c80433",
+          "reportedPositions": [
+            [
+              "24.428333",
+              "54.458084",
+              "4.87"
+            ]
+          ],
+          "precipitationFields": []
+        },
+        {
+          "date": "2023-09-08",
+          "sourceSha256": "4089168377bc6d33b544d11656c28514a9c5d90e7abbcf9c2920226d42f23967",
+          "reportedPositions": [
+            [
+              "24.428333",
+              "54.458084",
+              "4.87"
+            ]
+          ],
+          "precipitationFields": []
+        },
+        {
+          "date": "2023-09-24",
+          "sourceSha256": "38661ec0c629f8560bccbeb04b5eaaacb7742e3faa81367c6655d867bb24f9f4",
+          "reportedPositions": [
+            [
+              "24.428333",
+              "54.458084",
+              "4.87"
+            ]
+          ],
+          "precipitationFields": []
+        }
+      ],
+      "representativeness": "NOT_ESTABLISHED",
+      "antecedentDecision": "NOT_ESTABLISHED; NO_WINDOW_OR_QC_POLICY_SELECTED",
+      "limitations": [
+        "Archive/source coordinates must be reconciled; elevation is not instrument height.",
+        "Airport distance and coordinates do not establish coastal urban representativeness.",
+        "AA accumulation intervals overlap; do not sum records or duplicate report types.",
+        "Condition/quality codes and trace/missing intervals need review; absent AA does not mean zero rainfall.",
+        "Airport precipitation cannot establish local irrigation, urban surface moisture or soil wetness."
+      ]
+    },
+    {
+      "stationId": "41217099999",
+      "history": {
+        "USAF": "412170",
+        "WBAN": "99999",
+        "STATION NAME": "ABU DHABI INTL / ZAYED INTL",
+        "CTRY": "AE",
+        "STATE": "",
+        "ICAO": "OMAA",
+        "LAT": "+24.433",
+        "LON": "+054.651",
+        "ELEV(M)": "+0026.8",
+        "BEGIN": "19830102",
+        "END": "20250824"
+      },
+      "historyReceipt": {
+        "url": "https://www.ncei.noaa.gov/pub/data/noaa/isd-history.csv",
+        "retrievedAt": "2026-12-05T11:43:50.611117+00:00",
+        "httpStatus": 200,
+        "byteSize": 2914601,
+        "sha256": "1994747ab4af1b97e63adb434b4d0d022f2daee76f0c144ea9ab46be2d906604",
+        "contentType": "text/csv",
+        "lastModified": "Sat, 30 Aug 2025 00:02:02 GMT"
+      },
+      "centroidDistanceMeters": 25421.62657134883,
+      "sensorHeightsMeters": null,
+      "sensorHeightsNullReason": "NOT_IN_RETAINED_STATION_HISTORY_OR_ISD_REPORTS",
+      "sitingCalibrationExposure": null,
+      "sitingNullReason": "STATION_LOGBOOK_OR_AUTHORIZED_OPERATOR_METADATA_REQUIRED",
+      "annualReceipt": {
+        "url": "https://www.ncei.noaa.gov/pub/data/noaa/2023/412170-99999-2023.gz",
+        "retrievedAt": "2026-12-05T11:45:15.279142+00:00",
+        "httpStatus": 200,
+        "byteSize": 333360,
+        "sha256": "76395af11fd002d18f372fa25edd27142ce613edb83039beb9da3968b93386e7",
+        "contentType": "application/gzip",
+        "lastModified": "Fri, 05 Jan 2024 19:55:49 GMT",
+        "finalUrl": "https://www.ncei.noaa.gov/pub/data/noaa/2023/412170-99999-2023.gz"
+      },
+      "annualPositionAndElevationCounts": [
+        {
+          "rawLatitude": "+24433",
+          "rawLongitude": "+054650",
+          "rawElevationMeters": "+0016",
+          "reports": 1
+        },
+        {
+          "rawLatitude": "+24433",
+          "rawLongitude": "+054650",
+          "rawElevationMeters": "+0027",
+          "reports": 2884
+        },
+        {
+          "rawLatitude": "+24433",
+          "rawLongitude": "+054651",
+          "rawElevationMeters": "+0027",
+          "reports": 8873
+        }
+      ],
+      "annualReportTypes": {
+        "FM-12": 2885,
+        "FM-15": 8636,
+        "FM-16": 237
+      },
+      "dailyAvailability": {
+        "2023-01-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-02": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-03": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-01-04": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-01-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-06": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-01-07": {
+          "reports": 35,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-01-08": {
+          "reports": 32,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-01-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-10": {
+          "reports": 35,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-12": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-16": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-17": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-22": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-23": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-01-24": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-25": {
+          "reports": 35,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-26": {
+          "reports": 35,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-01-27": {
+          "reports": 33,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-01-28": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-30": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-01-31": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-01": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-02": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-03": {
+          "reports": 35,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-04": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-05": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-06": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-08": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-12": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-15": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-16": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-22": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-25": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-02-28": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-01": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-02": {
+          "reports": 30,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-03-03": {
+          "reports": 21,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-05": {
+          "reports": 38,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-06": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-08": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-09": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-12": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-13": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-14": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-03-15": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-16": {
+          "reports": 33,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-03-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-19": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-20": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-03-21": {
+          "reports": 34,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-03-22": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-25": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-26": {
+          "reports": 36,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-27": {
+          "reports": 45,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-03-28": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-03-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-03-31": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-02": {
+          "reports": 32,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-04-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-06": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-08": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-11": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-12": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-14": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-16": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-18": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-21": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-22": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-23": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-25": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-04-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-02": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-06": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-11": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-12": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-15": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-16": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-18": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-20": {
+          "reports": 46,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-05-21": {
+          "reports": 34,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-05-22": {
+          "reports": 33,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-05-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-25": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-05-31": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-01": {
+          "reports": 29,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-04": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-06": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-08": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-09": {
+          "reports": 29,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-10": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-12": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-14": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-15": {
+          "reports": 25,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-16": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-19": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-22": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-23": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-25": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-28": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-06-30": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-04": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-06": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-07": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-08": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-09": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-11": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-12": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-14": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-15": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-16": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-19": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-20": {
+          "reports": 36,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-22": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-24": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-25": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-27": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-07-31": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-03": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-05": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-06": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-07": {
+          "reports": 28,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-12": {
+          "reports": 35,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-16": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-17": {
+          "reports": 28,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-20": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-22": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-23": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-24": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-25": {
+          "reports": 35,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-26": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-27": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-28": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-29": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-30": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-08-31": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-06": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-07": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-12": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-13": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-14": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-15": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-16": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-18": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-19": {
+          "reports": 19,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-20": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-21": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-22": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-24": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-25": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-26": {
+          "reports": 35,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-28": {
+          "reports": 27,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-09-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-03": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-04": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-05": {
+          "reports": 27,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-06": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-07": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-10": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-12": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-13": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-16": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-17": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-19": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-21": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-22": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-25": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-26": {
+          "reports": 38,
+          "precipitationFieldCount": 2,
+          "nonmissingPrecipitationFieldCount": 2
+        },
+        "2023-10-27": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-10-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-30": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-10-31": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-01": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-03": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-05": {
+          "reports": 38,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-11-06": {
+          "reports": 28,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-11-07": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-08": {
+          "reports": 32,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-11-09": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-10": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-12": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-13": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-14": {
+          "reports": 31,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-16": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-17": {
+          "reports": 33,
+          "precipitationFieldCount": 1,
+          "nonmissingPrecipitationFieldCount": 1
+        },
+        "2023-11-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-22": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-24": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-25": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-26": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-27": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-11-30": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-01": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-02": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-03": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-04": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-05": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-06": {
+          "reports": 33,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-07": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-08": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-09": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-10": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-11": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-12": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-13": {
+          "reports": 30,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-14": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-15": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-16": {
+          "reports": 29,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-17": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-18": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-19": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-20": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-21": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-22": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-23": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-24": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-25": {
+          "reports": 35,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-26": {
+          "reports": 36,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-27": {
+          "reports": 42,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-28": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-29": {
+          "reports": 32,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-30": {
+          "reports": 37,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        },
+        "2023-12-31": {
+          "reports": 34,
+          "precipitationFieldCount": 0,
+          "nonmissingPrecipitationFieldCount": 0
+        }
+      },
+      "annualPrecipitationFields": [
+        {
+          "observedAtUtc": "2023-01-03T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "ed65b104bb8055a76b85b07da11fdd9eab5b5e7db8023f403c6e99a91ef7ff07",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "9",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-04T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "47d26c782577cb45299e17af80c586dd741bdbc2f1881b0f0608600e6d6d3fdf",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-06T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "bbd9451fa61612c2b0604944b60126dedf6d403fcb14fb9a47a8cc8bda0845a8",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-07T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "3b35030c8441541617f0be1aa7ac783c9e82d3ef4868e6fde086827841ed40c0",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-07T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "c61ac8145c5642c7b06db9d234c39983fd941bf8843c2da7d6cac49769d1c063",
+          "periodHours": 12,
+          "depthMm": 1.0,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-08T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "e2d83a163872f20c0532d57002c8baab6747dad708043044bcd5325da5344b33",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-08T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "0b6fa08c23f12af5a1827efc356f160ad2538e000c453cae520583c537e6512c",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "9",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-23T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "dd40daa6812b1d401e9bebaaa10fa6d3dd5d1a241b10a49c6e61f34f6c1b4444",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-26T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "679183a51915dbe2b1505cfdd0fc03e5c60b9b2e811f0228442e6feda7b5b324",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-26T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "c9b0bc36286a6189b90f31527dc5ee107229b2e3239a912a5c1c551d82be5eda",
+          "periodHours": 12,
+          "depthMm": 0.2,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-27T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "3a060bfee4e1599a0b672cb1433983d7283047e83469c2fc3ae4295a5807c606",
+          "periodHours": 12,
+          "depthMm": 19.0,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-01-27T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "c3261e29879876b632bc64824ff70c5901f75a62dd8ba6a7bc3516e7d130944b",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-03-02T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "8f887fb07fd9617b41a14d8f65407bf5ef062579a6fcd8515c14bd85efea100b",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-03-14T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "900f2a40f67781920b9bd73161294b2d34cce1c396d5dee9bf09efc21619a554",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-03-16T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "313c609ce633388911198e3fdb97ab3f4494e9cf967733a9a07ee5c40dd17a20",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "9",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-03-20T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "da0392dcd4f38606052f0ca4a462bb91684c886ef99b7a90b9c3c241184375ce",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "9",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-03-21T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "ddcd1f4fcefd875b4210127b70cba93398babbd58515c4b00b78ca776f4461d9",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-03-27T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "0842ba2a375da28d3f36a83c045df9804c385c251cce9693e5bcd2724299cfcd",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-03-28T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "d5bf0bdfe32bcac74e07b30c6e8da57a668f0fc9a9c91601119d06327bc748bd",
+          "periodHours": 12,
+          "depthMm": 0.8,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-04-02T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "3808c824df54fcb4c56e159f10d8540f803d03690a6a1558bc1837345e8a325b",
+          "periodHours": 12,
+          "depthMm": 0.2,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-04-02T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "91cc40ce8c0293d1ba1488a5a8338bf269039adf5a9222574bdba8ff4c12304b",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-05-20T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "cf7ac5bac1c3c4b5de6b37a650f876f380d035d1e08b409f6d777181cf0f1a0d",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "9",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-05-21T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "f5736a8022bfc65978212b80041b51dc8e4c05c80e41bb691155a22039b82880",
+          "periodHours": 12,
+          "depthMm": 1.0,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-05-21T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "66bb90f532f6acf3254295b017f343b1d6ad21106f49e9833f34a87855c47a1f",
+          "periodHours": 12,
+          "depthMm": 2.0,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-05-22T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "3838ebb784f250bc05315f9642ecfa30fca464b6e50e37c9830a0447396565bc",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-10-26T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "338dccdb19ca0d49e5cd806423688b9fd64189496c3cbd0b89b290d5aa68808c",
+          "periodHours": 12,
+          "depthMm": 0.2,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-10-26T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "e8a0cd0103ae2fe5d85cb0424e6383006594381ed20fd8e6325463101b88166d",
+          "periodHours": 12,
+          "depthMm": 1.0,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-10-27T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "213ee3ba67e1fd4102b393b594270120eba1a784fc17aff99e72c854f139856f",
+          "periodHours": 12,
+          "depthMm": 44.0,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-11-05T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "aab84c2f91a8697b2edb83f3b3bc4b1b9c65d36c6017e65fda9e922e95c57096",
+          "periodHours": 12,
+          "depthMm": 2.0,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-11-06T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "a58d35710b414dc99f293ad0a12353e7acb6aa870137adfc92413f5f53988ce2",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-11-08T00:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "1436ebe2ba9618367d65f732efc901ab20d9736248969c106bb56f1a2d4c6c8e",
+          "periodHours": 12,
+          "depthMm": 0.0,
+          "conditionCode": "2",
+          "providerQualityCode": "1",
+          "nullReason": null
+        },
+        {
+          "observedAtUtc": "2023-11-17T12:00:00+00:00",
+          "group": "AA1",
+          "reportType": "FM-12",
+          "sourceRecordSha256": "d320fba618daf43d87c6b61ddb435b194dff5c67ec286690b7b34796713b79cc",
+          "periodHours": 12,
+          "depthMm": 3.0,
+          "conditionCode": "3",
+          "providerQualityCode": "1",
+          "nullReason": null
+        }
+      ],
+      "acquisitionDayEvidence": [
+        {
+          "date": "2023-06-04",
+          "sourceSha256": "985f00715fc9d64ed1c5cfeaf54bb22645f971bab8045642466807a82576a0aa",
+          "reportedPositions": [
+            [
+              "24.432972",
+              "54.651138",
+              "26.82"
+            ]
+          ],
+          "precipitationFields": []
+        },
+        {
+          "date": "2023-06-20",
+          "sourceSha256": "884c74a0708d31cc15855d2ceb4092fa0c070d6b05be8ef8e4f1eb1a1d1381be",
+          "reportedPositions": [
+            [
+              "24.432972",
+              "54.651138",
+              "26.82"
+            ]
+          ],
+          "precipitationFields": []
+        },
+        {
+          "date": "2023-08-23",
+          "sourceSha256": "ab02f3187839a0e6b908112f02a91f0f72fcc18b4dcaacfbbbb8e3974e94ac5e",
+          "reportedPositions": [
+            [
+              "24.432972",
+              "54.651138",
+              "26.82"
+            ]
+          ],
+          "precipitationFields": []
+        },
+        {
+          "date": "2023-09-08",
+          "sourceSha256": "db012e51b306ac3dc61f20462ade10177bca03f8a9e881c88339766210a9c7d7",
+          "reportedPositions": [
+            [
+              "24.432972",
+              "54.651138",
+              "26.82"
+            ]
+          ],
+          "precipitationFields": []
+        },
+        {
+          "date": "2023-09-24",
+          "sourceSha256": "d01ca3b631fafda79222d7fbb466a7394afa4c661c1beaafd6fa53db3aa969df",
+          "reportedPositions": [
+            [
+              "24.432972",
+              "54.651138",
+              "26.82"
+            ]
+          ],
+          "precipitationFields": []
+        }
+      ],
+      "representativeness": "NOT_ESTABLISHED",
+      "antecedentDecision": "NOT_ESTABLISHED; NO_WINDOW_OR_QC_POLICY_SELECTED",
+      "limitations": [
+        "Archive/source coordinates must be reconciled; elevation is not instrument height.",
+        "Airport distance and coordinates do not establish coastal urban representativeness.",
+        "AA accumulation intervals overlap; do not sum records or duplicate report types.",
+        "Condition/quality codes and trace/missing intervals need review; absent AA does not mean zero rainfall.",
+        "Airport precipitation cannot establish local irrigation, urban surface moisture or soil wetness."
+      ]
+    }
+  ],
+  "powerPrecipitation": [
+    {
+      "date": "2023-06-04",
+      "sourceSha256": "809013a9c5c47a9e46f093d1f856c6214a3480f5b6dc7984dfa6c3b827212deb",
+      "unit": "mm/hour",
+      "hourLabels": {
+        "2023060400": 0.0,
+        "2023060401": 0.0,
+        "2023060402": 0.0,
+        "2023060403": 0.0,
+        "2023060404": 0.0,
+        "2023060405": 0.0,
+        "2023060406": 0.0,
+        "2023060407": 0.0,
+        "2023060408": 0.0,
+        "2023060409": 0.0,
+        "2023060410": 0.0,
+        "2023060411": 0.0,
+        "2023060412": 0.0,
+        "2023060413": 0.0,
+        "2023060414": 0.0,
+        "2023060415": 0.0,
+        "2023060416": 0.0,
+        "2023060417": 0.0,
+        "2023060418": 0.0,
+        "2023060419": 0.0,
+        "2023060420": 0.0,
+        "2023060421": 0.0,
+        "2023060422": 0.0,
+        "2023060423": 0.0
+      },
+      "nonmissingHours": 24,
+      "preOverpassHourLabels": [
+        "2023060400",
+        "2023060401",
+        "2023060402",
+        "2023060403",
+        "2023060404",
+        "2023060405"
+      ],
+      "antecedentEvidence": "ACQUISITION_DAY_ONLY; PREVIOUS_DAYS_ABSENT",
+      "evidenceClass": "MODELLED"
+    },
+    {
+      "date": "2023-06-20",
+      "sourceSha256": "1d6835bd171690a722a8d5adf178fa94f15ac6a50b858836f0292d40bc67eb8f",
+      "unit": "mm/hour",
+      "hourLabels": {
+        "2023062000": 0.0,
+        "2023062001": 0.0,
+        "2023062002": 0.0,
+        "2023062003": 0.0,
+        "2023062004": 0.0,
+        "2023062005": 0.0,
+        "2023062006": 0.0,
+        "2023062007": 0.0,
+        "2023062008": 0.0,
+        "2023062009": 0.0,
+        "2023062010": 0.0,
+        "2023062011": 0.0,
+        "2023062012": 0.0,
+        "2023062013": 0.0,
+        "2023062014": 0.0,
+        "2023062015": 0.0,
+        "2023062016": 0.0,
+        "2023062017": 0.0,
+        "2023062018": 0.0,
+        "2023062019": 0.0,
+        "2023062020": 0.0,
+        "2023062021": 0.0,
+        "2023062022": 0.0,
+        "2023062023": 0.0
+      },
+      "nonmissingHours": 24,
+      "preOverpassHourLabels": [
+        "2023062000",
+        "2023062001",
+        "2023062002",
+        "2023062003",
+        "2023062004",
+        "2023062005"
+      ],
+      "antecedentEvidence": "ACQUISITION_DAY_ONLY; PREVIOUS_DAYS_ABSENT",
+      "evidenceClass": "MODELLED"
+    },
+    {
+      "date": "2023-08-23",
+      "sourceSha256": "3adb916d5dd82e504295a5fd577b85c713e68861f5d1484dc9cd1f38365f9ef7",
+      "unit": "mm/hour",
+      "hourLabels": {
+        "2023082300": 0.01,
+        "2023082301": 0.02,
+        "2023082302": 0.03,
+        "2023082303": 0.04,
+        "2023082304": 0.03,
+        "2023082305": 0.03,
+        "2023082306": 0.03,
+        "2023082307": 0.03,
+        "2023082308": 0.02,
+        "2023082309": 0.02,
+        "2023082310": 0.01,
+        "2023082311": 0.01,
+        "2023082312": 0.0,
+        "2023082313": 0.0,
+        "2023082314": 0.0,
+        "2023082315": 0.0,
+        "2023082316": 0.0,
+        "2023082317": 0.0,
+        "2023082318": 0.0,
+        "2023082319": 0.01,
+        "2023082320": 0.01,
+        "2023082321": 0.02,
+        "2023082322": 0.03,
+        "2023082323": 0.03
+      },
+      "nonmissingHours": 24,
+      "preOverpassHourLabels": [
+        "2023082300",
+        "2023082301",
+        "2023082302",
+        "2023082303",
+        "2023082304",
+        "2023082305"
+      ],
+      "antecedentEvidence": "ACQUISITION_DAY_ONLY; PREVIOUS_DAYS_ABSENT",
+      "evidenceClass": "MODELLED"
+    },
+    {
+      "date": "2023-09-08",
+      "sourceSha256": "e4b13f4daf5ce297c3d27d6c90733aa2d251b3fa0ba454337c9f8e16db8d4632",
+      "unit": "mm/hour",
+      "hourLabels": {
+        "2023090800": 0.0,
+        "2023090801": 0.0,
+        "2023090802": 0.0,
+        "2023090803": 0.0,
+        "2023090804": 0.0,
+        "2023090805": 0.0,
+        "2023090806": 0.0,
+        "2023090807": 0.0,
+        "2023090808": 0.0,
+        "2023090809": 0.0,
+        "2023090810": 0.0,
+        "2023090811": 0.0,
+        "2023090812": 0.0,
+        "2023090813": 0.0,
+        "2023090814": 0.0,
+        "2023090815": 0.0,
+        "2023090816": 0.0,
+        "2023090817": 0.0,
+        "2023090818": 0.0,
+        "2023090819": 0.0,
+        "2023090820": 0.0,
+        "2023090821": 0.0,
+        "2023090822": 0.0,
+        "2023090823": 0.0
+      },
+      "nonmissingHours": 24,
+      "preOverpassHourLabels": [
+        "2023090800",
+        "2023090801",
+        "2023090802",
+        "2023090803",
+        "2023090804",
+        "2023090805"
+      ],
+      "antecedentEvidence": "ACQUISITION_DAY_ONLY; PREVIOUS_DAYS_ABSENT",
+      "evidenceClass": "MODELLED"
+    },
+    {
+      "date": "2023-09-24",
+      "sourceSha256": "216d6af0d5525e6b220c6c34123784160f62856c88e7d05264115809aa1d34b0",
+      "unit": "mm/hour",
+      "hourLabels": {
+        "2023092400": 0.0,
+        "2023092401": 0.0,
+        "2023092402": 0.0,
+        "2023092403": 0.0,
+        "2023092404": 0.0,
+        "2023092405": 0.0,
+        "2023092406": 0.0,
+        "2023092407": 0.0,
+        "2023092408": 0.0,
+        "2023092409": 0.0,
+        "2023092410": 0.0,
+        "2023092411": 0.0,
+        "2023092412": 0.0,
+        "2023092413": 0.0,
+        "2023092414": 0.0,
+        "2023092415": 0.0,
+        "2023092416": 0.0,
+        "2023092417": 0.0,
+        "2023092418": 0.0,
+        "2023092419": 0.0,
+        "2023092420": 0.0,
+        "2023092421": 0.0,
+        "2023092422": 0.0,
+        "2023092423": 0.0
+      },
+      "nonmissingHours": 24,
+      "preOverpassHourLabels": [
+        "2023092400",
+        "2023092401",
+        "2023092402",
+        "2023092403",
+        "2023092404",
+        "2023092405"
+      ],
+      "antecedentEvidence": "ACQUISITION_DAY_ONLY; PREVIOUS_DAYS_ABSENT",
+      "evidenceClass": "MODELLED"
+    }
+  ],
+  "temporalAlignment": [
+    {
+      "sceneId": "LC09_L2SP_160043_20230604_02_T1",
+      "nativeAcquiredAt": "2023-06-04T06:46:01.6110179Z",
+      "stations": [
+        {
+          "stationId": "41216099999",
+          "actualOffsetsSeconds": [
+            -2761.611017,
+            838.388983
+          ],
+          "variables": {
+            "airTemperature": {
+              "range": [
+                32.0,
+                34.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "dewPoint": {
+              "range": [
+                24.0,
+                26.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windSpeed": {
+              "range": [
+                2.6,
+                2.6
+              ],
+              "unit": "m/s",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windDirection": {
+              "range": null,
+              "unit": "degree_from_north",
+              "nullReason": null,
+              "qualityCodes": [
+                "1",
+                "9"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending",
+              "directions": [
+                220.0
+              ],
+              "rangeNullReason": "CIRCULAR_VARIABLE_SEE_DIRECTIONS"
+            }
+          }
+        },
+        {
+          "stationId": "41217099999",
+          "actualOffsetsSeconds": [
+            -2761.611017,
+            838.388983
+          ],
+          "variables": {
+            "airTemperature": {
+              "range": [
+                32.0,
+                35.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "dewPoint": {
+              "range": [
+                21.0,
+                23.4
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windSpeed": {
+              "range": [
+                4.6,
+                4.6
+              ],
+              "unit": "m/s",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windDirection": {
+              "range": null,
+              "unit": "degree_from_north",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending",
+              "directions": [
+                160.0,
+                190.0
+              ],
+              "rangeNullReason": "CIRCULAR_VARIABLE_SEE_DIRECTIONS"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230620_02_T1",
+      "nativeAcquiredAt": "2023-06-20T06:45:53.8289810Z",
+      "stations": [
+        {
+          "stationId": "41216099999",
+          "actualOffsetsSeconds": [
+            -2753.828981,
+            846.171019
+          ],
+          "variables": {
+            "airTemperature": {
+              "range": [
+                38.0,
+                41.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "dewPoint": {
+              "range": [
+                16.0,
+                18.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windSpeed": {
+              "range": [
+                1.0,
+                1.0
+              ],
+              "unit": "m/s",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windDirection": {
+              "range": null,
+              "unit": "degree_from_north",
+              "nullReason": "PROVIDER_MISSING_OR_PROVISIONAL_QC_EXCLUDED",
+              "qualityCodes": [
+                "9"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending",
+              "directions": null,
+              "rangeNullReason": "CIRCULAR_VARIABLE_SEE_DIRECTIONS"
+            }
+          }
+        },
+        {
+          "stationId": "41217099999",
+          "actualOffsetsSeconds": [
+            -2753.828981,
+            846.171019
+          ],
+          "variables": {
+            "airTemperature": {
+              "range": [
+                38.5,
+                41.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "dewPoint": {
+              "range": [
+                16.0,
+                17.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windSpeed": {
+              "range": [
+                1.5,
+                2.1
+              ],
+              "unit": "m/s",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windDirection": {
+              "range": null,
+              "unit": "degree_from_north",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending",
+              "directions": [
+                30.0,
+                80.0
+              ],
+              "rangeNullReason": "CIRCULAR_VARIABLE_SEE_DIRECTIONS"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230823_02_T1",
+      "nativeAcquiredAt": "2023-08-23T06:46:25.5204680Z",
+      "stations": [
+        {
+          "stationId": "41216099999",
+          "actualOffsetsSeconds": [
+            -2785.520468,
+            814.479532
+          ],
+          "variables": {
+            "airTemperature": {
+              "range": [
+                35.0,
+                37.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "dewPoint": {
+              "range": [
+                25.0,
+                28.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windSpeed": {
+              "range": [
+                2.1,
+                2.6
+              ],
+              "unit": "m/s",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windDirection": {
+              "range": null,
+              "unit": "degree_from_north",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending",
+              "directions": [
+                220.0,
+                230.0
+              ],
+              "rangeNullReason": "CIRCULAR_VARIABLE_SEE_DIRECTIONS"
+            }
+          }
+        },
+        {
+          "stationId": "41217099999",
+          "actualOffsetsSeconds": [
+            -2785.520468,
+            814.479532
+          ],
+          "variables": {
+            "airTemperature": {
+              "range": [
+                37.0,
+                39.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "dewPoint": {
+              "range": [
+                21.0,
+                24.2
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windSpeed": {
+              "range": [
+                2.6,
+                3.1
+              ],
+              "unit": "m/s",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windDirection": {
+              "range": null,
+              "unit": "degree_from_north",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending",
+              "directions": [
+                160.0,
+                170.0
+              ],
+              "rangeNullReason": "CIRCULAR_VARIABLE_SEE_DIRECTIONS"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230908_02_T1",
+      "nativeAcquiredAt": "2023-09-08T06:46:35.8612840Z",
+      "stations": [
+        {
+          "stationId": "41216099999",
+          "actualOffsetsSeconds": [
+            -2795.861284,
+            804.138716
+          ],
+          "variables": {
+            "airTemperature": {
+              "range": [
+                35.0,
+                37.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "dewPoint": {
+              "range": [
+                19.0,
+                20.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windSpeed": {
+              "range": [
+                6.2,
+                6.7
+              ],
+              "unit": "m/s",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windDirection": {
+              "range": null,
+              "unit": "degree_from_north",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending",
+              "directions": [
+                140.0
+              ],
+              "rangeNullReason": "CIRCULAR_VARIABLE_SEE_DIRECTIONS"
+            }
+          }
+        },
+        {
+          "stationId": "41217099999",
+          "actualOffsetsSeconds": [
+            -2795.861284,
+            804.138716
+          ],
+          "variables": {
+            "airTemperature": {
+              "range": [
+                35.6,
+                38.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "dewPoint": {
+              "range": [
+                19.9,
+                20.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windSpeed": {
+              "range": [
+                6.7,
+                7.7
+              ],
+              "unit": "m/s",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windDirection": {
+              "range": null,
+              "unit": "degree_from_north",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending",
+              "directions": [
+                150.0,
+                170.0
+              ],
+              "rangeNullReason": "CIRCULAR_VARIABLE_SEE_DIRECTIONS"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "sceneId": "LC09_L2SP_160043_20230924_02_T1",
+      "nativeAcquiredAt": "2023-09-24T06:46:36.6541780Z",
+      "stations": [
+        {
+          "stationId": "41216099999",
+          "actualOffsetsSeconds": [
+            -2796.654178,
+            803.345822
+          ],
+          "variables": {
+            "airTemperature": {
+              "range": [
+                37.0,
+                39.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "dewPoint": {
+              "range": [
+                16.0,
+                16.3
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windSpeed": {
+              "range": [
+                4.6,
+                5.7
+              ],
+              "unit": "m/s",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windDirection": {
+              "range": null,
+              "unit": "degree_from_north",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending",
+              "directions": [
+                140.0,
+                150.0
+              ],
+              "rangeNullReason": "CIRCULAR_VARIABLE_SEE_DIRECTIONS"
+            }
+          }
+        },
+        {
+          "stationId": "41217099999",
+          "actualOffsetsSeconds": [
+            -2796.654178,
+            803.345822
+          ],
+          "variables": {
+            "airTemperature": {
+              "range": [
+                38.0,
+                40.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "dewPoint": {
+              "range": [
+                16.0,
+                17.0
+              ],
+              "unit": "degree_Celsius",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windSpeed": {
+              "range": [
+                6.2,
+                7.2
+              ],
+              "unit": "m/s",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending"
+            },
+            "windDirection": {
+              "range": null,
+              "unit": "degree_from_north",
+              "nullReason": null,
+              "qualityCodes": [
+                "1"
+              ],
+              "provisionalQC": "0,1,4,5 only; reviewer acceptance pending",
+              "directions": [
+                150.0,
+                160.0
+              ],
+              "rangeNullReason": "CIRCULAR_VARIABLE_SEE_DIRECTIONS"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "formatSpecification": {
+    "url": "https://www.ncei.noaa.gov/pub/data/noaa/isd-format-document.pdf",
+    "sha256": "1be604b08b5f7c2429e6aef178ff8893019c234bc7bc51bfb7ec1e16a6682f04",
+    "pages": "13-14, AA1-AA4"
+  },
+  "scientificAcceptanceAllowed": false,
+  "additionalObservationRetrieval": "NONE; RETAINED_ANNUAL_ARCHIVES_REUSED"
+}
